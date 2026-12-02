@@ -1,0 +1,12 @@
+{
+  "at_numerical_lower_bound": 1,
+  "cohort": "fresh_generic_pilot9",
+  "completed": 1,
+  "planned": 9,
+  "statuses": {
+    "success": 1
+  },
+  "total_completed_starts": 1,
+  "verified_solution_count": 1,
+  "within_planted_plus_one": 1
+}

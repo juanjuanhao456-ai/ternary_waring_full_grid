@@ -1,0 +1,455 @@
+{
+  "report": {
+    "planned": 32,
+    "verified_successes": 27,
+    "success_at_construction_count": 24,
+    "tolerance_success_below_construction_count": 3,
+    "non_success_count": 5,
+    "non_successes": [
+      {
+        "case_id": "extreme_d08_tiny_gap_2x3_i02",
+        "group": "tiny_gap_2x3",
+        "degree": 8,
+        "scale_parameter": 0.0001,
+        "construction_terms": 6,
+        "numerical_rank_lower_bound": 6,
+        "status": "no_rank_bound_candidate",
+        "attempt_statuses": {
+          "exception": 5,
+          "accepted": 3,
+          "residual_failure": 4
+        }
+      },
+      {
+        "case_id": "extreme_d08_tiny_gap_3x2_i02",
+        "group": "tiny_gap_3x2",
+        "degree": 8,
+        "scale_parameter": 0.0001,
+        "construction_terms": 6,
+        "numerical_rank_lower_bound": 6,
+        "status": "no_rank_bound_candidate",
+        "attempt_statuses": {
+          "exception": 4,
+          "accepted": 3,
+          "residual_failure": 5
+        }
+      },
+      {
+        "case_id": "extreme_d12_tiny_gap_2x3_i02",
+        "group": "tiny_gap_2x3",
+        "degree": 12,
+        "scale_parameter": 0.0001,
+        "construction_terms": 6,
+        "numerical_rank_lower_bound": 6,
+        "status": "no_rank_bound_candidate",
+        "attempt_statuses": {
+          "exception": 11,
+          "accepted": 3,
+          "residual_failure": 12
+        }
+      },
+      {
+        "case_id": "extreme_d12_tiny_gap_3x2_i02",
+        "group": "tiny_gap_3x2",
+        "degree": 12,
+        "scale_parameter": 0.0001,
+        "construction_terms": 6,
+        "numerical_rank_lower_bound": 6,
+        "status": "no_rank_bound_candidate",
+        "attempt_statuses": {
+          "exception": 11,
+          "accepted": 3,
+          "residual_failure": 12
+        }
+      },
+      {
+        "case_id": "extreme_d12_tiny_gap_3x2_i03",
+        "group": "tiny_gap_3x2",
+        "degree": 12,
+        "scale_parameter": 1e-05,
+        "construction_terms": 6,
+        "numerical_rank_lower_bound": 5,
+        "status": "no_rank_bound_candidate",
+        "attempt_statuses": {
+          "exception": 26,
+          "residual_failure": 6
+        }
+      }
+    ],
+    "audit_failures": [],
+    "audit_passed": true,
+    "by_group": {
+      "tiny_chart_r4": {
+        "exact_count_target": 8
+      },
+      "tiny_chart_r6": {
+        "exact_count_target": 8
+      },
+      "tiny_gap_2x3": {
+        "exact_count_target": 4,
+        "numerical_count_below_construction": 2,
+        "no_rank_bound_candidate": 2
+      },
+      "tiny_gap_3x2": {
+        "exact_count_target": 4,
+        "numerical_count_below_construction": 1,
+        "no_rank_bound_candidate": 3
+      }
+    },
+    "max_moment_residual": 2.481499312138425e-09,
+    "max_ordinary_relative_residual": 2.5142021200657755e-09
+  },
+  "verified_cases": [
+    {
+      "case_id": "extreme_d08_tiny_chart_r4_i00",
+      "degree": 8,
+      "group": "tiny_chart_r4",
+      "scale_parameter": 0.01,
+      "construction_terms": 4,
+      "numerical_rank_lower_bound": 4,
+      "terms": 4,
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "moment_residual": 3.404821912428043e-13,
+      "ordinary_relative_residual": 7.405884650632294e-13
+    },
+    {
+      "case_id": "extreme_d08_tiny_chart_r4_i01",
+      "degree": 8,
+      "group": "tiny_chart_r4",
+      "scale_parameter": 0.001,
+      "construction_terms": 4,
+      "numerical_rank_lower_bound": 4,
+      "terms": 4,
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "moment_residual": 4.952422682729755e-10,
+      "ordinary_relative_residual": 8.812365552485379e-10
+    },
+    {
+      "case_id": "extreme_d08_tiny_chart_r4_i02",
+      "degree": 8,
+      "group": "tiny_chart_r4",
+      "scale_parameter": 0.0001,
+      "construction_terms": 4,
+      "numerical_rank_lower_bound": 4,
+      "terms": 4,
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "moment_residual": 2.5611259296105888e-11,
+      "ordinary_relative_residual": 4.016307763932742e-11
+    },
+    {
+      "case_id": "extreme_d08_tiny_chart_r4_i03",
+      "degree": 8,
+      "group": "tiny_chart_r4",
+      "scale_parameter": 1e-05,
+      "construction_terms": 4,
+      "numerical_rank_lower_bound": 4,
+      "terms": 4,
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "moment_residual": 4.266259924269855e-16,
+      "ordinary_relative_residual": 4.338751140917399e-16
+    },
+    {
+      "case_id": "extreme_d08_tiny_chart_r6_i00",
+      "degree": 8,
+      "group": "tiny_chart_r6",
+      "scale_parameter": 0.01,
+      "construction_terms": 6,
+      "numerical_rank_lower_bound": 6,
+      "terms": 6,
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "moment_residual": 1.5155054516093664e-16,
+      "ordinary_relative_residual": 3.561426460073344e-16
+    },
+    {
+      "case_id": "extreme_d08_tiny_chart_r6_i01",
+      "degree": 8,
+      "group": "tiny_chart_r6",
+      "scale_parameter": 0.001,
+      "construction_terms": 6,
+      "numerical_rank_lower_bound": 6,
+      "terms": 6,
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "moment_residual": 9.124913402791244e-12,
+      "ordinary_relative_residual": 2.012600194680294e-11
+    },
+    {
+      "case_id": "extreme_d08_tiny_chart_r6_i02",
+      "degree": 8,
+      "group": "tiny_chart_r6",
+      "scale_parameter": 0.0001,
+      "construction_terms": 6,
+      "numerical_rank_lower_bound": 6,
+      "terms": 6,
+      "chart": "dense_xy_z",
+      "branch": "adaptive_joint",
+      "moment_residual": 6.796843489422472e-14,
+      "ordinary_relative_residual": 1.4081331805309875e-13
+    },
+    {
+      "case_id": "extreme_d08_tiny_chart_r6_i03",
+      "degree": 8,
+      "group": "tiny_chart_r6",
+      "scale_parameter": 1e-05,
+      "construction_terms": 6,
+      "numerical_rank_lower_bound": 6,
+      "terms": 6,
+      "chart": "dense_xy_z",
+      "branch": "adaptive_joint",
+      "moment_residual": 3.08222541203445e-13,
+      "ordinary_relative_residual": 2.1496471433719646e-13
+    },
+    {
+      "case_id": "extreme_d08_tiny_gap_2x3_i00",
+      "degree": 8,
+      "group": "tiny_gap_2x3",
+      "scale_parameter": 0.01,
+      "construction_terms": 6,
+      "numerical_rank_lower_bound": 6,
+      "terms": 6,
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "moment_residual": 1.1416648624285846e-12,
+      "ordinary_relative_residual": 1.643756252392395e-12
+    },
+    {
+      "case_id": "extreme_d08_tiny_gap_2x3_i01",
+      "degree": 8,
+      "group": "tiny_gap_2x3",
+      "scale_parameter": 0.001,
+      "construction_terms": 6,
+      "numerical_rank_lower_bound": 6,
+      "terms": 6,
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "moment_residual": 1.0262180229592558e-10,
+      "ordinary_relative_residual": 1.4747829302140919e-09
+    },
+    {
+      "case_id": "extreme_d08_tiny_gap_2x3_i03",
+      "degree": 8,
+      "group": "tiny_gap_2x3",
+      "scale_parameter": 1e-05,
+      "construction_terms": 6,
+      "numerical_rank_lower_bound": 5,
+      "terms": 5,
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "moment_residual": 7.015347054500871e-11,
+      "ordinary_relative_residual": 1.992128558962049e-10
+    },
+    {
+      "case_id": "extreme_d08_tiny_gap_3x2_i00",
+      "degree": 8,
+      "group": "tiny_gap_3x2",
+      "scale_parameter": 0.01,
+      "construction_terms": 6,
+      "numerical_rank_lower_bound": 6,
+      "terms": 6,
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "moment_residual": 1.2741040904741605e-12,
+      "ordinary_relative_residual": 9.122687519165536e-13
+    },
+    {
+      "case_id": "extreme_d08_tiny_gap_3x2_i01",
+      "degree": 8,
+      "group": "tiny_gap_3x2",
+      "scale_parameter": 0.001,
+      "construction_terms": 6,
+      "numerical_rank_lower_bound": 6,
+      "terms": 6,
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "moment_residual": 1.811041330763167e-10,
+      "ordinary_relative_residual": 3.336630480368342e-10
+    },
+    {
+      "case_id": "extreme_d08_tiny_gap_3x2_i03",
+      "degree": 8,
+      "group": "tiny_gap_3x2",
+      "scale_parameter": 1e-05,
+      "construction_terms": 6,
+      "numerical_rank_lower_bound": 5,
+      "terms": 5,
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "moment_residual": 2.4141441324824765e-11,
+      "ordinary_relative_residual": 5.231238695675664e-10
+    },
+    {
+      "case_id": "extreme_d12_tiny_chart_r4_i00",
+      "degree": 12,
+      "group": "tiny_chart_r4",
+      "scale_parameter": 0.01,
+      "construction_terms": 4,
+      "numerical_rank_lower_bound": 4,
+      "terms": 4,
+      "chart": "identity",
+      "branch": "axial",
+      "moment_residual": 1.0333589544925356e-10,
+      "ordinary_relative_residual": 3.3514028380346093e-10
+    },
+    {
+      "case_id": "extreme_d12_tiny_chart_r4_i01",
+      "degree": 12,
+      "group": "tiny_chart_r4",
+      "scale_parameter": 0.001,
+      "construction_terms": 4,
+      "numerical_rank_lower_bound": 4,
+      "terms": 4,
+      "chart": "identity",
+      "branch": "axial",
+      "moment_residual": 5.5580973994768177e-11,
+      "ordinary_relative_residual": 2.3657372878190475e-10
+    },
+    {
+      "case_id": "extreme_d12_tiny_chart_r4_i02",
+      "degree": 12,
+      "group": "tiny_chart_r4",
+      "scale_parameter": 0.0001,
+      "construction_terms": 4,
+      "numerical_rank_lower_bound": 4,
+      "terms": 4,
+      "chart": "identity",
+      "branch": "axial",
+      "moment_residual": 4.2029530679972044e-11,
+      "ordinary_relative_residual": 1.6501015569333765e-10
+    },
+    {
+      "case_id": "extreme_d12_tiny_chart_r4_i03",
+      "degree": 12,
+      "group": "tiny_chart_r4",
+      "scale_parameter": 1e-05,
+      "construction_terms": 4,
+      "numerical_rank_lower_bound": 4,
+      "terms": 4,
+      "chart": "identity",
+      "branch": "axial",
+      "moment_residual": 2.481499312138425e-09,
+      "ordinary_relative_residual": 2.5142021200657755e-09
+    },
+    {
+      "case_id": "extreme_d12_tiny_chart_r6_i00",
+      "degree": 12,
+      "group": "tiny_chart_r6",
+      "scale_parameter": 0.01,
+      "construction_terms": 6,
+      "numerical_rank_lower_bound": 6,
+      "terms": 6,
+      "chart": "identity",
+      "branch": "axial",
+      "moment_residual": 6.803446899696811e-11,
+      "ordinary_relative_residual": 3.5706871474772005e-10
+    },
+    {
+      "case_id": "extreme_d12_tiny_chart_r6_i01",
+      "degree": 12,
+      "group": "tiny_chart_r6",
+      "scale_parameter": 0.001,
+      "construction_terms": 6,
+      "numerical_rank_lower_bound": 6,
+      "terms": 6,
+      "chart": "identity",
+      "branch": "axial",
+      "moment_residual": 2.424458680855361e-11,
+      "ordinary_relative_residual": 1.4773535926541526e-10
+    },
+    {
+      "case_id": "extreme_d12_tiny_chart_r6_i02",
+      "degree": 12,
+      "group": "tiny_chart_r6",
+      "scale_parameter": 0.0001,
+      "construction_terms": 6,
+      "numerical_rank_lower_bound": 6,
+      "terms": 6,
+      "chart": "identity",
+      "branch": "axial",
+      "moment_residual": 2.3798028795523312e-11,
+      "ordinary_relative_residual": 1.7411670807225697e-10
+    },
+    {
+      "case_id": "extreme_d12_tiny_chart_r6_i03",
+      "degree": 12,
+      "group": "tiny_chart_r6",
+      "scale_parameter": 1e-05,
+      "construction_terms": 6,
+      "numerical_rank_lower_bound": 6,
+      "terms": 6,
+      "chart": "identity",
+      "branch": "axial",
+      "moment_residual": 1.2579325687532115e-11,
+      "ordinary_relative_residual": 9.139917534966343e-11
+    },
+    {
+      "case_id": "extreme_d12_tiny_gap_2x3_i00",
+      "degree": 12,
+      "group": "tiny_gap_2x3",
+      "scale_parameter": 0.01,
+      "construction_terms": 6,
+      "numerical_rank_lower_bound": 6,
+      "terms": 6,
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "moment_residual": 9.66586295357962e-13,
+      "ordinary_relative_residual": 3.687000297832734e-12
+    },
+    {
+      "case_id": "extreme_d12_tiny_gap_2x3_i01",
+      "degree": 12,
+      "group": "tiny_gap_2x3",
+      "scale_parameter": 0.001,
+      "construction_terms": 6,
+      "numerical_rank_lower_bound": 6,
+      "terms": 6,
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "moment_residual": 2.4678140650392562e-11,
+      "ordinary_relative_residual": 5.553778353146181e-10
+    },
+    {
+      "case_id": "extreme_d12_tiny_gap_2x3_i03",
+      "degree": 12,
+      "group": "tiny_gap_2x3",
+      "scale_parameter": 1e-05,
+      "construction_terms": 6,
+      "numerical_rank_lower_bound": 5,
+      "terms": 5,
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "moment_residual": 2.7571265097686406e-11,
+      "ordinary_relative_residual": 4.2594934483868783e-10
+    },
+    {
+      "case_id": "extreme_d12_tiny_gap_3x2_i00",
+      "degree": 12,
+      "group": "tiny_gap_3x2",
+      "scale_parameter": 0.01,
+      "construction_terms": 6,
+      "numerical_rank_lower_bound": 6,
+      "terms": 6,
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "moment_residual": 1.6129711047039033e-12,
+      "ordinary_relative_residual": 1.6819616906360168e-12
+    },
+    {
+      "case_id": "extreme_d12_tiny_gap_3x2_i01",
+      "degree": 12,
+      "group": "tiny_gap_3x2",
+      "scale_parameter": 0.001,
+      "construction_terms": 6,
+      "numerical_rank_lower_bound": 6,
+      "terms": 6,
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "moment_residual": 8.884987526381157e-11,
+      "ordinary_relative_residual": 2.761075949139715e-10
+    }
+  ]
+}

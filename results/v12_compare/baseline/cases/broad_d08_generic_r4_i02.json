@@ -1,0 +1,187 @@
+{
+  "status": "success",
+  "chart": "identity",
+  "branch": "axial",
+  "terms": 4,
+  "basis_degree": null,
+  "transformed_audit": {
+    "case_id": "broad_d08_generic_r4_i02",
+    "terms": 4,
+    "moment_residual": 2.9639249148326e-14,
+    "ordinary_relative_residual": 7.098734042591481e-14
+  },
+  "original_audit": {
+    "moment_residual": 2.9639249148326e-14,
+    "ordinary_relative_residual": 7.093320099903992e-14,
+    "factors": [
+      [
+        1.0,
+        -0.4686122248729246,
+        -0.5255523650649329
+      ],
+      [
+        1.0,
+        -0.17512016055043259,
+        0.12464966468673529
+      ],
+      [
+        1.0,
+        -0.720715219287295,
+        0.44090044122707106
+      ],
+      [
+        1.0,
+        0.11965449866434581,
+        0.6840304703948583
+      ]
+    ],
+    "weights": [
+      -0.4835924151524931,
+      0.48306696710184127,
+      0.2998871875733674,
+      0.3320794502816809
+    ]
+  },
+  "grid": {
+    "grid_m": 9,
+    "grid_n": 9,
+    "b": [
+      -0.4686122248729246,
+      -0.17512016055043259,
+      -0.720715219287295,
+      0.11965449866434581,
+      -0.997,
+      -0.8862222222222222,
+      -0.7754444444444444,
+      -0.6646666666666666,
+      -0.5538888888888889
+    ],
+    "c": [
+      -0.5255523650649329,
+      0.12464966468673529,
+      0.44090044122707106,
+      0.6840304703948583,
+      -0.997,
+      -0.8862222222222222,
+      -0.7754444444444444,
+      -0.6646666666666666,
+      -0.5538888888888889
+    ],
+    "terms_data": [
+      {
+        "p": 0,
+        "q": 0,
+        "b": -0.4686122248729246,
+        "c": -0.5255523650649329,
+        "weight": {
+          "real": -0.4835924151524931,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "b": -0.17512016055043259,
+        "c": 0.12464966468673529,
+        "weight": {
+          "real": 0.48306696710184127,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 2,
+        "q": 2,
+        "b": -0.720715219287295,
+        "c": 0.44090044122707106,
+        "weight": {
+          "real": 0.2998871875733674,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 3,
+        "q": 3,
+        "b": 0.11965449866434581,
+        "c": 0.6840304703948583,
+        "weight": {
+          "real": 0.3320794502816809,
+          "imag": 0.0
+        }
+      }
+    ],
+    "terms": 4,
+    "gamma_support": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ]
+    ]
+  },
+  "case_id": "broad_d08_generic_r4_i02",
+  "degree": 8,
+  "group": "generic_r4",
+  "construction_terms": 4,
+  "numerical_rank_lower_bound": 4,
+  "runtime_seconds": 0.01870690000941977,
+  "tried": [
+    {
+      "chart": "identity",
+      "branch": "axial",
+      "attempts": [
+        {
+          "rank": 4,
+          "axis": "b",
+          "recurrence": "square",
+          "status": "accepted",
+          "moment_error": 3.53978239796103e-14,
+          "ordinary_relative_error": 9.535145195623205e-14,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 4,
+          "axis": "b",
+          "recurrence": "all",
+          "status": "accepted",
+          "moment_error": 3.0242719201893736e-13,
+          "ordinary_relative_error": 8.550895858327805e-13,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 4,
+          "axis": "c",
+          "recurrence": "square",
+          "status": "accepted",
+          "moment_error": 2.9639249148326e-14,
+          "ordinary_relative_error": 7.093320099903992e-14,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 4,
+          "axis": "c",
+          "recurrence": "all",
+          "status": "accepted",
+          "moment_error": 4.044531315640463e-14,
+          "ordinary_relative_error": 9.641518582494064e-14,
+          "refined": false,
+          "nfev": 0
+        }
+      ],
+      "accepted_by_extractor": 4
+    }
+  ]
+}

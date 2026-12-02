@@ -1,0 +1,276 @@
+{
+  "case_id": "holdout_d08_tiny_gap_3x2_i02",
+  "degree": 8,
+  "group": "tiny_gap_3x2",
+  "construction_terms": 6,
+  "numerical_rank_lower_bound": 6,
+  "status": "success",
+  "terms": 6,
+  "chart": "identity",
+  "branch": "adaptive_joint",
+  "refinement": "shared_cartesian",
+  "refinement_diagnostics": {
+    "nfev": 3,
+    "shape": [
+      3,
+      2
+    ],
+    "initial_within_b": 1.5518766827149477e-12,
+    "initial_within_c": 1.2066289578616107e-08
+  },
+  "grid": {
+    "grid_m": 9,
+    "grid_n": 9,
+    "b": [
+      -0.7100000000000001,
+      -0.04000000000000002,
+      0.64,
+      -0.997,
+      -0.8862222222222222,
+      -0.7754444444444444,
+      -0.6646666666666666,
+      -0.5538888888888889,
+      -0.4431111111111111
+    ],
+    "c": [
+      -0.3642883331785933,
+      -0.36423833317779974,
+      -0.997,
+      -0.8862222222222222,
+      -0.7754444444444444,
+      -0.6646666666666666,
+      -0.5538888888888889,
+      -0.4431111111111111,
+      -0.33233333333333326
+    ],
+    "terms_data": [
+      {
+        "p": 0,
+        "q": 0,
+        "b": -0.7100000000000001,
+        "c": -0.3642883331785933,
+        "weight": {
+          "real": 0.4597978894825345,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 0,
+        "q": 1,
+        "b": -0.7100000000000001,
+        "c": -0.36423833317779974,
+        "weight": {
+          "real": -0.31883736835806087,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "b": -0.04000000000000002,
+        "c": -0.36423833317779974,
+        "weight": {
+          "real": 0.4118343767637398,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 0,
+        "b": -0.04000000000000002,
+        "c": -0.3642883331785933,
+        "weight": {
+          "real": 0.3929319191029387,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 2,
+        "q": 0,
+        "b": 0.64,
+        "c": -0.3642883331785933,
+        "weight": {
+          "real": 0.4110656944214181,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 2,
+        "q": 1,
+        "b": 0.64,
+        "c": -0.36423833317779974,
+        "weight": {
+          "real": -0.44318422158742254,
+          "imag": 0.0
+        }
+      }
+    ],
+    "terms": 6,
+    "gamma_support": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  },
+  "transformed_audit": {
+    "case_id": "holdout_d08_tiny_gap_3x2_i02",
+    "terms": 6,
+    "moment_residual": 1.2554626076270962e-16,
+    "ordinary_relative_residual": 7.277022554751701e-16
+  },
+  "original_audit": {
+    "moment_residual": 1.2554626076270962e-16,
+    "ordinary_relative_residual": 5.150956555090286e-16,
+    "factors": [
+      [
+        1.0,
+        -0.7100000000000001,
+        -0.3642883331785933
+      ],
+      [
+        1.0,
+        -0.7100000000000001,
+        -0.36423833317779974
+      ],
+      [
+        1.0,
+        -0.04000000000000002,
+        -0.36423833317779974
+      ],
+      [
+        1.0,
+        -0.04000000000000002,
+        -0.3642883331785933
+      ],
+      [
+        1.0,
+        0.64,
+        -0.3642883331785933
+      ],
+      [
+        1.0,
+        0.64,
+        -0.36423833317779974
+      ]
+    ],
+    "weights": [
+      0.4597978894825345,
+      -0.31883736835806087,
+      0.4118343767637398,
+      0.3929319191029387,
+      0.4110656944214181,
+      -0.44318422158742254
+    ]
+  },
+  "runtime_seconds": 0.042353900003945455,
+  "tried": [
+    {
+      "target_rank": 6,
+      "chart": "identity",
+      "branch": "axial",
+      "extraction": [],
+      "candidate_count": 0,
+      "audit_rejections": [],
+      "refinement_trials": []
+    },
+    {
+      "target_rank": 6,
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "extraction": [
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": 0.37,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": 1.13,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": -0.71,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": 0.37,
+          "status": "accepted",
+          "moment_error": 2.6642451764360633e-16,
+          "ordinary_relative_error": 8.088987231946776e-16,
+          "refined": true,
+          "nfev": 2
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": 1.13,
+          "status": "accepted",
+          "moment_error": 1.522130655711088e-16,
+          "ordinary_relative_error": 7.343029614802175e-16,
+          "refined": true,
+          "nfev": 2
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": -0.71,
+          "status": "accepted",
+          "moment_error": 1.5927324998752143e-16,
+          "ordinary_relative_error": 9.657141909094863e-16,
+          "refined": true,
+          "nfev": 2
+        }
+      ],
+      "candidate_count": 3,
+      "audit_rejections": [
+        {
+          "method": "direct",
+          "error": "Residual exceeds tolerance: moment=1.3347914771026648e-08, ordinary=1.5622957911822248e-07"
+        }
+      ],
+      "refinement_trials": [
+        {
+          "shape": [
+            2,
+            3
+          ],
+          "status": "rejected",
+          "error": "Recovered nodes do not show a shared Cartesian pattern"
+        }
+      ]
+    }
+  ]
+}

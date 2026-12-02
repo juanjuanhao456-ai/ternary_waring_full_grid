@@ -1,0 +1,153 @@
+{
+  "case_id": "extreme_d08_tiny_gap_2x3_i02",
+  "degree": 8,
+  "group": "tiny_gap_2x3",
+  "construction_terms": 6,
+  "numerical_rank_lower_bound": 6,
+  "status": "no_rank_bound_candidate",
+  "terms": null,
+  "runtime_seconds": 4.826256000000285,
+  "tried": [
+    {
+      "chart": "identity",
+      "branch": "axial",
+      "attempts": [],
+      "accepted_by_extractor": 0
+    },
+    {
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "attempts": [
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": 0.37,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": 1.13,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": -0.71,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": 0.37,
+          "status": "accepted",
+          "moment_error": 2.8887242539507147e-09,
+          "ordinary_relative_error": 4.218722501702872e-09,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": 1.13,
+          "status": "accepted",
+          "moment_error": 2.888224919440291e-09,
+          "ordinary_relative_error": 4.217917179573643e-09,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": -0.71,
+          "status": "accepted",
+          "moment_error": 2.8886858292256933e-09,
+          "ordinary_relative_error": 4.218117298093691e-09,
+          "refined": false,
+          "nfev": 0
+        }
+      ],
+      "accepted_by_extractor": 3,
+      "audit_rejections": [
+        "Residual exceeds tolerance: moment=1.0824016966432995e-08, ordinary=2.3516033056467336e-08",
+        "Residual exceeds tolerance: moment=1.0824347949117235e-08, ordinary=2.3518496550585844e-08",
+        "Residual exceeds tolerance: moment=1.0824069560107894e-08, ordinary=2.351792706944799e-08"
+      ]
+    },
+    {
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "attempts": [],
+      "accepted_by_extractor": 0
+    },
+    {
+      "chart": "dense_xy_z",
+      "branch": "adaptive_joint",
+      "attempts": [
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": 0.37,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Joint eigenvectors produced nonreal nodes"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": 1.13,
+          "status": "residual_failure",
+          "moment_error": 6.348987175886625e-05,
+          "ordinary_relative_error": 0.00010498743571397661,
+          "refined": true,
+          "nfev": 1000
+        },
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": -0.71,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Joint eigenvectors produced nonreal nodes"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": 0.37,
+          "status": "residual_failure",
+          "moment_error": 3.667058478138924e-08,
+          "ordinary_relative_error": 9.142816388615573e-08,
+          "refined": true,
+          "nfev": 1000
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": 1.13,
+          "status": "residual_failure",
+          "moment_error": 3.6667334245346614e-08,
+          "ordinary_relative_error": 9.142195462206003e-08,
+          "refined": true,
+          "nfev": 1000
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": -0.71,
+          "status": "residual_failure",
+          "moment_error": 3.66705292867253e-08,
+          "ordinary_relative_error": 9.143057538972131e-08,
+          "refined": true,
+          "nfev": 1000
+        }
+      ],
+      "accepted_by_extractor": 0
+    }
+  ]
+}

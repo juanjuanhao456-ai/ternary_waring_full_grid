@@ -1,0 +1,276 @@
+{
+  "case_id": "holdout_d08_tiny_gap_3x2_i01",
+  "degree": 8,
+  "group": "tiny_gap_3x2",
+  "construction_terms": 6,
+  "numerical_rank_lower_bound": 6,
+  "status": "success",
+  "terms": 6,
+  "chart": "identity",
+  "branch": "adaptive_joint",
+  "refinement": "shared_cartesian",
+  "refinement_diagnostics": {
+    "nfev": 3,
+    "shape": [
+      3,
+      2
+    ],
+    "initial_within_b": 1.0903202056489203e-08,
+    "initial_within_c": 3.728458985996497e-09
+  },
+  "grid": {
+    "grid_m": 9,
+    "grid_n": 9,
+    "b": [
+      -0.7099999999999997,
+      -0.039999999999995296,
+      0.64,
+      -0.997,
+      -0.8862222222222222,
+      -0.7754444444444444,
+      -0.6646666666666666,
+      -0.5538888888888889,
+      -0.4431111111111111
+    ],
+    "c": [
+      -0.3656475332526316,
+      -0.3655475332526536,
+      -0.997,
+      -0.8862222222222222,
+      -0.7754444444444444,
+      -0.6646666666666666,
+      -0.5538888888888889,
+      -0.4431111111111111,
+      -0.33233333333333326
+    ],
+    "terms_data": [
+      {
+        "p": 0,
+        "q": 0,
+        "b": -0.7099999999999997,
+        "c": -0.3656475332526316,
+        "weight": {
+          "real": -0.3475808544624429,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 0,
+        "q": 1,
+        "b": -0.7099999999999997,
+        "c": -0.3655475332526536,
+        "weight": {
+          "real": 0.384965884031199,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 0,
+        "b": -0.039999999999995296,
+        "c": -0.3656475332526316,
+        "weight": {
+          "real": -0.33047672767449143,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "b": -0.039999999999995296,
+        "c": -0.3655475332526536,
+        "weight": {
+          "real": 0.32352125589298264,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 2,
+        "q": 0,
+        "b": 0.64,
+        "c": -0.3656475332526316,
+        "weight": {
+          "real": 0.37092172323811423,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 2,
+        "q": 1,
+        "b": 0.64,
+        "c": -0.3655475332526536,
+        "weight": {
+          "real": 0.33236666222012096,
+          "imag": 0.0
+        }
+      }
+    ],
+    "terms": 6,
+    "gamma_support": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  },
+  "transformed_audit": {
+    "case_id": "holdout_d08_tiny_gap_3x2_i01",
+    "terms": 6,
+    "moment_residual": 6.961365300431601e-17,
+    "ordinary_relative_residual": 1.446065720961728e-16
+  },
+  "original_audit": {
+    "moment_residual": 6.961365300431601e-17,
+    "ordinary_relative_residual": 1.7938349059820292e-16,
+    "factors": [
+      [
+        1.0,
+        -0.7099999999999997,
+        -0.3656475332526316
+      ],
+      [
+        1.0,
+        -0.7099999999999997,
+        -0.3655475332526536
+      ],
+      [
+        1.0,
+        -0.039999999999995296,
+        -0.3656475332526316
+      ],
+      [
+        1.0,
+        -0.039999999999995296,
+        -0.3655475332526536
+      ],
+      [
+        1.0,
+        0.64,
+        -0.3656475332526316
+      ],
+      [
+        1.0,
+        0.64,
+        -0.3655475332526536
+      ]
+    ],
+    "weights": [
+      -0.3475808544624429,
+      0.384965884031199,
+      -0.33047672767449143,
+      0.32352125589298264,
+      0.37092172323811423,
+      0.33236666222012096
+    ]
+  },
+  "runtime_seconds": 0.030221399996662512,
+  "tried": [
+    {
+      "target_rank": 6,
+      "chart": "identity",
+      "branch": "axial",
+      "extraction": [],
+      "candidate_count": 0,
+      "audit_rejections": [],
+      "refinement_trials": []
+    },
+    {
+      "target_rank": 6,
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "extraction": [
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": 0.37,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": 1.13,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": -0.71,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": 0.37,
+          "status": "accepted",
+          "moment_error": 1.7370053592337356e-09,
+          "ordinary_relative_error": 4.226287986383998e-09,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": 1.13,
+          "status": "accepted",
+          "moment_error": 1.737750631095299e-09,
+          "ordinary_relative_error": 4.2297130439234344e-09,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": -0.71,
+          "status": "accepted",
+          "moment_error": 1.7387795980696114e-09,
+          "ordinary_relative_error": 4.23382259586869e-09,
+          "refined": false,
+          "nfev": 0
+        }
+      ],
+      "candidate_count": 3,
+      "audit_rejections": [
+        {
+          "method": "direct",
+          "error": "Residual exceeds tolerance: moment=5.574903323149645e-09, ordinary=1.3477284015275612e-08"
+        }
+      ],
+      "refinement_trials": [
+        {
+          "shape": [
+            2,
+            3
+          ],
+          "status": "rejected",
+          "error": "Inferred Cartesian grid has a missing or duplicate cell"
+        }
+      ]
+    }
+  ]
+}

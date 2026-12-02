@@ -1,0 +1,125 @@
+{
+  "axial_attempts": [
+    {
+      "axis": "b",
+      "moment_error": 2.4625791312932622e-16,
+      "nfev": 0,
+      "ordinary_relative_error": 8.322120856302393e-16,
+      "rank": 2,
+      "recurrence": "square",
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "axis": "b",
+      "moment_error": 2.441493112189389e-16,
+      "nfev": 0,
+      "ordinary_relative_error": 1.0550436899419278e-15,
+      "rank": 2,
+      "recurrence": "all",
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "axis": "c",
+      "moment_error": 7.022481850190119e-16,
+      "nfev": 0,
+      "ordinary_relative_error": 1.2509809221906023e-15,
+      "rank": 2,
+      "recurrence": "square",
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "axis": "c",
+      "moment_error": 3.23726820774439e-16,
+      "nfev": 0,
+      "ordinary_relative_error": 1.641607902076448e-15,
+      "rank": 2,
+      "recurrence": "all",
+      "refined": false,
+      "status": "accepted"
+    }
+  ],
+  "axis": "b",
+  "b": [
+    -0.22707178276386672,
+    0.5174761857867203,
+    -0.999,
+    -0.888,
+    -0.777,
+    -0.6659999999999999,
+    -0.5549999999999999,
+    -0.44399999999999995,
+    -0.33299999999999996
+  ],
+  "c": [
+    -0.011333759102614582,
+    0.31159105662753744,
+    -0.999,
+    -0.888,
+    -0.777,
+    -0.6659999999999999,
+    -0.5549999999999999,
+    -0.44399999999999995,
+    -0.33299999999999996
+  ],
+  "case_id": "fresh_d08_r2_generic_i02",
+  "degree": 8,
+  "gamma_support": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "gap_to_planted": 0,
+  "grid_m": 9,
+  "grid_n": 9,
+  "group": "generic",
+  "independent_audit": {
+    "case_id": "fresh_d08_r2_generic_i02",
+    "moment_residual": 2.441493112189389e-16,
+    "ordinary_relative_residual": 1.1146658367901605e-15,
+    "terms": 2
+  },
+  "joint_attempts": [],
+  "method": "axial_then_joint_known_moment_sparse_support",
+  "moment_residual": 2.441493112189389e-16,
+  "nfev": 0,
+  "ordinary_relative_residual": 1.0550436899419278e-15,
+  "planted_terms_for_evaluation_only": 2,
+  "rank_lower_bound_from_input": 2,
+  "recurrence": "all",
+  "refined": false,
+  "runtime_seconds": 0.003288399981101975,
+  "selected_branch": "axial",
+  "status": "success",
+  "success": true,
+  "terms": 2,
+  "terms_data": [
+    {
+      "b": -0.22707178276386672,
+      "c": -0.011333759102614582,
+      "p": 0,
+      "q": 0,
+      "weight": {
+        "imag": 0.0,
+        "real": 0.40413501482563174
+      }
+    },
+    {
+      "b": 0.5174761857867203,
+      "c": 0.31159105662753744,
+      "p": 1,
+      "q": 1,
+      "weight": {
+        "imag": 0.0,
+        "real": 0.5389442879141967
+      }
+    }
+  ]
+}

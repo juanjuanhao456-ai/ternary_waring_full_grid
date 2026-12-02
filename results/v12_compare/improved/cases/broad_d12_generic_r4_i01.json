@@ -1,0 +1,199 @@
+{
+  "case_id": "broad_d12_generic_r4_i01",
+  "degree": 12,
+  "group": "generic_r4",
+  "construction_terms": 4,
+  "numerical_rank_lower_bound": 4,
+  "status": "success",
+  "terms": 4,
+  "chart": "identity",
+  "branch": "axial",
+  "refinement": "direct",
+  "refinement_diagnostics": null,
+  "grid": {
+    "grid_m": 13,
+    "grid_n": 13,
+    "b": [
+      -0.4638654625077126,
+      -0.1860932296581061,
+      -0.708627720445211,
+      0.14076417769824595,
+      -0.997,
+      -0.9203076923076923,
+      -0.8436153846153847,
+      -0.7669230769230769,
+      -0.6902307692307692,
+      -0.6135384615384616,
+      -0.5368461538461538,
+      -0.46015384615384614,
+      -0.3834615384615384
+    ],
+    "c": [
+      -0.5280544876296882,
+      0.09225471720388614,
+      0.41828323299557085,
+      0.6698285640637829,
+      -0.997,
+      -0.9203076923076923,
+      -0.8436153846153847,
+      -0.7669230769230769,
+      -0.6902307692307692,
+      -0.6135384615384616,
+      -0.5368461538461538,
+      -0.46015384615384614,
+      -0.3834615384615384
+    ],
+    "terms_data": [
+      {
+        "p": 0,
+        "q": 0,
+        "b": -0.4638654625077126,
+        "c": -0.5280544876296882,
+        "weight": {
+          "real": 0.9416340625328826,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "b": -0.1860932296581061,
+        "c": 0.09225471720388614,
+        "weight": {
+          "real": -0.7878669613709516,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 2,
+        "q": 2,
+        "b": -0.708627720445211,
+        "c": 0.41828323299557085,
+        "weight": {
+          "real": -0.7090778550863673,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 3,
+        "q": 3,
+        "b": 0.14076417769824595,
+        "c": 0.6698285640637829,
+        "weight": {
+          "real": 0.6417306624082528,
+          "imag": 0.0
+        }
+      }
+    ],
+    "terms": 4,
+    "gamma_support": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ]
+    ]
+  },
+  "transformed_audit": {
+    "case_id": "broad_d12_generic_r4_i01",
+    "terms": 4,
+    "moment_residual": 1.2209421052720124e-14,
+    "ordinary_relative_residual": 1.959318944746111e-14
+  },
+  "original_audit": {
+    "moment_residual": 1.2209421052720124e-14,
+    "ordinary_relative_residual": 1.9550880713393743e-14,
+    "factors": [
+      [
+        1.0,
+        -0.4638654625077126,
+        -0.5280544876296882
+      ],
+      [
+        1.0,
+        -0.1860932296581061,
+        0.09225471720388614
+      ],
+      [
+        1.0,
+        -0.708627720445211,
+        0.41828323299557085
+      ],
+      [
+        1.0,
+        0.14076417769824595,
+        0.6698285640637829
+      ]
+    ],
+    "weights": [
+      0.9416340625328826,
+      -0.7878669613709516,
+      -0.7090778550863673,
+      0.6417306624082528
+    ]
+  },
+  "runtime_seconds": 0.07826569999451749,
+  "tried": [
+    {
+      "target_rank": 4,
+      "chart": "identity",
+      "branch": "axial",
+      "extraction": [
+        {
+          "rank": 4,
+          "axis": "b",
+          "recurrence": "square",
+          "status": "accepted",
+          "moment_error": 1.3736879252851135e-13,
+          "ordinary_relative_error": 2.197719084274509e-13,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 4,
+          "axis": "b",
+          "recurrence": "all",
+          "status": "accepted",
+          "moment_error": 1.761016347790237e-14,
+          "ordinary_relative_error": 4.055756590306797e-14,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 4,
+          "axis": "c",
+          "recurrence": "square",
+          "status": "accepted",
+          "moment_error": 2.0964907162747978e-14,
+          "ordinary_relative_error": 3.7015435022512195e-14,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 4,
+          "axis": "c",
+          "recurrence": "all",
+          "status": "accepted",
+          "moment_error": 1.2209421052720124e-14,
+          "ordinary_relative_error": 1.9550880713393743e-14,
+          "refined": false,
+          "nfev": 0
+        }
+      ],
+      "candidate_count": 4,
+      "audit_rejections": [],
+      "refinement_trials": []
+    }
+  ]
+}

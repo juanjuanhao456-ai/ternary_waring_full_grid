@@ -1,0 +1,247 @@
+{
+  "status": "success",
+  "chart": "identity",
+  "branch": "adaptive_joint",
+  "terms": 6,
+  "basis_degree": 3,
+  "transformed_audit": {
+    "case_id": "extreme_d08_tiny_gap_3x2_i01",
+    "terms": 6,
+    "moment_residual": 1.8110413306475713e-10,
+    "ordinary_relative_residual": 3.336630241463517e-10
+  },
+  "original_audit": {
+    "moment_residual": 3.099900402343302e-11,
+    "ordinary_relative_residual": 7.48501393346965e-11,
+    "factors": [
+      [
+        1.0,
+        -0.7100000000191016,
+        -0.3666671224584003
+      ],
+      [
+        1.0,
+        -0.7099999999828488,
+        -0.36766712236598453
+      ],
+      [
+        1.0,
+        -0.04000000021102761,
+        -0.36666712246203303
+      ],
+      [
+        1.0,
+        -0.039999999786690665,
+        -0.36766712235678256
+      ],
+      [
+        1.0,
+        0.6399999999610381,
+        -0.36766712235893895
+      ],
+      [
+        1.0,
+        0.639999999962178,
+        -0.36666712236075055
+      ]
+    ],
+    "weights": [
+      0.2960713477718799,
+      -0.33000125471284736,
+      0.32001811546585923,
+      -0.3158004190942144,
+      0.3560557000771985,
+      0.36953283040597246
+    ]
+  },
+  "grid": {
+    "grid_m": 9,
+    "grid_n": 9,
+    "b": [
+      -0.7100000000191016,
+      -0.04000000021102761,
+      0.6399999999610381,
+      -0.997,
+      -0.8862222222222222,
+      -0.7754444444444444,
+      -0.6646666666666666,
+      -0.5538888888888889,
+      -0.4431111111111111
+    ],
+    "c": [
+      -0.3666671224584003,
+      -0.36766712236598453,
+      -0.997,
+      -0.8862222222222222,
+      -0.7754444444444444,
+      -0.6646666666666666,
+      -0.5538888888888889,
+      -0.4431111111111111,
+      -0.33233333333333326
+    ],
+    "terms_data": [
+      {
+        "p": 0,
+        "q": 0,
+        "b": -0.7100000000191016,
+        "c": -0.3666671224584003,
+        "weight": {
+          "real": 0.2960713477718799,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 0,
+        "q": 1,
+        "b": -0.7100000000191016,
+        "c": -0.36766712236598453,
+        "weight": {
+          "real": -0.33000125471284736,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 0,
+        "b": -0.04000000021102761,
+        "c": -0.3666671224584003,
+        "weight": {
+          "real": 0.32001811546585923,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "b": -0.04000000021102761,
+        "c": -0.36766712236598453,
+        "weight": {
+          "real": -0.3158004190942144,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 2,
+        "q": 1,
+        "b": 0.6399999999610381,
+        "c": -0.36766712236598453,
+        "weight": {
+          "real": 0.3560557000771985,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 2,
+        "q": 0,
+        "b": 0.6399999999610381,
+        "c": -0.3666671224584003,
+        "weight": {
+          "real": 0.36953283040597246,
+          "imag": 0.0
+        }
+      }
+    ],
+    "terms": 6,
+    "gamma_support": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        0
+      ]
+    ]
+  },
+  "case_id": "extreme_d08_tiny_gap_3x2_i01",
+  "degree": 8,
+  "group": "tiny_gap_3x2",
+  "construction_terms": 6,
+  "numerical_rank_lower_bound": 6,
+  "runtime_seconds": 0.02536339999642223,
+  "tried": [
+    {
+      "chart": "identity",
+      "branch": "axial",
+      "attempts": [],
+      "accepted_by_extractor": 0
+    },
+    {
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "attempts": [
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": 0.37,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": 1.13,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": -0.71,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": 0.37,
+          "status": "accepted",
+          "moment_error": 3.099900402343302e-11,
+          "ordinary_relative_error": 7.48501393346965e-11,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": 1.13,
+          "status": "accepted",
+          "moment_error": 3.100900436670881e-11,
+          "ordinary_relative_error": 7.489159768850832e-11,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": -0.71,
+          "status": "accepted",
+          "moment_error": 3.100106904762861e-11,
+          "ordinary_relative_error": 7.486508999484659e-11,
+          "refined": false,
+          "nfev": 0
+        }
+      ],
+      "accepted_by_extractor": 3
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "attempts": [
+    {
+      "axis": "b",
+      "moment_error": 1.0253091139281948e-14,
+      "nfev": 0,
+      "ordinary_relative_error": 1.1557083276670507e-14,
+      "rank": 3,
+      "recurrence": "square",
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "axis": "b",
+      "moment_error": 9.01761106126546e-15,
+      "nfev": 0,
+      "ordinary_relative_error": 1.2271152067288198e-14,
+      "rank": 3,
+      "recurrence": "all",
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "axis": "c",
+      "moment_error": 2.8926018508161683e-15,
+      "nfev": 0,
+      "ordinary_relative_error": 4.144037115048443e-15,
+      "rank": 3,
+      "recurrence": "square",
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "axis": "c",
+      "moment_error": 9.435077901179799e-16,
+      "nfev": 0,
+      "ordinary_relative_error": 9.245584419640661e-16,
+      "rank": 3,
+      "recurrence": "all",
+      "refined": false,
+      "status": "accepted"
+    }
+  ],
+  "axis": "c",
+  "b": [
+    -0.7831598124436084,
+    0.411436762731848,
+    -0.46583686331918195,
+    -0.999,
+    -0.888,
+    -0.777,
+    -0.6659999999999999,
+    -0.5549999999999999,
+    -0.44399999999999995
+  ],
+  "c": [
+    -0.6264430835592676,
+    -0.03146759554776696,
+    0.6206435720944599,
+    -0.999,
+    -0.888,
+    -0.777,
+    -0.6659999999999999,
+    -0.5549999999999999,
+    -0.44399999999999995
+  ],
+  "case_id": "fresh_d08_r3_generic_i00",
+  "degree": 8,
+  "gamma_support": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "gap_to_planted": 0,
+  "grid_m": 9,
+  "grid_n": 9,
+  "group": "generic",
+  "independent_audit": {
+    "case_id": "fresh_d08_r3_generic_i00",
+    "moment_residual": 9.435077901179799e-16,
+    "ordinary_relative_residual": 9.632154177817467e-16,
+    "terms": 3
+  },
+  "method": "known_moment_annihilating_polynomial_then_sparse_full_grid_embedding",
+  "moment_residual": 9.435077901179799e-16,
+  "nfev": 0,
+  "ordinary_relative_residual": 9.245584419640661e-16,
+  "planted_terms_for_evaluation_only": 3,
+  "rank_lower_bound_from_input": 3,
+  "recurrence": "all",
+  "refined": false,
+  "runtime_seconds": 0.004209599981550127,
+  "status": "success",
+  "success": true,
+  "terms": 3,
+  "terms_data": [
+    {
+      "b": -0.7831598124436084,
+      "c": -0.6264430835592676,
+      "p": 0,
+      "q": 0,
+      "weight": {
+        "imag": 0.0,
+        "real": -0.39989180953456105
+      }
+    },
+    {
+      "b": 0.411436762731848,
+      "c": -0.03146759554776696,
+      "p": 1,
+      "q": 1,
+      "weight": {
+        "imag": 0.0,
+        "real": 0.41292578483082176
+      }
+    },
+    {
+      "b": -0.46583686331918195,
+      "c": 0.6206435720944599,
+      "p": 2,
+      "q": 2,
+      "weight": {
+        "imag": 0.0,
+        "real": 0.48734685507830056
+      }
+    }
+  ]
+}

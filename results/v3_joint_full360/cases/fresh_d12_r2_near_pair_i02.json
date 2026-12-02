@@ -1,0 +1,133 @@
+{
+  "axial_attempts": [
+    {
+      "axis": "b",
+      "moment_error": 1.0119995515467004e-12,
+      "nfev": 0,
+      "ordinary_relative_error": 2.3555889943699804e-12,
+      "rank": 2,
+      "recurrence": "square",
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "axis": "b",
+      "moment_error": 8.504532628144071e-13,
+      "nfev": 0,
+      "ordinary_relative_error": 1.9778975067523053e-12,
+      "rank": 2,
+      "recurrence": "all",
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "axis": "c",
+      "moment_error": 4.523959140706086e-15,
+      "nfev": 0,
+      "ordinary_relative_error": 4.2971609606317754e-15,
+      "rank": 2,
+      "recurrence": "square",
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "axis": "c",
+      "moment_error": 1.0673944334034085e-14,
+      "nfev": 0,
+      "ordinary_relative_error": 1.9970680997806433e-15,
+      "rank": 2,
+      "recurrence": "all",
+      "refined": false,
+      "status": "accepted"
+    }
+  ],
+  "axis": "c",
+  "b": [
+    -0.2151140698974956,
+    -0.21275248303866817,
+    -0.999,
+    -0.9221538461538461,
+    -0.8453076923076923,
+    -0.7684615384615385,
+    -0.6916153846153846,
+    -0.6147692307692307,
+    -0.537923076923077,
+    -0.46107692307692305,
+    -0.38423076923076926,
+    -0.3073846153846155,
+    -0.23053846153846158
+  ],
+  "c": [
+    -0.5879804647069836,
+    -0.5606543550469063,
+    -0.999,
+    -0.9221538461538461,
+    -0.8453076923076923,
+    -0.7684615384615385,
+    -0.6916153846153846,
+    -0.6147692307692307,
+    -0.537923076923077,
+    -0.46107692307692305,
+    -0.38423076923076926,
+    -0.3073846153846155,
+    -0.23053846153846158
+  ],
+  "case_id": "fresh_d12_r2_near_pair_i02",
+  "degree": 12,
+  "gamma_support": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "gap_to_planted": 0,
+  "grid_m": 13,
+  "grid_n": 13,
+  "group": "near_pair",
+  "independent_audit": {
+    "case_id": "fresh_d12_r2_near_pair_i02",
+    "moment_residual": 4.523959140706086e-15,
+    "ordinary_relative_residual": 3.912275481296614e-15,
+    "terms": 2
+  },
+  "joint_attempts": [],
+  "method": "axial_then_joint_known_moment_sparse_support",
+  "moment_residual": 4.523959140706086e-15,
+  "nfev": 0,
+  "ordinary_relative_residual": 4.2971609606317754e-15,
+  "planted_terms_for_evaluation_only": 2,
+  "rank_lower_bound_from_input": 2,
+  "recurrence": "square",
+  "refined": false,
+  "runtime_seconds": 0.00630419998196885,
+  "selected_branch": "axial",
+  "status": "success",
+  "success": true,
+  "terms": 2,
+  "terms_data": [
+    {
+      "b": -0.2151140698974956,
+      "c": -0.5879804647069836,
+      "p": 0,
+      "q": 0,
+      "weight": {
+        "imag": 0.0,
+        "real": 10.347643509092434
+      }
+    },
+    {
+      "b": -0.21275248303866817,
+      "c": -0.5606543550469063,
+      "p": 1,
+      "q": 1,
+      "weight": {
+        "imag": 0.0,
+        "real": -9.906103354532512
+      }
+    }
+  ]
+}

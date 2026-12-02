@@ -1,0 +1,145 @@
+{
+  "attempts": [
+    {
+      "axis": "b",
+      "moment_error": 3.876275125338738e-14,
+      "nfev": 0,
+      "ordinary_relative_error": 3.936061272576186e-14,
+      "rank": 3,
+      "recurrence": "square",
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "axis": "b",
+      "moment_error": 1.9367384535236673e-13,
+      "nfev": 0,
+      "ordinary_relative_error": 2.277973169121141e-13,
+      "rank": 3,
+      "recurrence": "all",
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "axis": "c",
+      "moment_error": 1.3959567092394871e-15,
+      "nfev": 0,
+      "ordinary_relative_error": 3.3977342078463436e-15,
+      "rank": 3,
+      "recurrence": "square",
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "axis": "c",
+      "moment_error": 1.3611295519689114e-15,
+      "nfev": 0,
+      "ordinary_relative_error": 1.2433828036536968e-15,
+      "rank": 3,
+      "recurrence": "all",
+      "refined": false,
+      "status": "accepted"
+    }
+  ],
+  "axis": "c",
+  "b": [
+    -0.2582686265307532,
+    -0.0021187905221992345,
+    -0.42608780463713414,
+    -0.999,
+    -0.9221538461538461,
+    -0.8453076923076923,
+    -0.7684615384615385,
+    -0.6916153846153846,
+    -0.6147692307692307,
+    -0.537923076923077,
+    -0.46107692307692305,
+    -0.38423076923076926,
+    -0.3073846153846155
+  ],
+  "c": [
+    -0.22393008792450372,
+    0.1878435525823574,
+    0.8196008630083658,
+    -0.999,
+    -0.9221538461538461,
+    -0.8453076923076923,
+    -0.7684615384615385,
+    -0.6916153846153846,
+    -0.6147692307692307,
+    -0.537923076923077,
+    -0.46107692307692305,
+    -0.38423076923076926,
+    -0.3073846153846155
+  ],
+  "case_id": "fresh_d12_r3_generic_i04",
+  "degree": 12,
+  "gamma_support": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "gap_to_planted": 0,
+  "grid_m": 13,
+  "grid_n": 13,
+  "group": "generic",
+  "independent_audit": {
+    "case_id": "fresh_d12_r3_generic_i04",
+    "moment_residual": 1.3611295519689114e-15,
+    "ordinary_relative_residual": 1.2865308181536177e-15,
+    "terms": 3
+  },
+  "method": "known_moment_annihilating_polynomial_then_sparse_full_grid_embedding",
+  "moment_residual": 1.3611295519689114e-15,
+  "nfev": 0,
+  "ordinary_relative_residual": 1.2433828036536968e-15,
+  "planted_terms_for_evaluation_only": 3,
+  "rank_lower_bound_from_input": 3,
+  "recurrence": "all",
+  "refined": false,
+  "runtime_seconds": 0.005461000022478402,
+  "status": "success",
+  "success": true,
+  "terms": 3,
+  "terms_data": [
+    {
+      "b": -0.2582686265307532,
+      "c": -0.22393008792450372,
+      "p": 0,
+      "q": 0,
+      "weight": {
+        "imag": 0.0,
+        "real": 0.8516361989684033
+      }
+    },
+    {
+      "b": -0.0021187905221992345,
+      "c": 0.1878435525823574,
+      "p": 1,
+      "q": 1,
+      "weight": {
+        "imag": 0.0,
+        "real": -0.9130432605941883
+      }
+    },
+    {
+      "b": -0.42608780463713414,
+      "c": 0.8196008630083658,
+      "p": 2,
+      "q": 2,
+      "weight": {
+        "imag": 0.0,
+        "real": 0.547410619966509
+      }
+    }
+  ]
+}

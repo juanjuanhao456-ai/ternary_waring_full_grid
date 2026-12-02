@@ -1,0 +1,191 @@
+{
+  "case_id": "broad_d08_generic_r4_i01",
+  "degree": 8,
+  "group": "generic_r4",
+  "construction_terms": 4,
+  "numerical_rank_lower_bound": 4,
+  "status": "success",
+  "terms": 4,
+  "chart": "identity",
+  "branch": "axial",
+  "refinement": "direct",
+  "refinement_diagnostics": null,
+  "grid": {
+    "grid_m": 9,
+    "grid_n": 9,
+    "b": [
+      -0.49431655170257144,
+      -0.20708945484247498,
+      -0.7438786671199478,
+      0.15212621545412797,
+      -0.997,
+      -0.8862222222222222,
+      -0.7754444444444444,
+      -0.6646666666666666,
+      -0.5538888888888889
+    ],
+    "c": [
+      -0.5724761500809358,
+      0.13336829346190157,
+      0.428534564646931,
+      0.6684708763903168,
+      -0.997,
+      -0.8862222222222222,
+      -0.7754444444444444,
+      -0.6646666666666666,
+      -0.5538888888888889
+    ],
+    "terms_data": [
+      {
+        "p": 0,
+        "q": 0,
+        "b": -0.49431655170257144,
+        "c": -0.5724761500809358,
+        "weight": {
+          "real": 0.8063157524444872,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "b": -0.20708945484247498,
+        "c": 0.13336829346190157,
+        "weight": {
+          "real": -0.7993095940875157,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 2,
+        "q": 2,
+        "b": -0.7438786671199478,
+        "c": 0.428534564646931,
+        "weight": {
+          "real": -0.6160567177457787,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 3,
+        "q": 3,
+        "b": 0.15212621545412797,
+        "c": 0.6684708763903168,
+        "weight": {
+          "real": 0.5512149332308954,
+          "imag": 0.0
+        }
+      }
+    ],
+    "terms": 4,
+    "gamma_support": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ]
+    ]
+  },
+  "transformed_audit": {
+    "case_id": "broad_d08_generic_r4_i01",
+    "terms": 4,
+    "moment_residual": 1.1318570993754728e-14,
+    "ordinary_relative_residual": 1.1280777305737702e-14
+  },
+  "original_audit": {
+    "moment_residual": 1.1318570993754728e-14,
+    "ordinary_relative_residual": 1.1328247486853138e-14,
+    "factors": [
+      [
+        1.0,
+        -0.49431655170257144,
+        -0.5724761500809358
+      ],
+      [
+        1.0,
+        -0.20708945484247498,
+        0.13336829346190157
+      ],
+      [
+        1.0,
+        -0.7438786671199478,
+        0.428534564646931
+      ],
+      [
+        1.0,
+        0.15212621545412797,
+        0.6684708763903168
+      ]
+    ],
+    "weights": [
+      0.8063157524444872,
+      -0.7993095940875157,
+      -0.6160567177457787,
+      0.5512149332308954
+    ]
+  },
+  "runtime_seconds": 0.02445689999149181,
+  "tried": [
+    {
+      "target_rank": 4,
+      "chart": "identity",
+      "branch": "axial",
+      "extraction": [
+        {
+          "rank": 4,
+          "axis": "b",
+          "recurrence": "square",
+          "status": "accepted",
+          "moment_error": 3.673138657933794e-14,
+          "ordinary_relative_error": 4.5921704833659165e-14,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 4,
+          "axis": "b",
+          "recurrence": "all",
+          "status": "accepted",
+          "moment_error": 1.511469325649814e-14,
+          "ordinary_relative_error": 3.3281779208708235e-14,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 4,
+          "axis": "c",
+          "recurrence": "square",
+          "status": "accepted",
+          "moment_error": 2.2730635223993716e-14,
+          "ordinary_relative_error": 2.4139714238076495e-14,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 4,
+          "axis": "c",
+          "recurrence": "all",
+          "status": "accepted",
+          "moment_error": 1.1318570993754728e-14,
+          "ordinary_relative_error": 1.1328247486853138e-14,
+          "refined": false,
+          "nfev": 0
+        }
+      ],
+      "candidate_count": 4,
+      "audit_rejections": [],
+      "refinement_trials": []
+    }
+  ]
+}

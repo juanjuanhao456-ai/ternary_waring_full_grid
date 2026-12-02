@@ -1,0 +1,247 @@
+{
+  "status": "success",
+  "chart": "identity",
+  "branch": "adaptive_joint",
+  "terms": 6,
+  "basis_degree": 3,
+  "transformed_audit": {
+    "case_id": "boundary_d08_cartesian_2x3_i00",
+    "terms": 6,
+    "moment_residual": 7.501651164599271e-16,
+    "ordinary_relative_residual": 5.733444234471489e-16
+  },
+  "original_audit": {
+    "moment_residual": 6.881431786639679e-16,
+    "ordinary_relative_residual": 5.237933804468961e-16,
+    "factors": [
+      [
+        1.0,
+        -0.6728886954052834,
+        0.022716734470460635
+      ],
+      [
+        1.0,
+        -0.6728886954052831,
+        -0.7028138723431729
+      ],
+      [
+        1.0,
+        -0.6728886954052831,
+        0.7123569103893442
+      ],
+      [
+        1.0,
+        0.6071201763888472,
+        -0.7028138723431729
+      ],
+      [
+        1.0,
+        0.6071201763888472,
+        0.7123569103893442
+      ],
+      [
+        1.0,
+        0.6071201763888473,
+        0.02271673447046067
+      ]
+    ],
+    "weights": [
+      -0.22148158144331578,
+      0.26582431332884404,
+      0.2418974679691601,
+      -0.350941237352251,
+      0.3355468869290417,
+      0.27088031114021843
+    ]
+  },
+  "grid": {
+    "grid_m": 9,
+    "grid_n": 9,
+    "b": [
+      -0.6728886954052834,
+      0.6071201763888472,
+      -0.997,
+      -0.8862222222222222,
+      -0.7754444444444444,
+      -0.6646666666666666,
+      -0.5538888888888889,
+      -0.4431111111111111,
+      -0.33233333333333326
+    ],
+    "c": [
+      0.022716734470460635,
+      -0.7028138723431729,
+      0.7123569103893442,
+      -0.997,
+      -0.8862222222222222,
+      -0.7754444444444444,
+      -0.6646666666666666,
+      -0.5538888888888889,
+      -0.4431111111111111
+    ],
+    "terms_data": [
+      {
+        "p": 0,
+        "q": 0,
+        "b": -0.6728886954052834,
+        "c": 0.022716734470460635,
+        "weight": {
+          "real": -0.22148158144331578,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 0,
+        "q": 1,
+        "b": -0.6728886954052834,
+        "c": -0.7028138723431729,
+        "weight": {
+          "real": 0.26582431332884404,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 0,
+        "q": 2,
+        "b": -0.6728886954052834,
+        "c": 0.7123569103893442,
+        "weight": {
+          "real": 0.2418974679691601,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "b": 0.6071201763888472,
+        "c": -0.7028138723431729,
+        "weight": {
+          "real": -0.350941237352251,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 2,
+        "b": 0.6071201763888472,
+        "c": 0.7123569103893442,
+        "weight": {
+          "real": 0.3355468869290417,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 0,
+        "b": 0.6071201763888472,
+        "c": 0.022716734470460635,
+        "weight": {
+          "real": 0.27088031114021843,
+          "imag": 0.0
+        }
+      }
+    ],
+    "terms": 6,
+    "gamma_support": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  "case_id": "boundary_d08_cartesian_2x3_i00",
+  "degree": 8,
+  "group": "cartesian_2x3",
+  "construction_terms": 6,
+  "numerical_rank_lower_bound": 6,
+  "runtime_seconds": 0.023108000023057684,
+  "tried": [
+    {
+      "chart": "identity",
+      "branch": "axial",
+      "attempts": [],
+      "accepted_by_extractor": 0
+    },
+    {
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "attempts": [
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": 0.37,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": 1.13,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": -0.71,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": 0.37,
+          "status": "accepted",
+          "moment_error": 7.809416053806604e-16,
+          "ordinary_relative_error": 6.702989480830533e-16,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": 1.13,
+          "status": "accepted",
+          "moment_error": 6.881431786639679e-16,
+          "ordinary_relative_error": 5.237933804468961e-16,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": -0.71,
+          "status": "accepted",
+          "moment_error": 7.283545925213915e-16,
+          "ordinary_relative_error": 8.595342040117211e-16,
+          "refined": false,
+          "nfev": 0
+        }
+      ],
+      "accepted_by_extractor": 3
+    }
+  ]
+}

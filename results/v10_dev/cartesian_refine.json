@@ -1,0 +1,314 @@
+[
+  {
+    "case_id": "extreme_d08_tiny_gap_2x3_i02",
+    "candidates": 3,
+    "trials": [
+      {
+        "status": "success",
+        "nfev": 3,
+        "shape": [
+          2,
+          3
+        ],
+        "initial_within_b": 3.2399948279859814e-09,
+        "initial_within_c": 6.038484136328126e-09,
+        "audit": {
+          "case_id": "extreme_d08_tiny_gap_2x3_i02",
+          "terms": 6,
+          "moment_residual": 1.296799761720528e-16,
+          "ordinary_relative_residual": 1.6491751258400548e-16
+        }
+      },
+      {
+        "status": "rejected",
+        "shape": [
+          3,
+          2
+        ],
+        "exception": "Inferred Cartesian grid has a missing or duplicate cell"
+      },
+      {
+        "status": "success",
+        "nfev": 3,
+        "shape": [
+          2,
+          3
+        ],
+        "initial_within_b": 3.239455814707526e-09,
+        "initial_within_c": 6.037138788883567e-09,
+        "audit": {
+          "case_id": "extreme_d08_tiny_gap_2x3_i02",
+          "terms": 6,
+          "moment_residual": 1.4551896203510525e-16,
+          "ordinary_relative_residual": 8.812210361427426e-17
+        }
+      },
+      {
+        "status": "rejected",
+        "shape": [
+          3,
+          2
+        ],
+        "exception": "Inferred Cartesian grid has a missing or duplicate cell"
+      },
+      {
+        "status": "success",
+        "nfev": 3,
+        "shape": [
+          2,
+          3
+        ],
+        "initial_within_b": 3.2393829840771105e-09,
+        "initial_within_c": 6.0379745127348006e-09,
+        "audit": {
+          "case_id": "extreme_d08_tiny_gap_2x3_i02",
+          "terms": 6,
+          "moment_residual": 2.1361096405498633e-16,
+          "ordinary_relative_residual": 1.1294375376298052e-16
+        }
+      },
+      {
+        "status": "rejected",
+        "shape": [
+          3,
+          2
+        ],
+        "exception": "Inferred Cartesian grid has a missing or duplicate cell"
+      }
+    ]
+  },
+  {
+    "case_id": "extreme_d08_tiny_gap_3x2_i02",
+    "candidates": 3,
+    "trials": [
+      {
+        "status": "rejected",
+        "shape": [
+          2,
+          3
+        ],
+        "exception": "Recovered nodes do not show a shared Cartesian pattern"
+      },
+      {
+        "status": "success",
+        "nfev": 14,
+        "shape": [
+          3,
+          2
+        ],
+        "initial_within_b": 4.5451142849373127e-13,
+        "initial_within_c": 5.990833829017106e-09,
+        "audit": {
+          "case_id": "extreme_d08_tiny_gap_3x2_i02",
+          "terms": 6,
+          "moment_residual": 1.330022074495022e-16,
+          "ordinary_relative_residual": 6.659104097743821e-16
+        }
+      },
+      {
+        "status": "rejected",
+        "shape": [
+          2,
+          3
+        ],
+        "exception": "Inferred Cartesian grid has a missing or duplicate cell"
+      },
+      {
+        "status": "success",
+        "nfev": 4,
+        "shape": [
+          3,
+          2
+        ],
+        "initial_within_b": 3.8971603721904557e-13,
+        "initial_within_c": 5.989268858641594e-09,
+        "audit": {
+          "case_id": "extreme_d08_tiny_gap_3x2_i02",
+          "terms": 6,
+          "moment_residual": 1.381443107291876e-16,
+          "ordinary_relative_residual": 1.016283891219224e-15
+        }
+      },
+      {
+        "status": "rejected",
+        "shape": [
+          2,
+          3
+        ],
+        "exception": "Inferred Cartesian grid has a missing or duplicate cell"
+      },
+      {
+        "status": "success",
+        "nfev": 12,
+        "shape": [
+          3,
+          2
+        ],
+        "initial_within_b": 6.242784067467255e-13,
+        "initial_within_c": 5.990519913456893e-09,
+        "audit": {
+          "case_id": "extreme_d08_tiny_gap_3x2_i02",
+          "terms": 6,
+          "moment_residual": 2.003649093472684e-16,
+          "ordinary_relative_residual": 1.0823884095192823e-15
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "extreme_d12_tiny_gap_2x3_i02",
+    "candidates": 3,
+    "trials": [
+      {
+        "status": "success",
+        "nfev": 3,
+        "shape": [
+          2,
+          3
+        ],
+        "initial_within_b": 2.184626091139563e-09,
+        "initial_within_c": 7.946048159734875e-09,
+        "audit": {
+          "case_id": "extreme_d12_tiny_gap_2x3_i02",
+          "terms": 6,
+          "moment_residual": 1.0171190887772851e-16,
+          "ordinary_relative_residual": 1.0373455889400543e-16
+        }
+      },
+      {
+        "status": "rejected",
+        "shape": [
+          3,
+          2
+        ],
+        "exception": "Recovered nodes do not show a shared Cartesian pattern"
+      },
+      {
+        "status": "success",
+        "nfev": 3,
+        "shape": [
+          2,
+          3
+        ],
+        "initial_within_b": 2.1846180420226347e-09,
+        "initial_within_c": 7.943731679393995e-09,
+        "audit": {
+          "case_id": "extreme_d12_tiny_gap_2x3_i02",
+          "terms": 6,
+          "moment_residual": 1.2429832108231645e-16,
+          "ordinary_relative_residual": 1.425524221258475e-16
+        }
+      },
+      {
+        "status": "rejected",
+        "shape": [
+          3,
+          2
+        ],
+        "exception": "Recovered nodes do not show a shared Cartesian pattern"
+      },
+      {
+        "status": "success",
+        "nfev": 3,
+        "shape": [
+          2,
+          3
+        ],
+        "initial_within_b": 2.1849513864857784e-09,
+        "initial_within_c": 7.945094245703777e-09,
+        "audit": {
+          "case_id": "extreme_d12_tiny_gap_2x3_i02",
+          "terms": 6,
+          "moment_residual": 9.268875958133434e-17,
+          "ordinary_relative_residual": 2.068966154022849e-16
+        }
+      },
+      {
+        "status": "rejected",
+        "shape": [
+          3,
+          2
+        ],
+        "exception": "Recovered nodes do not show a shared Cartesian pattern"
+      }
+    ]
+  },
+  {
+    "case_id": "extreme_d12_tiny_gap_3x2_i02",
+    "candidates": 3,
+    "trials": [
+      {
+        "status": "rejected",
+        "shape": [
+          2,
+          3
+        ],
+        "exception": "Inferred Cartesian grid has a missing or duplicate cell"
+      },
+      {
+        "status": "success",
+        "nfev": 14,
+        "shape": [
+          3,
+          2
+        ],
+        "initial_within_b": 1.0043632592271479e-12,
+        "initial_within_c": 5.519464385539408e-09,
+        "audit": {
+          "case_id": "extreme_d12_tiny_gap_3x2_i02",
+          "terms": 6,
+          "moment_residual": 1.762552690904293e-16,
+          "ordinary_relative_residual": 1.5804125347169328e-15
+        }
+      },
+      {
+        "status": "rejected",
+        "shape": [
+          2,
+          3
+        ],
+        "exception": "Inferred Cartesian grid has a missing or duplicate cell"
+      },
+      {
+        "status": "success",
+        "nfev": 16,
+        "shape": [
+          3,
+          2
+        ],
+        "initial_within_b": 1.361577517400292e-12,
+        "initial_within_c": 5.519616375071479e-09,
+        "audit": {
+          "case_id": "extreme_d12_tiny_gap_3x2_i02",
+          "terms": 6,
+          "moment_residual": 1.2097623133353185e-16,
+          "ordinary_relative_residual": 1.2204383852391454e-15
+        }
+      },
+      {
+        "status": "rejected",
+        "shape": [
+          2,
+          3
+        ],
+        "exception": "Inferred Cartesian grid has a missing or duplicate cell"
+      },
+      {
+        "status": "success",
+        "nfev": 16,
+        "shape": [
+          3,
+          2
+        ],
+        "initial_within_b": 1.1337111804898825e-12,
+        "initial_within_c": 5.520808366021868e-09,
+        "audit": {
+          "case_id": "extreme_d12_tiny_gap_3x2_i02",
+          "terms": 6,
+          "moment_residual": 7.368055463447866e-17,
+          "ordinary_relative_residual": 1.6417367004794053e-15
+        }
+      }
+    ]
+  }
+]

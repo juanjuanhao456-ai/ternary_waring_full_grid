@@ -1,0 +1,557 @@
+{
+  "report": {
+    "planned": 48,
+    "verified_successes": 48,
+    "non_successes": [],
+    "audit_failures": [],
+    "audit_passed": true,
+    "by_group_and_chart": {
+      "close_2x3": {
+        "identity": 12
+      },
+      "close_3x2": {
+        "identity": 12
+      },
+      "linear_chart_r4": {
+        "identity": 12
+      },
+      "linear_chart_r6": {
+        "identity": 12
+      }
+    },
+    "max_moment_residual": 6.932719553058908e-10,
+    "max_ordinary_relative_residual": 2.021135655503618e-10,
+    "median_solver_seconds": 0.04694250000466127,
+    "max_solver_seconds": 2.8585259999963455
+  },
+  "verified_cases": [
+    {
+      "case_id": "stress_d08_close_2x3_i00",
+      "degree": 8,
+      "group": "close_2x3",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.022300499986158684,
+      "moment_residual": 2.5804372206977036e-15,
+      "ordinary_relative_residual": 4.5328600844531696e-15
+    },
+    {
+      "case_id": "stress_d08_close_2x3_i01",
+      "degree": 8,
+      "group": "close_2x3",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.027613599988399073,
+      "moment_residual": 1.3457355282556231e-14,
+      "ordinary_relative_residual": 2.2501696598246188e-14
+    },
+    {
+      "case_id": "stress_d08_close_2x3_i02",
+      "degree": 8,
+      "group": "close_2x3",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.02840979999746196,
+      "moment_residual": 6.667523533982472e-15,
+      "ordinary_relative_residual": 1.0086405940492156e-14
+    },
+    {
+      "case_id": "stress_d08_close_2x3_i03",
+      "degree": 8,
+      "group": "close_2x3",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.025823399977525696,
+      "moment_residual": 2.2541636980409677e-14,
+      "ordinary_relative_residual": 5.955769868909152e-14
+    },
+    {
+      "case_id": "stress_d08_close_3x2_i00",
+      "degree": 8,
+      "group": "close_3x2",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.025877399981254712,
+      "moment_residual": 2.5189862051509235e-15,
+      "ordinary_relative_residual": 7.294713339825248e-15
+    },
+    {
+      "case_id": "stress_d08_close_3x2_i01",
+      "degree": 8,
+      "group": "close_3x2",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.028707199991913512,
+      "moment_residual": 2.0026855441525378e-14,
+      "ordinary_relative_residual": 2.7704256072161097e-14
+    },
+    {
+      "case_id": "stress_d08_close_3x2_i02",
+      "degree": 8,
+      "group": "close_3x2",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.025440900004468858,
+      "moment_residual": 9.458003502511644e-15,
+      "ordinary_relative_residual": 5.02902417471008e-14
+    },
+    {
+      "case_id": "stress_d08_close_3x2_i03",
+      "degree": 8,
+      "group": "close_3x2",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.019823299982817844,
+      "moment_residual": 5.528990250503002e-14,
+      "ordinary_relative_residual": 1.8595939234273394e-13
+    },
+    {
+      "case_id": "stress_d08_linear_chart_r4_i00",
+      "degree": 8,
+      "group": "linear_chart_r4",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 4,
+      "runtime_seconds": 0.021966800006339327,
+      "moment_residual": 2.2970806380840796e-13,
+      "ordinary_relative_residual": 3.375132739012755e-13
+    },
+    {
+      "case_id": "stress_d08_linear_chart_r4_i01",
+      "degree": 8,
+      "group": "linear_chart_r4",
+      "chart": "identity",
+      "branch": "axial",
+      "terms": 4,
+      "runtime_seconds": 0.03887109999777749,
+      "moment_residual": 9.443385848845689e-17,
+      "ordinary_relative_residual": 2.236323885632073e-16
+    },
+    {
+      "case_id": "stress_d08_linear_chart_r4_i02",
+      "degree": 8,
+      "group": "linear_chart_r4",
+      "chart": "identity",
+      "branch": "axial",
+      "terms": 4,
+      "runtime_seconds": 0.029373500001383945,
+      "moment_residual": 8.680050009742242e-17,
+      "ordinary_relative_residual": 2.7747099391078767e-16
+    },
+    {
+      "case_id": "stress_d08_linear_chart_r4_i03",
+      "degree": 8,
+      "group": "linear_chart_r4",
+      "chart": "identity",
+      "branch": "axial",
+      "terms": 4,
+      "runtime_seconds": 0.017833499994594604,
+      "moment_residual": 2.598375896975401e-13,
+      "ordinary_relative_residual": 3.886391919884889e-13
+    },
+    {
+      "case_id": "stress_d08_linear_chart_r6_i00",
+      "degree": 8,
+      "group": "linear_chart_r6",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.03181040001800284,
+      "moment_residual": 4.6360602503379593e-14,
+      "ordinary_relative_residual": 1.5661420432581205e-13
+    },
+    {
+      "case_id": "stress_d08_linear_chart_r6_i01",
+      "degree": 8,
+      "group": "linear_chart_r6",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.030435499997111037,
+      "moment_residual": 4.6647541576234116e-14,
+      "ordinary_relative_residual": 1.7724591690343113e-13
+    },
+    {
+      "case_id": "stress_d08_linear_chart_r6_i02",
+      "degree": 8,
+      "group": "linear_chart_r6",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.03955400001723319,
+      "moment_residual": 1.7983909978129444e-13,
+      "ordinary_relative_residual": 2.1773834991146383e-13
+    },
+    {
+      "case_id": "stress_d08_linear_chart_r6_i03",
+      "degree": 8,
+      "group": "linear_chart_r6",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.026767000003019348,
+      "moment_residual": 7.142331438131435e-15,
+      "ordinary_relative_residual": 3.1631993533043e-14
+    },
+    {
+      "case_id": "stress_d10_close_2x3_i00",
+      "degree": 10,
+      "group": "close_2x3",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.05090519998339005,
+      "moment_residual": 2.553382055539609e-15,
+      "ordinary_relative_residual": 7.86898400311878e-15
+    },
+    {
+      "case_id": "stress_d10_close_2x3_i01",
+      "degree": 10,
+      "group": "close_2x3",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.046748199994908646,
+      "moment_residual": 3.860095656044058e-15,
+      "ordinary_relative_residual": 2.215341154029655e-14
+    },
+    {
+      "case_id": "stress_d10_close_2x3_i02",
+      "degree": 10,
+      "group": "close_2x3",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.049929200002225116,
+      "moment_residual": 2.4819452600557917e-14,
+      "ordinary_relative_residual": 7.05553447777187e-14
+    },
+    {
+      "case_id": "stress_d10_close_2x3_i03",
+      "degree": 10,
+      "group": "close_2x3",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.044392700016032904,
+      "moment_residual": 4.992201988585624e-14,
+      "ordinary_relative_residual": 8.263822970903055e-14
+    },
+    {
+      "case_id": "stress_d10_close_3x2_i00",
+      "degree": 10,
+      "group": "close_3x2",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.03614939999533817,
+      "moment_residual": 2.70173209230578e-15,
+      "ordinary_relative_residual": 8.88422707954966e-15
+    },
+    {
+      "case_id": "stress_d10_close_3x2_i01",
+      "degree": 10,
+      "group": "close_3x2",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.04805780001333915,
+      "moment_residual": 1.2820097353166067e-14,
+      "ordinary_relative_residual": 2.3983485218364145e-14
+    },
+    {
+      "case_id": "stress_d10_close_3x2_i02",
+      "degree": 10,
+      "group": "close_3x2",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.04713680001441389,
+      "moment_residual": 5.345883004747491e-15,
+      "ordinary_relative_residual": 3.279116368747706e-14
+    },
+    {
+      "case_id": "stress_d10_close_3x2_i03",
+      "degree": 10,
+      "group": "close_3x2",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.03988150000805035,
+      "moment_residual": 2.261939818910006e-14,
+      "ordinary_relative_residual": 2.8322901383846904e-13
+    },
+    {
+      "case_id": "stress_d10_linear_chart_r4_i00",
+      "degree": 10,
+      "group": "linear_chart_r4",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 4,
+      "runtime_seconds": 0.04476699998485856,
+      "moment_residual": 1.9374769406210472e-11,
+      "ordinary_relative_residual": 6.430092580304347e-11
+    },
+    {
+      "case_id": "stress_d10_linear_chart_r4_i01",
+      "degree": 10,
+      "group": "linear_chart_r4",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 4,
+      "runtime_seconds": 0.047610700014047325,
+      "moment_residual": 6.367538090924499e-13,
+      "ordinary_relative_residual": 1.5690420371800133e-12
+    },
+    {
+      "case_id": "stress_d10_linear_chart_r4_i02",
+      "degree": 10,
+      "group": "linear_chart_r4",
+      "chart": "identity",
+      "branch": "axial",
+      "terms": 4,
+      "runtime_seconds": 0.04843019999680109,
+      "moment_residual": 8.202797878525122e-17,
+      "ordinary_relative_residual": 5.644300592628419e-16
+    },
+    {
+      "case_id": "stress_d10_linear_chart_r4_i03",
+      "degree": 10,
+      "group": "linear_chart_r4",
+      "chart": "identity",
+      "branch": "axial",
+      "terms": 4,
+      "runtime_seconds": 0.03675850000581704,
+      "moment_residual": 6.290698632378809e-13,
+      "ordinary_relative_residual": 8.46466375137031e-13
+    },
+    {
+      "case_id": "stress_d10_linear_chart_r6_i00",
+      "degree": 10,
+      "group": "linear_chart_r6",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 2.8585259999963455,
+      "moment_residual": 9.237285481713572e-12,
+      "ordinary_relative_residual": 3.481021035147627e-11
+    },
+    {
+      "case_id": "stress_d10_linear_chart_r6_i01",
+      "degree": 10,
+      "group": "linear_chart_r6",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.038889899995410815,
+      "moment_residual": 2.4852668004910193e-13,
+      "ordinary_relative_residual": 6.723621581294844e-13
+    },
+    {
+      "case_id": "stress_d10_linear_chart_r6_i02",
+      "degree": 10,
+      "group": "linear_chart_r6",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.0446687999938149,
+      "moment_residual": 7.806393364298392e-14,
+      "ordinary_relative_residual": 1.1100313355321189e-13
+    },
+    {
+      "case_id": "stress_d10_linear_chart_r6_i03",
+      "degree": 10,
+      "group": "linear_chart_r6",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.05777329998090863,
+      "moment_residual": 2.419063151586941e-13,
+      "ordinary_relative_residual": 3.2910335654757853e-13
+    },
+    {
+      "case_id": "stress_d12_close_2x3_i00",
+      "degree": 12,
+      "group": "close_2x3",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.08292410001740791,
+      "moment_residual": 6.317090651217548e-15,
+      "ordinary_relative_residual": 2.413689078892642e-14
+    },
+    {
+      "case_id": "stress_d12_close_2x3_i01",
+      "degree": 12,
+      "group": "close_2x3",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.09240980001050048,
+      "moment_residual": 1.1326878315010377e-14,
+      "ordinary_relative_residual": 6.637589339517114e-14
+    },
+    {
+      "case_id": "stress_d12_close_2x3_i02",
+      "degree": 12,
+      "group": "close_2x3",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.09022079998976551,
+      "moment_residual": 1.2956677343571387e-14,
+      "ordinary_relative_residual": 4.241410175351085e-14
+    },
+    {
+      "case_id": "stress_d12_close_2x3_i03",
+      "degree": 12,
+      "group": "close_2x3",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.07543919997988269,
+      "moment_residual": 2.57725955445071e-14,
+      "ordinary_relative_residual": 1.3609737673084746e-13
+    },
+    {
+      "case_id": "stress_d12_close_3x2_i00",
+      "degree": 12,
+      "group": "close_3x2",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.08976229999097995,
+      "moment_residual": 3.659491332582784e-15,
+      "ordinary_relative_residual": 5.4747382833259565e-15
+    },
+    {
+      "case_id": "stress_d12_close_3x2_i01",
+      "degree": 12,
+      "group": "close_3x2",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.0911469999991823,
+      "moment_residual": 1.458502107680974e-14,
+      "ordinary_relative_residual": 3.5390803460400096e-14
+    },
+    {
+      "case_id": "stress_d12_close_3x2_i02",
+      "degree": 12,
+      "group": "close_3x2",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.08913929999107495,
+      "moment_residual": 2.5610221240955726e-14,
+      "ordinary_relative_residual": 8.288608929885391e-14
+    },
+    {
+      "case_id": "stress_d12_close_3x2_i03",
+      "degree": 12,
+      "group": "close_3x2",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.08662539999932051,
+      "moment_residual": 3.957811379356693e-14,
+      "ordinary_relative_residual": 6.797108432415053e-14
+    },
+    {
+      "case_id": "stress_d12_linear_chart_r4_i00",
+      "degree": 12,
+      "group": "linear_chart_r4",
+      "chart": "identity",
+      "branch": "axial",
+      "terms": 4,
+      "runtime_seconds": 0.09537060000002384,
+      "moment_residual": 1.80089554831604e-10,
+      "ordinary_relative_residual": 1.178706368033569e-10
+    },
+    {
+      "case_id": "stress_d12_linear_chart_r4_i01",
+      "degree": 12,
+      "group": "linear_chart_r4",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 4,
+      "runtime_seconds": 0.08743740001227707,
+      "moment_residual": 8.660168307906696e-14,
+      "ordinary_relative_residual": 3.274787865699198e-13
+    },
+    {
+      "case_id": "stress_d12_linear_chart_r4_i02",
+      "degree": 12,
+      "group": "linear_chart_r4",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 4,
+      "runtime_seconds": 0.09899820000282489,
+      "moment_residual": 4.108657335070004e-13,
+      "ordinary_relative_residual": 1.1644376477273668e-12
+    },
+    {
+      "case_id": "stress_d12_linear_chart_r4_i03",
+      "degree": 12,
+      "group": "linear_chart_r4",
+      "chart": "identity",
+      "branch": "axial",
+      "terms": 4,
+      "runtime_seconds": 0.07964070001617074,
+      "moment_residual": 1.437964910547161e-12,
+      "ordinary_relative_residual": 3.4050221000573105e-12
+    },
+    {
+      "case_id": "stress_d12_linear_chart_r6_i00",
+      "degree": 12,
+      "group": "linear_chart_r6",
+      "chart": "identity",
+      "branch": "axial",
+      "terms": 6,
+      "runtime_seconds": 0.06979880001745187,
+      "moment_residual": 6.932719553058908e-10,
+      "ordinary_relative_residual": 2.021135655503618e-10
+    },
+    {
+      "case_id": "stress_d12_linear_chart_r6_i01",
+      "degree": 12,
+      "group": "linear_chart_r6",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.0792782999924384,
+      "moment_residual": 3.734597433444744e-12,
+      "ordinary_relative_residual": 1.1967612829575875e-11
+    },
+    {
+      "case_id": "stress_d12_linear_chart_r6_i02",
+      "degree": 12,
+      "group": "linear_chart_r6",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.08212549999007024,
+      "moment_residual": 3.2538362933262333e-14,
+      "ordinary_relative_residual": 1.542535569879229e-13
+    },
+    {
+      "case_id": "stress_d12_linear_chart_r6_i03",
+      "degree": 12,
+      "group": "linear_chart_r6",
+      "chart": "identity",
+      "branch": "axial",
+      "terms": 6,
+      "runtime_seconds": 0.08840629999758676,
+      "moment_residual": 1.2613433592867306e-16,
+      "ordinary_relative_residual": 3.9439907175799677e-16
+    }
+  ]
+}

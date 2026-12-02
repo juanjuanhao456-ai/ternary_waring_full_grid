@@ -1,0 +1,70 @@
+{
+  "at_lower_bound": true,
+  "b": [
+    -0.518242906333043,
+    -814.0117567866903,
+    0.5363082621302073,
+    -3292.3895210157316,
+    0.007869184772569203,
+    0.26135541501792303,
+    0.7178649145131395,
+    0.7157219103286239,
+    0.7030936356248682
+  ],
+  "best_initialization_index": 0,
+  "c": [
+    -9243.176919165171,
+    -0.6664517469243004,
+    -0.609478807930068,
+    666.2999694718737,
+    -0.07030511037505954,
+    1.225765256664365,
+    0.760692435463254,
+    0.1879516784094895,
+    0.7582827081499808
+  ],
+  "case_id": "fresh_d08_r2_generic_i00",
+  "completed_n_starts": 1,
+  "completed_start_runtime_seconds": 41.96011016238481,
+  "degree": 8,
+  "exit_kind": "completed",
+  "gap_to_planted": 0,
+  "grid_m": 9,
+  "grid_n": 9,
+  "group": "generic",
+  "moment_residual": 6.996151255234528e-13,
+  "numerical_rank_lower_bound": 2,
+  "ordinary_relative_residual": 1.819888803840407e-12,
+  "planted_terms": 2,
+  "requested_n_starts": 8,
+  "runtime_seconds": 42.77344142366201,
+  "search_complete": true,
+  "start_statuses": {
+    "success": 1
+  },
+  "status": "success",
+  "success": true,
+  "terms": 2,
+  "terms_data": [
+    {
+      "b": -0.518242906333043,
+      "c": -0.6664517469243004,
+      "p": 0,
+      "q": 1,
+      "weight": {
+        "imag": 0.0,
+        "real": 0.44139735791138096
+      }
+    },
+    {
+      "b": 0.7157219103286239,
+      "c": 0.1879516784094895,
+      "p": 7,
+      "q": 7,
+      "weight": {
+        "imag": 0.0,
+        "real": 0.37896094012435605
+      }
+    }
+  ]
+}

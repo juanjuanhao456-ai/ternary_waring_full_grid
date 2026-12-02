@@ -1,0 +1,556 @@
+{
+  "case_id": "near_d12_pseudo_2x3_i01",
+  "degree": 12,
+  "group": "pseudo_2x3",
+  "construction_terms": 6,
+  "numerical_rank_lower_bound": 6,
+  "status": "no_candidate",
+  "terms": null,
+  "runtime_seconds": 37.61410657316446,
+  "tried": [
+    {
+      "target_rank": 6,
+      "chart": "identity",
+      "branch": "axial",
+      "extraction": [
+        {
+          "rank": 6,
+          "axis": "b",
+          "recurrence": "square",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Annihilating polynomial has nonreal or invalid roots"
+        },
+        {
+          "rank": 6,
+          "axis": "b",
+          "recurrence": "all",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Annihilating polynomial has nonreal or invalid roots"
+        },
+        {
+          "rank": 6,
+          "axis": "c",
+          "recurrence": "square",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Annihilating polynomial has nonreal or invalid roots"
+        },
+        {
+          "rank": 6,
+          "axis": "c",
+          "recurrence": "all",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Annihilating polynomial has nonreal or invalid roots"
+        }
+      ],
+      "candidate_count": 0,
+      "audit_rejections": [],
+      "refinement_trials": []
+    },
+    {
+      "target_rank": 6,
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "extraction": [
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": 0.37,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": 1.13,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": -0.71,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": 0.37,
+          "status": "accepted",
+          "moment_error": 1.0698717639823185e-09,
+          "ordinary_relative_error": 8.360251572723384e-09,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": 1.13,
+          "status": "accepted",
+          "moment_error": 1.070096666226532e-09,
+          "ordinary_relative_error": 8.361831459163407e-09,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": -0.71,
+          "status": "accepted",
+          "moment_error": 1.069783273104154e-09,
+          "ordinary_relative_error": 8.359723200980877e-09,
+          "refined": false,
+          "nfev": 0
+        }
+      ],
+      "candidate_count": 3,
+      "audit_rejections": [
+        {
+          "method": "direct",
+          "error": "Residual exceeds tolerance: moment=3.0564992819256298e-09, ordinary=3.069450596257344e-08"
+        },
+        {
+          "method": "direct",
+          "error": "Residual exceeds tolerance: moment=3.0565748693643807e-09, ordinary=3.0695922988035915e-08"
+        },
+        {
+          "method": "direct",
+          "error": "Residual exceeds tolerance: moment=3.0571591710707126e-09, ordinary=3.0703027326835854e-08"
+        }
+      ],
+      "refinement_trials": [
+        {
+          "shape": [
+            2,
+            3
+          ],
+          "status": "rejected",
+          "error": "Residual exceeds tolerance: moment=1.747417842258142e-05, ordinary=4.708491159446789e-05"
+        },
+        {
+          "shape": [
+            3,
+            2
+          ],
+          "status": "rejected",
+          "error": "Inferred Cartesian grid has a missing or duplicate cell"
+        },
+        {
+          "shape": [
+            2,
+            3
+          ],
+          "status": "rejected",
+          "error": "Residual exceeds tolerance: moment=1.74741784226061e-05, ordinary=4.7084911594497945e-05"
+        },
+        {
+          "shape": [
+            3,
+            2
+          ],
+          "status": "rejected",
+          "error": "Inferred Cartesian grid has a missing or duplicate cell"
+        },
+        {
+          "shape": [
+            2,
+            3
+          ],
+          "status": "rejected",
+          "error": "Residual exceeds tolerance: moment=1.7474178422582907e-05, ordinary=4.7084911594464694e-05"
+        },
+        {
+          "shape": [
+            3,
+            2
+          ],
+          "status": "rejected",
+          "error": "Inferred Cartesian grid has a missing or duplicate cell"
+        }
+      ]
+    },
+    {
+      "target_rank": 6,
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "extraction": [
+        {
+          "rank": 6,
+          "axis": "b",
+          "recurrence": "square",
+          "status": "residual_failure",
+          "moment_error": 0.11600908682121645,
+          "ordinary_relative_error": 0.00206748846899655,
+          "refined": true,
+          "nfev": 1000
+        },
+        {
+          "rank": 6,
+          "axis": "b",
+          "recurrence": "all",
+          "status": "residual_failure",
+          "moment_error": 0.1161834408934481,
+          "ordinary_relative_error": 0.002083861210218545,
+          "refined": true,
+          "nfev": 1000
+        },
+        {
+          "rank": 6,
+          "axis": "c",
+          "recurrence": "square",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Annihilating polynomial has nonreal or invalid roots"
+        },
+        {
+          "rank": 6,
+          "axis": "c",
+          "recurrence": "all",
+          "status": "residual_failure",
+          "moment_error": 3.8605153070991063e-07,
+          "ordinary_relative_error": 1.7201677013033816e-08,
+          "refined": true,
+          "nfev": 115
+        }
+      ],
+      "candidate_count": 0,
+      "audit_rejections": [],
+      "refinement_trials": []
+    },
+    {
+      "target_rank": 6,
+      "chart": "dense_xy_z",
+      "branch": "adaptive_joint",
+      "extraction": [
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": 0.37,
+          "status": "residual_failure",
+          "moment_error": 0.011137778914291976,
+          "ordinary_relative_error": 0.0005631816851283345,
+          "refined": true,
+          "nfev": 1000
+        },
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": 1.13,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Joint eigenvectors produced nonreal nodes"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": -0.71,
+          "status": "residual_failure",
+          "moment_error": 0.027287096215904395,
+          "ordinary_relative_error": 0.0006089069266216924,
+          "refined": true,
+          "nfev": 1000
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": 0.37,
+          "status": "residual_failure",
+          "moment_error": 0.0010379267704913812,
+          "ordinary_relative_error": 6.739738950979123e-05,
+          "refined": true,
+          "nfev": 1000
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": 1.13,
+          "status": "residual_failure",
+          "moment_error": 0.0010378750796141147,
+          "ordinary_relative_error": 6.734824478811565e-05,
+          "refined": true,
+          "nfev": 1000
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": -0.71,
+          "status": "residual_failure",
+          "moment_error": 0.001037892336215279,
+          "ordinary_relative_error": 6.737287695751833e-05,
+          "refined": true,
+          "nfev": 1000
+        },
+        {
+          "rank": 6,
+          "basis_degree": 4,
+          "mixing": 0.37,
+          "status": "residual_failure",
+          "moment_error": 0.0010379304830718842,
+          "ordinary_relative_error": 6.739692514168554e-05,
+          "refined": true,
+          "nfev": 1000
+        },
+        {
+          "rank": 6,
+          "basis_degree": 4,
+          "mixing": 1.13,
+          "status": "residual_failure",
+          "moment_error": 0.0010379304809874114,
+          "ordinary_relative_error": 6.739692188157323e-05,
+          "refined": true,
+          "nfev": 1000
+        },
+        {
+          "rank": 6,
+          "basis_degree": 4,
+          "mixing": -0.71,
+          "status": "residual_failure",
+          "moment_error": 0.0010379304881145276,
+          "ordinary_relative_error": 6.739692731330025e-05,
+          "refined": true,
+          "nfev": 1000
+        },
+        {
+          "rank": 6,
+          "basis_degree": 5,
+          "mixing": 0.37,
+          "status": "residual_failure",
+          "moment_error": 0.0010379305381473412,
+          "ordinary_relative_error": 6.739701706189274e-05,
+          "refined": true,
+          "nfev": 1000
+        },
+        {
+          "rank": 6,
+          "basis_degree": 5,
+          "mixing": 1.13,
+          "status": "residual_failure",
+          "moment_error": 0.0010379305541625826,
+          "ordinary_relative_error": 6.739694897001761e-05,
+          "refined": true,
+          "nfev": 1000
+        },
+        {
+          "rank": 6,
+          "basis_degree": 5,
+          "mixing": -0.71,
+          "status": "residual_failure",
+          "moment_error": 0.0010379305380461147,
+          "ordinary_relative_error": 6.739693925693017e-05,
+          "refined": true,
+          "nfev": 1000
+        }
+      ],
+      "candidate_count": 0,
+      "audit_rejections": [],
+      "refinement_trials": []
+    },
+    {
+      "target_rank": 7,
+      "chart": "identity",
+      "branch": "axial",
+      "extraction": [],
+      "candidate_count": 0,
+      "audit_rejections": [],
+      "refinement_trials": []
+    },
+    {
+      "target_rank": 7,
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "extraction": [
+        {
+          "rank": 7,
+          "basis_degree": 3,
+          "mixing": 0.37,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 7,
+          "basis_degree": 3,
+          "mixing": 1.13,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 7,
+          "basis_degree": 3,
+          "mixing": -0.71,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 7,
+          "basis_degree": 4,
+          "mixing": 0.37,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 7,
+          "basis_degree": 4,
+          "mixing": 1.13,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 7,
+          "basis_degree": 4,
+          "mixing": -0.71,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 7,
+          "basis_degree": 5,
+          "mixing": 0.37,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 7,
+          "basis_degree": 5,
+          "mixing": 1.13,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 7,
+          "basis_degree": 5,
+          "mixing": -0.71,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        }
+      ],
+      "candidate_count": 0,
+      "audit_rejections": [],
+      "refinement_trials": []
+    },
+    {
+      "target_rank": 7,
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "extraction": [],
+      "candidate_count": 0,
+      "audit_rejections": [],
+      "refinement_trials": []
+    },
+    {
+      "target_rank": 7,
+      "chart": "dense_xy_z",
+      "branch": "adaptive_joint",
+      "extraction": [
+        {
+          "rank": 7,
+          "basis_degree": 3,
+          "mixing": 0.37,
+          "status": "residual_failure",
+          "moment_error": 0.000500609743465746,
+          "ordinary_relative_error": 3.6929683150786284e-05,
+          "refined": true,
+          "nfev": 1000
+        },
+        {
+          "rank": 7,
+          "basis_degree": 3,
+          "mixing": 1.13,
+          "status": "residual_failure",
+          "moment_error": 0.0004891954445799557,
+          "ordinary_relative_error": 3.5986165709418725e-05,
+          "refined": true,
+          "nfev": 1000
+        },
+        {
+          "rank": 7,
+          "basis_degree": 3,
+          "mixing": -0.71,
+          "status": "residual_failure",
+          "moment_error": 0.00048695194435008604,
+          "ordinary_relative_error": 3.703773514229768e-05,
+          "refined": true,
+          "nfev": 1000
+        },
+        {
+          "rank": 7,
+          "basis_degree": 4,
+          "mixing": 0.37,
+          "status": "residual_failure",
+          "moment_error": 0.0004886700740253885,
+          "ordinary_relative_error": 3.810149515290373e-05,
+          "refined": true,
+          "nfev": 1000
+        },
+        {
+          "rank": 7,
+          "basis_degree": 4,
+          "mixing": 1.13,
+          "status": "residual_failure",
+          "moment_error": 0.0004886623394903774,
+          "ordinary_relative_error": 3.8100678692354444e-05,
+          "refined": true,
+          "nfev": 1000
+        },
+        {
+          "rank": 7,
+          "basis_degree": 4,
+          "mixing": -0.71,
+          "status": "residual_failure",
+          "moment_error": 0.0004886770136515565,
+          "ordinary_relative_error": 3.810219730697051e-05,
+          "refined": true,
+          "nfev": 1000
+        },
+        {
+          "rank": 7,
+          "basis_degree": 5,
+          "mixing": 0.37,
+          "status": "residual_failure",
+          "moment_error": 0.0010379092275566632,
+          "ordinary_relative_error": 6.739718439427049e-05,
+          "refined": true,
+          "nfev": 1000
+        },
+        {
+          "rank": 7,
+          "basis_degree": 5,
+          "mixing": 1.13,
+          "status": "residual_failure",
+          "moment_error": 0.0010379092428859258,
+          "ordinary_relative_error": 6.739720398911331e-05,
+          "refined": true,
+          "nfev": 1000
+        },
+        {
+          "rank": 7,
+          "basis_degree": 5,
+          "mixing": -0.71,
+          "status": "residual_failure",
+          "moment_error": 0.0010379092300137793,
+          "ordinary_relative_error": 6.739719018246104e-05,
+          "refined": true,
+          "nfev": 1000
+        }
+      ],
+      "candidate_count": 0,
+      "audit_rejections": [],
+      "refinement_trials": []
+    }
+  ]
+}

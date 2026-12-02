@@ -1,0 +1,309 @@
+{
+  "status": "success",
+  "chart": "dense_xy_z",
+  "branch": "axial",
+  "terms": 4,
+  "basis_degree": null,
+  "transformed_audit": {
+    "case_id": "boundary_d10_projective_mixed_i03",
+    "terms": 4,
+    "moment_residual": 6.490310735759294e-14,
+    "ordinary_relative_residual": 8.772259218600942e-14
+  },
+  "original_audit": {
+    "moment_residual": 1.164253448454692e-13,
+    "ordinary_relative_residual": 8.493143138269745e-13,
+    "factors": [
+      [
+        -2.650592698587459e-16,
+        1.0000000000000002,
+        8.602932986742927e-17
+      ],
+      [
+        7.771561172376096e-16,
+        1.4432899320127035e-15,
+        0.9999999999999978
+      ],
+      [
+        1.0886258350542037,
+        0.16737250037296314,
+        -0.25599833542716677
+      ],
+      [
+        1.000000000000005,
+        1.4812071049124484e-14,
+        -1.9854179481547588e-14
+      ]
+    ],
+    "weights": [
+      0.655307832053743,
+      0.717845650571373,
+      0.3414822084070009,
+      -0.8387217105706255
+    ]
+  },
+  "grid": {
+    "grid_m": 11,
+    "grid_n": 11,
+    "b": [
+      -1.0000000000000004,
+      -6.582126867708078e-16,
+      0.9212533346812405,
+      0.9999999999999902,
+      -0.997,
+      -0.9063636363636364,
+      -0.8157272727272727,
+      -0.725090909090909,
+      -0.6344545454545454,
+      -0.5438181818181818,
+      -0.45318181818181813
+    ],
+    "c": [
+      8.602932986742927e-17,
+      0.9999999999999978,
+      -0.25599833542716677,
+      -0.997,
+      -0.9063636363636364,
+      -0.8157272727272727,
+      -0.725090909090909,
+      -0.6344545454545454,
+      -0.5438181818181818,
+      -0.45318181818181813,
+      -0.3625454545454545
+    ],
+    "terms_data": [
+      {
+        "p": 0,
+        "q": 0,
+        "b": -1.0000000000000004,
+        "c": 8.602932986742927e-17,
+        "weight": {
+          "real": 0.655307832053743,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "b": -6.582126867708078e-16,
+        "c": 0.9999999999999978,
+        "weight": {
+          "real": 0.717845650571373,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 2,
+        "q": 2,
+        "b": 0.9212533346812405,
+        "c": -0.25599833542716677,
+        "weight": {
+          "real": 0.3414822084070009,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 3,
+        "q": 0,
+        "b": 0.9999999999999902,
+        "c": 8.602932986742927e-17,
+        "weight": {
+          "real": -0.8387217105706255,
+          "imag": 0.0
+        }
+      }
+    ],
+    "terms": 4,
+    "gamma_support": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        0
+      ]
+    ]
+  },
+  "case_id": "boundary_d10_projective_mixed_i03",
+  "degree": 10,
+  "group": "projective_mixed",
+  "construction_terms": 4,
+  "numerical_rank_lower_bound": 4,
+  "runtime_seconds": 0.956168600008823,
+  "tried": [
+    {
+      "chart": "identity",
+      "branch": "axial",
+      "attempts": [
+        {
+          "rank": 4,
+          "axis": "b",
+          "recurrence": "square",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Annihilating polynomial has nonreal or invalid roots"
+        },
+        {
+          "rank": 4,
+          "axis": "b",
+          "recurrence": "all",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Annihilating polynomial has nonreal or invalid roots"
+        },
+        {
+          "rank": 4,
+          "axis": "c",
+          "recurrence": "square",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Annihilating polynomial has nonreal or invalid roots"
+        },
+        {
+          "rank": 4,
+          "axis": "c",
+          "recurrence": "all",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Annihilating polynomial has nonreal or invalid roots"
+        }
+      ],
+      "accepted_by_extractor": 0
+    },
+    {
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "attempts": [
+        {
+          "rank": 4,
+          "basis_degree": 2,
+          "mixing": 0.37,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 4,
+          "basis_degree": 2,
+          "mixing": 1.13,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 4,
+          "basis_degree": 2,
+          "mixing": -0.71,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 4,
+          "basis_degree": 3,
+          "mixing": 0.37,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 4,
+          "basis_degree": 3,
+          "mixing": 1.13,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 4,
+          "basis_degree": 3,
+          "mixing": -0.71,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 4,
+          "basis_degree": 4,
+          "mixing": 0.37,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 4,
+          "basis_degree": 4,
+          "mixing": 1.13,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 4,
+          "basis_degree": 4,
+          "mixing": -0.71,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        }
+      ],
+      "accepted_by_extractor": 0
+    },
+    {
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "attempts": [
+        {
+          "rank": 4,
+          "axis": "b",
+          "recurrence": "square",
+          "status": "accepted",
+          "moment_error": 3.694319332085555e-14,
+          "ordinary_relative_error": 4.9566521161602346e-14,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 4,
+          "axis": "b",
+          "recurrence": "all",
+          "status": "accepted",
+          "moment_error": 4.848328905847618e-14,
+          "ordinary_relative_error": 2.472800271308841e-14,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 4,
+          "axis": "c",
+          "recurrence": "square",
+          "status": "residual_failure",
+          "moment_error": 0.059503873722174694,
+          "ordinary_relative_error": 0.18463164079444247,
+          "refined": true,
+          "nfev": 1000
+        },
+        {
+          "rank": 4,
+          "axis": "c",
+          "recurrence": "all",
+          "status": "residual_failure",
+          "moment_error": 0.09221913933882059,
+          "ordinary_relative_error": 0.22449995575537196,
+          "refined": true,
+          "nfev": 588
+        }
+      ],
+      "accepted_by_extractor": 2
+    }
+  ]
+}

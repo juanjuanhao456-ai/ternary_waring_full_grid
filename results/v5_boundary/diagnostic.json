@@ -1,0 +1,384 @@
+[
+  {
+    "axial_attempts": [
+      {
+        "axis": "b",
+        "exception": "Extracted weight is too small to pair nodes",
+        "exception_type": "ValueError",
+        "rank": 3,
+        "recurrence": "square",
+        "status": "exception"
+      },
+      {
+        "axis": "b",
+        "exception": "Extracted weight is too small to pair nodes",
+        "exception_type": "ValueError",
+        "rank": 3,
+        "recurrence": "all",
+        "status": "exception"
+      },
+      {
+        "axis": "c",
+        "moment_error": 0.12832023611304746,
+        "nfev": 452,
+        "ordinary_relative_error": 0.9526788906131864,
+        "rank": 3,
+        "recurrence": "square",
+        "refined": true,
+        "status": "residual_failure"
+      },
+      {
+        "axis": "c",
+        "exception": "Extracted weight is too small to pair nodes",
+        "exception_type": "ValueError",
+        "rank": 3,
+        "recurrence": "all",
+        "status": "exception"
+      }
+    ],
+    "branch": "joint",
+    "candidate_terms": 3,
+    "case_id": "l_shape_d12_r3",
+    "construction_terms": 3,
+    "degree": 12,
+    "independent_audit": {
+      "case_id": "l_shape_d12_r3",
+      "moment_residual": 1.8338381261971408e-15,
+      "ordinary_relative_residual": 1.3750378934672245e-15,
+      "terms": 3
+    },
+    "joint_attempts": [
+      {
+        "mixing": 0.37,
+        "moment_error": 1.8338381261971408e-15,
+        "nfev": 0,
+        "ordinary_relative_error": 1.4094164965560883e-15,
+        "rank": 3,
+        "refined": false,
+        "status": "accepted"
+      },
+      {
+        "mixing": 1.13,
+        "moment_error": 1.9468378959217405e-15,
+        "nfev": 0,
+        "ordinary_relative_error": 1.5453608608170668e-15,
+        "rank": 3,
+        "refined": false,
+        "status": "accepted"
+      },
+      {
+        "mixing": -0.71,
+        "moment_error": 2.4879842036635113e-15,
+        "nfev": 0,
+        "ordinary_relative_error": 1.7865095261556875e-15,
+        "rank": 3,
+        "refined": false,
+        "status": "accepted"
+      }
+    ],
+    "numerical_rank_lower_bound": 3,
+    "runtime_seconds": 0.329054100002395,
+    "status": "rank_bound_candidate"
+  },
+  {
+    "axial_attempts": [
+      {
+        "axis": "b",
+        "exception": "Annihilating polynomial has nonreal or invalid roots",
+        "exception_type": "ValueError",
+        "rank": 6,
+        "recurrence": "square",
+        "status": "exception"
+      },
+      {
+        "axis": "b",
+        "exception": "Annihilating polynomial has nonreal or invalid roots",
+        "exception_type": "ValueError",
+        "rank": 6,
+        "recurrence": "all",
+        "status": "exception"
+      },
+      {
+        "axis": "c",
+        "exception": "Annihilating polynomial has nonreal or invalid roots",
+        "exception_type": "ValueError",
+        "rank": 6,
+        "recurrence": "square",
+        "status": "exception"
+      },
+      {
+        "axis": "c",
+        "exception": "Annihilating polynomial has nonreal or invalid roots",
+        "exception_type": "ValueError",
+        "rank": 6,
+        "recurrence": "all",
+        "status": "exception"
+      }
+    ],
+    "branch": null,
+    "candidate_terms": null,
+    "case_id": "cartesian_2x3_d12_r6",
+    "construction_terms": 6,
+    "degree": 12,
+    "joint_attempts": [
+      {
+        "exception": "All candidate Hankel bases are numerically singular",
+        "exception_type": "ValueError",
+        "mixing": 0.37,
+        "rank": 6,
+        "status": "exception"
+      },
+      {
+        "exception": "All candidate Hankel bases are numerically singular",
+        "exception_type": "ValueError",
+        "mixing": 1.13,
+        "rank": 6,
+        "status": "exception"
+      },
+      {
+        "exception": "All candidate Hankel bases are numerically singular",
+        "exception_type": "ValueError",
+        "mixing": -0.71,
+        "rank": 6,
+        "status": "exception"
+      }
+    ],
+    "numerical_rank_lower_bound": 6,
+    "runtime_seconds": 0.0023612999939359725,
+    "status": "no_rank_bound_candidate"
+  },
+  {
+    "axial_attempts": [],
+    "branch": "joint",
+    "candidate_terms": 5,
+    "case_id": "generic_d08_r5",
+    "construction_terms": 5,
+    "degree": 8,
+    "independent_audit": {
+      "case_id": "generic_d08_r5",
+      "moment_residual": 1.2840710152911478e-15,
+      "ordinary_relative_residual": 1.1558180101405264e-15,
+      "terms": 5
+    },
+    "joint_attempts": [
+      {
+        "mixing": 0.37,
+        "moment_error": 1.4165776867278401e-15,
+        "nfev": 0,
+        "ordinary_relative_error": 1.5988784357278496e-15,
+        "rank": 5,
+        "refined": false,
+        "status": "accepted"
+      },
+      {
+        "mixing": 1.13,
+        "moment_error": 1.2840710152911478e-15,
+        "nfev": 0,
+        "ordinary_relative_error": 1.174505767852683e-15,
+        "rank": 5,
+        "refined": false,
+        "status": "accepted"
+      },
+      {
+        "mixing": -0.71,
+        "moment_error": 1.3032059646363113e-15,
+        "nfev": 0,
+        "ordinary_relative_error": 1.4651271420543618e-15,
+        "rank": 5,
+        "refined": false,
+        "status": "accepted"
+      }
+    ],
+    "numerical_rank_lower_bound": 5,
+    "runtime_seconds": 0.0047021000063978136,
+    "status": "rank_bound_candidate"
+  },
+  {
+    "axial_attempts": [],
+    "branch": "joint",
+    "candidate_terms": 7,
+    "case_id": "generic_d12_r7",
+    "construction_terms": 7,
+    "degree": 12,
+    "independent_audit": {
+      "case_id": "generic_d12_r7",
+      "moment_residual": 9.539093728857753e-16,
+      "ordinary_relative_residual": 7.014530038251546e-16,
+      "terms": 7
+    },
+    "joint_attempts": [
+      {
+        "mixing": 0.37,
+        "moment_error": 1.389525520494027e-15,
+        "nfev": 0,
+        "ordinary_relative_error": 5.758689376628368e-16,
+        "rank": 7,
+        "refined": false,
+        "status": "accepted"
+      },
+      {
+        "mixing": 1.13,
+        "moment_error": 1.6651813689111697e-15,
+        "nfev": 0,
+        "ordinary_relative_error": 1.2041365532556506e-15,
+        "rank": 7,
+        "refined": false,
+        "status": "accepted"
+      },
+      {
+        "mixing": -0.71,
+        "moment_error": 9.539093728857753e-16,
+        "nfev": 0,
+        "ordinary_relative_error": 7.4429622759981415e-16,
+        "rank": 7,
+        "refined": false,
+        "status": "accepted"
+      }
+    ],
+    "numerical_rank_lower_bound": 7,
+    "runtime_seconds": 0.02188610000303015,
+    "status": "rank_bound_candidate"
+  },
+  {
+    "axial_attempts": [
+      {
+        "axis": "b",
+        "exception": "Extracted weight is too small to pair nodes",
+        "exception_type": "ValueError",
+        "rank": 1,
+        "recurrence": "square",
+        "status": "exception"
+      },
+      {
+        "axis": "b",
+        "exception": "Extracted weight is too small to pair nodes",
+        "exception_type": "ValueError",
+        "rank": 1,
+        "recurrence": "all",
+        "status": "exception"
+      },
+      {
+        "axis": "c",
+        "exception": "Extracted weight is too small to pair nodes",
+        "exception_type": "ValueError",
+        "rank": 1,
+        "recurrence": "square",
+        "status": "exception"
+      },
+      {
+        "axis": "c",
+        "exception": "Extracted weight is too small to pair nodes",
+        "exception_type": "ValueError",
+        "rank": 1,
+        "recurrence": "all",
+        "status": "exception"
+      }
+    ],
+    "branch": null,
+    "candidate_terms": null,
+    "case_id": "pure_y_d12_rank1",
+    "construction_terms": 1,
+    "degree": 12,
+    "joint_attempts": [
+      {
+        "exception": "No finite moment-Hankel basis",
+        "exception_type": "ValueError",
+        "mixing": 0.37,
+        "rank": 1,
+        "status": "exception"
+      },
+      {
+        "exception": "No finite moment-Hankel basis",
+        "exception_type": "ValueError",
+        "mixing": 1.13,
+        "rank": 1,
+        "status": "exception"
+      },
+      {
+        "exception": "No finite moment-Hankel basis",
+        "exception_type": "ValueError",
+        "mixing": -0.71,
+        "rank": 1,
+        "status": "exception"
+      }
+    ],
+    "numerical_rank_lower_bound": 1,
+    "runtime_seconds": 0.005863300000783056,
+    "status": "no_rank_bound_candidate"
+  },
+  {
+    "axial_attempts": [
+      {
+        "axis": "b",
+        "moment_error": 1.0,
+        "nfev": 1,
+        "ordinary_relative_error": 0.7071067811865475,
+        "rank": 2,
+        "recurrence": "square",
+        "refined": true,
+        "status": "residual_failure"
+      },
+      {
+        "axis": "b",
+        "moment_error": 1.0,
+        "nfev": 1,
+        "ordinary_relative_error": 0.7071067811865475,
+        "rank": 2,
+        "recurrence": "all",
+        "refined": true,
+        "status": "residual_failure"
+      },
+      {
+        "axis": "c",
+        "moment_error": 1.0,
+        "nfev": 1,
+        "ordinary_relative_error": 0.7071067811865475,
+        "rank": 2,
+        "recurrence": "square",
+        "refined": true,
+        "status": "residual_failure"
+      },
+      {
+        "axis": "c",
+        "moment_error": 1.0,
+        "nfev": 1,
+        "ordinary_relative_error": 0.7071067811865475,
+        "rank": 2,
+        "recurrence": "all",
+        "refined": true,
+        "status": "residual_failure"
+      }
+    ],
+    "branch": null,
+    "candidate_terms": null,
+    "case_id": "x_plus_y_d12_rank2",
+    "construction_terms": 2,
+    "degree": 12,
+    "joint_attempts": [
+      {
+        "exception": "No finite moment-Hankel basis",
+        "exception_type": "ValueError",
+        "mixing": 0.37,
+        "rank": 2,
+        "status": "exception"
+      },
+      {
+        "exception": "No finite moment-Hankel basis",
+        "exception_type": "ValueError",
+        "mixing": 1.13,
+        "rank": 2,
+        "status": "exception"
+      },
+      {
+        "exception": "No finite moment-Hankel basis",
+        "exception_type": "ValueError",
+        "mixing": -0.71,
+        "rank": 2,
+        "status": "exception"
+      }
+    ],
+    "numerical_rank_lower_bound": 2,
+    "runtime_seconds": 0.013840200001141056,
+    "status": "no_rank_bound_candidate"
+  }
+]

@@ -1,0 +1,118 @@
+{
+  "axial_attempts": [],
+  "axis": "joint",
+  "b": [
+    -0.28982246951074864,
+    0.21504507608147072,
+    0.637901165133614,
+    -0.999,
+    -0.7992
+  ],
+  "c": [
+    0.41121930205314927,
+    -0.8108376790413715,
+    0.2986182086804641,
+    -0.999,
+    -0.7992
+  ],
+  "case_id": "fresh_d04_r3_generic_i11",
+  "degree": 4,
+  "gamma_support": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "gap_to_planted": 0,
+  "grid_m": 5,
+  "grid_n": 5,
+  "group": "generic",
+  "independent_audit": {
+    "case_id": "fresh_d04_r3_generic_i11",
+    "moment_residual": 2.264727838647783e-16,
+    "ordinary_relative_residual": 2.0981132007797827e-16,
+    "terms": 3
+  },
+  "joint_attempts": [
+    {
+      "mixing": 0.37,
+      "moment_error": 2.264727838647783e-16,
+      "nfev": 0,
+      "ordinary_relative_error": 1.6042737448509425e-16,
+      "rank": 3,
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "mixing": 1.13,
+      "moment_error": 6.12679184584579e-16,
+      "nfev": 0,
+      "ordinary_relative_error": 7.112595838284876e-16,
+      "rank": 3,
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "mixing": -0.71,
+      "moment_error": 5.499264946494265e-16,
+      "nfev": 0,
+      "ordinary_relative_error": 5.361387283341732e-16,
+      "rank": 3,
+      "refined": false,
+      "status": "accepted"
+    }
+  ],
+  "method": "axial_then_joint_known_moment_sparse_support",
+  "moment_residual": 2.264727838647783e-16,
+  "nfev": 0,
+  "ordinary_relative_residual": 1.6042737448509425e-16,
+  "planted_terms_for_evaluation_only": 3,
+  "rank_lower_bound_from_input": 3,
+  "recurrence": "mixing=0.37",
+  "refined": false,
+  "runtime_seconds": 0.0021063000021968037,
+  "selected_branch": "joint",
+  "status": "success",
+  "success": true,
+  "terms": 3,
+  "terms_data": [
+    {
+      "b": -0.28982246951074864,
+      "c": 0.41121930205314927,
+      "p": 0,
+      "q": 0,
+      "weight": {
+        "imag": 0.0,
+        "real": -0.6276728586560524
+      }
+    },
+    {
+      "b": 0.21504507608147072,
+      "c": -0.8108376790413715,
+      "p": 1,
+      "q": 1,
+      "weight": {
+        "imag": 0.0,
+        "real": 0.4031720268970347
+      }
+    },
+    {
+      "b": 0.637901165133614,
+      "c": 0.2986182086804641,
+      "p": 2,
+      "q": 2,
+      "weight": {
+        "imag": 0.0,
+        "real": 0.6126363745251071
+      }
+    }
+  ]
+}

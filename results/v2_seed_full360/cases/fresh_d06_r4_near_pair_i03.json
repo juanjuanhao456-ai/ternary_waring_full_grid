@@ -1,0 +1,14 @@
+{
+  "attempts": [],
+  "case_id": "fresh_d06_r4_near_pair_i03",
+  "degree": 6,
+  "gap_to_planted": null,
+  "group": "near_pair",
+  "method": "known_moment_annihilating_polynomial_then_sparse_full_grid_embedding",
+  "planted_terms_for_evaluation_only": 4,
+  "rank_lower_bound_from_input": 4,
+  "runtime_seconds": 0.00031969998963177204,
+  "status": "no_sparse_candidate",
+  "success": false,
+  "terms": null
+}

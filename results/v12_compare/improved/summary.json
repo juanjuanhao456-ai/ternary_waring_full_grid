@@ -1,0 +1,41 @@
+{
+  "mode": "improved",
+  "planned": 96,
+  "completed": 96,
+  "timeout_seconds_per_case": 120,
+  "workers": 4,
+  "statuses": {
+    "success": 93,
+    "no_candidate": 3
+  },
+  "success_at_construction_terms": 93,
+  "tolerance_success_below_construction_terms": 0,
+  "success_above_construction_terms": 0,
+  "by_group": {
+    "generic_r4": {
+      "success": 12
+    },
+    "generic_r6": {
+      "success": 12
+    },
+    "incomplete_grid_r5": {
+      "success": 12
+    },
+    "l_shape_r3": {
+      "success": 12
+    },
+    "pseudo_grid_r6": {
+      "success": 9,
+      "no_candidate": 3
+    },
+    "rotated_r6": {
+      "success": 12
+    },
+    "shared_b_r6": {
+      "success": 12
+    },
+    "shared_c_r6": {
+      "success": 12
+    }
+  }
+}

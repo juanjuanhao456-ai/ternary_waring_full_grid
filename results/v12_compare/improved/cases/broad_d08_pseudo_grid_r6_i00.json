@@ -1,0 +1,389 @@
+{
+  "case_id": "broad_d08_pseudo_grid_r6_i00",
+  "degree": 8,
+  "group": "pseudo_grid_r6",
+  "construction_terms": 6,
+  "numerical_rank_lower_bound": 6,
+  "status": "success",
+  "terms": 6,
+  "chart": "dense_xy_z",
+  "branch": "adaptive_joint",
+  "refinement": "direct",
+  "refinement_diagnostics": null,
+  "grid": {
+    "grid_m": 9,
+    "grid_n": 9,
+    "b": [
+      -30.705257960910934,
+      -30.642798597467053,
+      1.0049492758774696,
+      1.0065618644694931,
+      2.0199397442623246,
+      2.0198650348613265,
+      -0.997,
+      -0.8862222222222222,
+      -0.7754444444444444
+    ],
+    "c": [
+      15.302694426605596,
+      15.27051785597632,
+      0.5318779003514769,
+      0.5312336913849761,
+      0.059211869594997385,
+      0.05921053326101544,
+      -0.997,
+      -0.8862222222222222,
+      -0.7754444444444444
+    ],
+    "terms_data": [
+      {
+        "p": 0,
+        "q": 0,
+        "b": -30.705257960910934,
+        "c": 15.302694426605596,
+        "weight": {
+          "real": -5.8399401220232665e-12,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "b": -30.642798597467053,
+        "c": 15.27051785597632,
+        "weight": {
+          "real": 5.717758034006582e-12,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 2,
+        "q": 2,
+        "b": 1.0049492758774696,
+        "c": 0.5318779003514769,
+        "weight": {
+          "real": 3.491131198867202,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 3,
+        "q": 3,
+        "b": 1.0065618644694931,
+        "c": 0.5312336913849761,
+        "weight": {
+          "real": 3.467295997702853,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 4,
+        "q": 4,
+        "b": 2.0199397442623246,
+        "c": 0.059211869594997385,
+        "weight": {
+          "real": -0.07546298578971469,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 5,
+        "q": 5,
+        "b": 2.0198650348613265,
+        "c": 0.05921053326101544,
+        "weight": {
+          "real": 0.07928503145104032,
+          "imag": 0.0
+        }
+      }
+    ],
+    "terms": 6,
+    "gamma_support": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        5,
+        5
+      ]
+    ]
+  },
+  "transformed_audit": {
+    "case_id": "broad_d08_pseudo_grid_r6_i00",
+    "terms": 6,
+    "moment_residual": 5.983020002194386e-10,
+    "ordinary_relative_residual": 5.955826217206908e-11
+  },
+  "original_audit": {
+    "moment_residual": 1.5471944582733612e-10,
+    "ordinary_relative_residual": 1.4416311016282122e-10,
+    "factors": [
+      [
+        -22.503976193758266,
+        8.201281767152668,
+        15.302694426605596
+      ],
+      [
+        -22.456658226721686,
+        8.186140370745367,
+        15.27051785597632
+      ],
+      [
+        0.7365356877629964,
+        -0.26841358811447324,
+        0.5318779003514769
+      ],
+      [
+        0.7376640865422583,
+        -0.2688977779272346,
+        0.5312336913849761
+      ],
+      [
+        1.4803639373336637,
+        -0.539575806928661,
+        0.059211869594997385
+      ],
+      [
+        1.4803272508001555,
+        -0.539537784061171,
+        0.05921053326101544
+      ]
+    ],
+    "weights": [
+      -5.8399401220232665e-12,
+      5.717758034006582e-12,
+      3.491131198867202,
+      3.467295997702853,
+      -0.07546298578971469,
+      0.07928503145104032
+    ]
+  },
+  "runtime_seconds": 0.18122840000432916,
+  "tried": [
+    {
+      "target_rank": 6,
+      "chart": "identity",
+      "branch": "axial",
+      "extraction": [],
+      "candidate_count": 0,
+      "audit_rejections": [],
+      "refinement_trials": []
+    },
+    {
+      "target_rank": 6,
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "extraction": [
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": 0.37,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": 1.13,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": -0.71,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": 0.37,
+          "status": "accepted",
+          "moment_error": 2.255928999439843e-09,
+          "ordinary_relative_error": 4.636035342266522e-09,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": 1.13,
+          "status": "accepted",
+          "moment_error": 2.256554658441428e-09,
+          "ordinary_relative_error": 4.637577480100457e-09,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": -0.71,
+          "status": "accepted",
+          "moment_error": 2.2550688502565958e-09,
+          "ordinary_relative_error": 4.634049536969939e-09,
+          "refined": false,
+          "nfev": 0
+        }
+      ],
+      "candidate_count": 3,
+      "audit_rejections": [
+        {
+          "method": "direct",
+          "error": "Residual exceeds tolerance: moment=9.03234904546818e-09, ordinary=2.9673631360170016e-08"
+        },
+        {
+          "method": "direct",
+          "error": "Residual exceeds tolerance: moment=9.033700356270323e-09, ordinary=2.9677853215554823e-08"
+        },
+        {
+          "method": "direct",
+          "error": "Residual exceeds tolerance: moment=9.033115415554787e-09, ordinary=2.9675200394495047e-08"
+        }
+      ],
+      "refinement_trials": [
+        {
+          "shape": [
+            2,
+            3
+          ],
+          "status": "rejected",
+          "error": "Residual exceeds tolerance: moment=9.502561070677511e-07, ordinary=5.872614701512764e-07"
+        },
+        {
+          "shape": [
+            3,
+            2
+          ],
+          "status": "rejected",
+          "error": "Recovered nodes do not show a shared Cartesian pattern"
+        },
+        {
+          "shape": [
+            2,
+            3
+          ],
+          "status": "rejected",
+          "error": "Residual exceeds tolerance: moment=9.502561071992342e-07, ordinary=5.872614699743034e-07"
+        },
+        {
+          "shape": [
+            3,
+            2
+          ],
+          "status": "rejected",
+          "error": "Recovered nodes do not show a shared Cartesian pattern"
+        },
+        {
+          "shape": [
+            2,
+            3
+          ],
+          "status": "rejected",
+          "error": "Residual exceeds tolerance: moment=9.502561076220224e-07, ordinary=5.872614693214006e-07"
+        },
+        {
+          "shape": [
+            3,
+            2
+          ],
+          "status": "rejected",
+          "error": "Recovered nodes do not show a shared Cartesian pattern"
+        }
+      ]
+    },
+    {
+      "target_rank": 6,
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "extraction": [],
+      "candidate_count": 0,
+      "audit_rejections": [],
+      "refinement_trials": []
+    },
+    {
+      "target_rank": 6,
+      "chart": "dense_xy_z",
+      "branch": "adaptive_joint",
+      "extraction": [
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": 0.37,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": 1.13,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": -0.71,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": 0.37,
+          "status": "accepted",
+          "moment_error": 6.003697725438366e-10,
+          "ordinary_relative_error": 5.97489057848483e-11,
+          "refined": true,
+          "nfev": 45
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": 1.13,
+          "status": "accepted",
+          "moment_error": 6.005210133654425e-10,
+          "ordinary_relative_error": 5.970259430164462e-11,
+          "refined": true,
+          "nfev": 44
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": -0.71,
+          "status": "accepted",
+          "moment_error": 5.983020002194386e-10,
+          "ordinary_relative_error": 5.955825172613294e-11,
+          "refined": true,
+          "nfev": 45
+        }
+      ],
+      "candidate_count": 3,
+      "audit_rejections": [],
+      "refinement_trials": []
+    }
+  ]
+}

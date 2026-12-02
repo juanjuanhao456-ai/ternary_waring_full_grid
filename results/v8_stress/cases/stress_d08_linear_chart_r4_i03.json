@@ -1,0 +1,187 @@
+{
+  "status": "success",
+  "chart": "identity",
+  "branch": "axial",
+  "terms": 4,
+  "basis_degree": null,
+  "transformed_audit": {
+    "case_id": "stress_d08_linear_chart_r4_i03",
+    "terms": 4,
+    "moment_residual": 2.5983766792673234e-13,
+    "ordinary_relative_residual": 3.886138359449556e-13
+  },
+  "original_audit": {
+    "moment_residual": 2.5983766792673234e-13,
+    "ordinary_relative_residual": 3.886391919884889e-13,
+    "factors": [
+      [
+        1.0,
+        0.31731886889153543,
+        -1.6242547850513538
+      ],
+      [
+        1.0,
+        -1.896374777814308,
+        -1.1316286606510741
+      ],
+      [
+        1.0,
+        0.6004764413012654,
+        -0.23766128105029224
+      ],
+      [
+        1.0,
+        0.45941729588347147,
+        -0.04225627826050019
+      ]
+    ],
+    "weights": [
+      5.198306636626767e-05,
+      -1.0489851849128373e-08,
+      0.6430376012780888,
+      0.15771671657969238
+    ]
+  },
+  "grid": {
+    "grid_m": 9,
+    "grid_n": 9,
+    "b": [
+      0.31731886889153543,
+      -1.896374777814308,
+      0.6004764413012654,
+      0.45941729588347147,
+      -0.997,
+      -0.8862222222222222,
+      -0.7754444444444444,
+      -0.6646666666666666,
+      -0.5538888888888889
+    ],
+    "c": [
+      -1.6242547850513538,
+      -1.1316286606510741,
+      -0.23766128105029224,
+      -0.04225627826050019,
+      -0.997,
+      -0.8862222222222222,
+      -0.7754444444444444,
+      -0.6646666666666666,
+      -0.5538888888888889
+    ],
+    "terms_data": [
+      {
+        "p": 0,
+        "q": 0,
+        "b": 0.31731886889153543,
+        "c": -1.6242547850513538,
+        "weight": {
+          "real": 5.198306636626767e-05,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "b": -1.896374777814308,
+        "c": -1.1316286606510741,
+        "weight": {
+          "real": -1.0489851849128373e-08,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 2,
+        "q": 2,
+        "b": 0.6004764413012654,
+        "c": -0.23766128105029224,
+        "weight": {
+          "real": 0.6430376012780888,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 3,
+        "q": 3,
+        "b": 0.45941729588347147,
+        "c": -0.04225627826050019,
+        "weight": {
+          "real": 0.15771671657969238,
+          "imag": 0.0
+        }
+      }
+    ],
+    "terms": 4,
+    "gamma_support": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ]
+    ]
+  },
+  "case_id": "stress_d08_linear_chart_r4_i03",
+  "degree": 8,
+  "group": "linear_chart_r4",
+  "construction_terms": 4,
+  "numerical_rank_lower_bound": 4,
+  "runtime_seconds": 0.017833499994594604,
+  "tried": [
+    {
+      "chart": "identity",
+      "branch": "axial",
+      "attempts": [
+        {
+          "rank": 4,
+          "axis": "b",
+          "recurrence": "square",
+          "status": "accepted",
+          "moment_error": 9.778412110066054e-11,
+          "ordinary_relative_error": 5.1454723637492724e-11,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 4,
+          "axis": "b",
+          "recurrence": "all",
+          "status": "accepted",
+          "moment_error": 7.201544522113048e-11,
+          "ordinary_relative_error": 3.746845252299506e-11,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 4,
+          "axis": "c",
+          "recurrence": "square",
+          "status": "accepted",
+          "moment_error": 2.5983766792673234e-13,
+          "ordinary_relative_error": 3.886391919884889e-13,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 4,
+          "axis": "c",
+          "recurrence": "all",
+          "status": "accepted",
+          "moment_error": 3.8774092523073553e-13,
+          "ordinary_relative_error": 6.231900521577061e-13,
+          "refined": false,
+          "nfev": 0
+        }
+      ],
+      "accepted_by_extractor": 4
+    }
+  ]
+}

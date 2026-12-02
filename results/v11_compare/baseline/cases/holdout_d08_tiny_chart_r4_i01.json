@@ -1,0 +1,289 @@
+{
+  "status": "success",
+  "chart": "dense_xy_z",
+  "branch": "axial",
+  "terms": 4,
+  "basis_degree": null,
+  "transformed_audit": {
+    "case_id": "holdout_d08_tiny_chart_r4_i01",
+    "terms": 4,
+    "moment_residual": 1.5589651981723253e-15,
+    "ordinary_relative_residual": 1.052598648119861e-15
+  },
+  "original_audit": {
+    "moment_residual": 7.03959544157213e-16,
+    "ordinary_relative_residual": 1.2210246589120541e-15,
+    "factors": [
+      [
+        -4.272815975661416,
+        -1.7193481350237936,
+        6.99216411068521
+      ],
+      [
+        -0.00018543301210816043,
+        0.6404459991961228,
+        0.3597394338159854
+      ],
+      [
+        0.7556842641186191,
+        0.3898454457563204,
+        -0.14552970987493954
+      ],
+      [
+        0.7339602984401135,
+        0.30488841688887375,
+        -0.03884871532898723
+      ]
+    ],
+    "weights": [
+      1.3199367436265802e-10,
+      -1.1123496371238774e-05,
+      8.916073813672655,
+      -1.4093562645445425
+    ]
+  },
+  "grid": {
+    "grid_m": 9,
+    "grid_n": 9,
+    "b": [
+      -2.553467840637623,
+      -0.6406314322082309,
+      0.36583881836229876,
+      0.4290718815512398,
+      -0.997,
+      -0.8862222222222222,
+      -0.7754444444444444,
+      -0.6646666666666666,
+      -0.5538888888888889
+    ],
+    "c": [
+      6.99216411068521,
+      0.3597394338159854,
+      -0.14552970987493954,
+      -0.03884871532898723,
+      -0.997,
+      -0.8862222222222222,
+      -0.7754444444444444,
+      -0.6646666666666666,
+      -0.5538888888888889
+    ],
+    "terms_data": [
+      {
+        "p": 0,
+        "q": 0,
+        "b": -2.553467840637623,
+        "c": 6.99216411068521,
+        "weight": {
+          "real": 1.3199367436265802e-10,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "b": -0.6406314322082309,
+        "c": 0.3597394338159854,
+        "weight": {
+          "real": -1.1123496371238774e-05,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 2,
+        "q": 2,
+        "b": 0.36583881836229876,
+        "c": -0.14552970987493954,
+        "weight": {
+          "real": 8.916073813672655,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 3,
+        "q": 3,
+        "b": 0.4290718815512398,
+        "c": -0.03884871532898723,
+        "weight": {
+          "real": -1.4093562645445425,
+          "imag": 0.0
+        }
+      }
+    ],
+    "terms": 4,
+    "gamma_support": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ]
+    ]
+  },
+  "case_id": "holdout_d08_tiny_chart_r4_i01",
+  "degree": 8,
+  "group": "tiny_chart_r4",
+  "construction_terms": 4,
+  "numerical_rank_lower_bound": 4,
+  "runtime_seconds": 0.462313299998641,
+  "tried": [
+    {
+      "chart": "identity",
+      "branch": "axial",
+      "attempts": [
+        {
+          "rank": 4,
+          "axis": "b",
+          "recurrence": "square",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Extracted weight is too small to pair nodes"
+        },
+        {
+          "rank": 4,
+          "axis": "b",
+          "recurrence": "all",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Extracted weight is too small to pair nodes"
+        },
+        {
+          "rank": 4,
+          "axis": "c",
+          "recurrence": "square",
+          "status": "residual_failure",
+          "moment_error": 3.5575148046862213e-09,
+          "ordinary_relative_error": 1.517983980548072e-08,
+          "refined": true,
+          "nfev": 517
+        },
+        {
+          "rank": 4,
+          "axis": "c",
+          "recurrence": "all",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Extracted weight is too small to pair nodes"
+        }
+      ],
+      "accepted_by_extractor": 0
+    },
+    {
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "attempts": [
+        {
+          "rank": 4,
+          "basis_degree": 2,
+          "mixing": 0.37,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 4,
+          "basis_degree": 2,
+          "mixing": 1.13,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 4,
+          "basis_degree": 2,
+          "mixing": -0.71,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 4,
+          "basis_degree": 3,
+          "mixing": 0.37,
+          "status": "residual_failure",
+          "moment_error": 0.012292480561062183,
+          "ordinary_relative_error": 0.01210017473970385,
+          "refined": true,
+          "nfev": 26
+        },
+        {
+          "rank": 4,
+          "basis_degree": 3,
+          "mixing": 1.13,
+          "status": "residual_failure",
+          "moment_error": 0.012292480561037131,
+          "ordinary_relative_error": 0.012100174739518497,
+          "refined": true,
+          "nfev": 26
+        },
+        {
+          "rank": 4,
+          "basis_degree": 3,
+          "mixing": -0.71,
+          "status": "residual_failure",
+          "moment_error": 0.012292480359242913,
+          "ordinary_relative_error": 0.012100174535675218,
+          "refined": true,
+          "nfev": 26
+        }
+      ],
+      "accepted_by_extractor": 0
+    },
+    {
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "attempts": [
+        {
+          "rank": 4,
+          "axis": "b",
+          "recurrence": "square",
+          "status": "accepted",
+          "moment_error": 1.8089093164187957e-15,
+          "ordinary_relative_error": 1.0539003624692853e-15,
+          "refined": true,
+          "nfev": 6
+        },
+        {
+          "rank": 4,
+          "axis": "b",
+          "recurrence": "all",
+          "status": "accepted",
+          "moment_error": 1.5589651981723253e-15,
+          "ordinary_relative_error": 1.0201354883634464e-15,
+          "refined": true,
+          "nfev": 5
+        },
+        {
+          "rank": 4,
+          "axis": "c",
+          "recurrence": "square",
+          "status": "accepted",
+          "moment_error": 7.1660405565632554e-09,
+          "ordinary_relative_error": 1.0822178659036523e-09,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 4,
+          "axis": "c",
+          "recurrence": "all",
+          "status": "accepted",
+          "moment_error": 5.255222615672056e-09,
+          "ordinary_relative_error": 1.2148650484437784e-09,
+          "refined": false,
+          "nfev": 0
+        }
+      ],
+      "accepted_by_extractor": 4
+    }
+  ]
+}

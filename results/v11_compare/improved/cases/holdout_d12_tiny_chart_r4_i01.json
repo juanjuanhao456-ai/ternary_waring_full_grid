@@ -1,0 +1,195 @@
+{
+  "case_id": "holdout_d12_tiny_chart_r4_i01",
+  "degree": 12,
+  "group": "tiny_chart_r4",
+  "construction_terms": 4,
+  "numerical_rank_lower_bound": 4,
+  "status": "success",
+  "terms": 4,
+  "chart": "identity",
+  "branch": "axial",
+  "refinement": "direct",
+  "refinement_diagnostics": null,
+  "grid": {
+    "grid_m": 13,
+    "grid_n": 13,
+    "b": [
+      -0.15833820974755297,
+      0.3834214040659528,
+      0.42168156642164173,
+      0.5244242217139423,
+      -0.997,
+      -0.9203076923076923,
+      -0.8436153846153847,
+      -0.7669230769230769,
+      -0.6902307692307692,
+      -0.6135384615384616,
+      -0.5368461538461538,
+      -0.46015384615384614,
+      -0.3834615384615384
+    ],
+    "c": [
+      0.13687193414142057,
+      -1.822881643713904,
+      -0.032026737762032055,
+      -0.2221882821743995,
+      -0.997,
+      -0.9203076923076923,
+      -0.8436153846153847,
+      -0.7669230769230769,
+      -0.6902307692307692,
+      -0.6135384615384616,
+      -0.5368461538461538,
+      -0.46015384615384614,
+      -0.3834615384615384
+    ],
+    "terms_data": [
+      {
+        "p": 0,
+        "q": 0,
+        "b": -0.15833820974755297,
+        "c": 0.13687193414142057,
+        "weight": {
+          "real": 1.2014882704821589e-11,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "b": 0.3834214040659528,
+        "c": -1.822881643713904,
+        "weight": {
+          "real": 2.1615074830548315e-08,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 2,
+        "q": 2,
+        "b": 0.42168156642164173,
+        "c": -0.032026737762032055,
+        "weight": {
+          "real": -0.08774484156976581,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 3,
+        "q": 3,
+        "b": 0.5244242217139423,
+        "c": -0.2221882821743995,
+        "weight": {
+          "real": 0.9081650490013373,
+          "imag": 0.0
+        }
+      }
+    ],
+    "terms": 4,
+    "gamma_support": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ]
+    ]
+  },
+  "transformed_audit": {
+    "case_id": "holdout_d12_tiny_chart_r4_i01",
+    "terms": 4,
+    "moment_residual": 4.624517484279799e-10,
+    "ordinary_relative_residual": 3.147942542900453e-10
+  },
+  "original_audit": {
+    "moment_residual": 4.624517484279799e-10,
+    "ordinary_relative_residual": 3.1479423516865804e-10,
+    "factors": [
+      [
+        1.0,
+        -0.15833820974755297,
+        0.13687193414142057
+      ],
+      [
+        1.0,
+        0.3834214040659528,
+        -1.822881643713904
+      ],
+      [
+        1.0,
+        0.42168156642164173,
+        -0.032026737762032055
+      ],
+      [
+        1.0,
+        0.5244242217139423,
+        -0.2221882821743995
+      ]
+    ],
+    "weights": [
+      1.2014882704821589e-11,
+      2.1615074830548315e-08,
+      -0.08774484156976581,
+      0.9081650490013373
+    ]
+  },
+  "runtime_seconds": 0.09037249998073094,
+  "tried": [
+    {
+      "target_rank": 4,
+      "chart": "identity",
+      "branch": "axial",
+      "extraction": [
+        {
+          "rank": 4,
+          "axis": "b",
+          "recurrence": "square",
+          "status": "accepted",
+          "moment_error": 4.624517484279799e-10,
+          "ordinary_relative_error": 3.1479423516865804e-10,
+          "refined": true,
+          "nfev": 13
+        },
+        {
+          "rank": 4,
+          "axis": "b",
+          "recurrence": "all",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Extracted weight is too small to pair nodes"
+        },
+        {
+          "rank": 4,
+          "axis": "c",
+          "recurrence": "square",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Extracted weight is too small to pair nodes"
+        },
+        {
+          "rank": 4,
+          "axis": "c",
+          "recurrence": "all",
+          "status": "accepted",
+          "moment_error": 4.625147115362987e-10,
+          "ordinary_relative_error": 2.2753167748867602e-10,
+          "refined": false,
+          "nfev": 0
+        }
+      ],
+      "candidate_count": 2,
+      "audit_rejections": [],
+      "refinement_trials": []
+    }
+  ]
+}

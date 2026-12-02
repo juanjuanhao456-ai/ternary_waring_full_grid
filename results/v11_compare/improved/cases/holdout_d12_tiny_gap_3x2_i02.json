@@ -1,0 +1,317 @@
+{
+  "case_id": "holdout_d12_tiny_gap_3x2_i02",
+  "degree": 12,
+  "group": "tiny_gap_3x2",
+  "construction_terms": 6,
+  "numerical_rank_lower_bound": 6,
+  "status": "success",
+  "terms": 6,
+  "chart": "identity",
+  "branch": "adaptive_joint",
+  "refinement": "shared_cartesian",
+  "refinement_diagnostics": {
+    "nfev": 5,
+    "shape": [
+      3,
+      2
+    ],
+    "initial_within_b": 2.531905241021093e-12,
+    "initial_within_c": 8.846444188304048e-09
+  },
+  "grid": {
+    "grid_m": 13,
+    "grid_n": 13,
+    "b": [
+      -0.7099999999999999,
+      -0.03999999999999994,
+      0.64,
+      -0.997,
+      -0.9203076923076923,
+      -0.8436153846153847,
+      -0.7669230769230769,
+      -0.6902307692307692,
+      -0.6135384615384616,
+      -0.5368461538461538,
+      -0.46015384615384614,
+      -0.3834615384615384,
+      -0.3067692307692307
+    ],
+    "c": [
+      -0.3974208958951743,
+      -0.39737089589521607,
+      -0.997,
+      -0.9203076923076923,
+      -0.8436153846153847,
+      -0.7669230769230769,
+      -0.6902307692307692,
+      -0.6135384615384616,
+      -0.5368461538461538,
+      -0.46015384615384614,
+      -0.3834615384615384,
+      -0.3067692307692307,
+      -0.23007692307692307
+    ],
+    "terms_data": [
+      {
+        "p": 0,
+        "q": 0,
+        "b": -0.7099999999999999,
+        "c": -0.3974208958951743,
+        "weight": {
+          "real": 0.3860371119315194,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 0,
+        "q": 1,
+        "b": -0.7099999999999999,
+        "c": -0.39737089589521607,
+        "weight": {
+          "real": -0.3136062607506958,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 0,
+        "b": -0.03999999999999994,
+        "c": -0.3974208958951743,
+        "weight": {
+          "real": 0.3541850386584494,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "b": -0.03999999999999994,
+        "c": -0.39737089589521607,
+        "weight": {
+          "real": 0.42375137093633963,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 2,
+        "q": 0,
+        "b": 0.64,
+        "c": -0.3974208958951743,
+        "weight": {
+          "real": 0.426010639429968,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 2,
+        "q": 1,
+        "b": 0.64,
+        "c": -0.39737089589521607,
+        "weight": {
+          "real": -0.36259870033393365,
+          "imag": 0.0
+        }
+      }
+    ],
+    "terms": 6,
+    "gamma_support": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ]
+    ]
+  },
+  "transformed_audit": {
+    "case_id": "holdout_d12_tiny_gap_3x2_i02",
+    "terms": 6,
+    "moment_residual": 7.280345848476966e-17,
+    "ordinary_relative_residual": 8.873941250953935e-16
+  },
+  "original_audit": {
+    "moment_residual": 7.280345848476966e-17,
+    "ordinary_relative_residual": 7.698410939079712e-16,
+    "factors": [
+      [
+        1.0,
+        -0.7099999999999999,
+        -0.3974208958951743
+      ],
+      [
+        1.0,
+        -0.7099999999999999,
+        -0.39737089589521607
+      ],
+      [
+        1.0,
+        -0.03999999999999994,
+        -0.3974208958951743
+      ],
+      [
+        1.0,
+        -0.03999999999999994,
+        -0.39737089589521607
+      ],
+      [
+        1.0,
+        0.64,
+        -0.3974208958951743
+      ],
+      [
+        1.0,
+        0.64,
+        -0.39737089589521607
+      ]
+    ],
+    "weights": [
+      0.3860371119315194,
+      -0.3136062607506958,
+      0.3541850386584494,
+      0.42375137093633963,
+      0.426010639429968,
+      -0.36259870033393365
+    ]
+  },
+  "runtime_seconds": 0.09095630000228994,
+  "tried": [
+    {
+      "target_rank": 6,
+      "chart": "identity",
+      "branch": "axial",
+      "extraction": [
+        {
+          "rank": 6,
+          "axis": "b",
+          "recurrence": "square",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Annihilating polynomial has nonreal or invalid roots"
+        },
+        {
+          "rank": 6,
+          "axis": "b",
+          "recurrence": "all",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Annihilating polynomial has nonreal or invalid roots"
+        },
+        {
+          "rank": 6,
+          "axis": "c",
+          "recurrence": "square",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Annihilating polynomial has nonreal or invalid roots"
+        },
+        {
+          "rank": 6,
+          "axis": "c",
+          "recurrence": "all",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Annihilating polynomial has nonreal or invalid roots"
+        }
+      ],
+      "candidate_count": 0,
+      "audit_rejections": [],
+      "refinement_trials": []
+    },
+    {
+      "target_rank": 6,
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "extraction": [
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": 0.37,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": 1.13,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": -0.71,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": 0.37,
+          "status": "accepted",
+          "moment_error": 1.9953664093974986e-15,
+          "ordinary_relative_error": 3.8299676520290894e-14,
+          "refined": true,
+          "nfev": 2
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": 1.13,
+          "status": "accepted",
+          "moment_error": 1.308193197338945e-15,
+          "ordinary_relative_error": 2.4108580878481813e-14,
+          "refined": true,
+          "nfev": 2
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": -0.71,
+          "status": "accepted",
+          "moment_error": 2.3305024918665193e-15,
+          "ordinary_relative_error": 4.377565596260522e-14,
+          "refined": true,
+          "nfev": 2
+        }
+      ],
+      "candidate_count": 3,
+      "audit_rejections": [
+        {
+          "method": "direct",
+          "error": "Residual exceeds tolerance: moment=2.605873816630821e-09, ordinary=1.8799348029350115e-08"
+        }
+      ],
+      "refinement_trials": [
+        {
+          "shape": [
+            2,
+            3
+          ],
+          "status": "rejected",
+          "error": "Recovered nodes do not show a shared Cartesian pattern"
+        }
+      ]
+    }
+  ]
+}

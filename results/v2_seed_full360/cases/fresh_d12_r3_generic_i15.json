@@ -1,0 +1,145 @@
+{
+  "attempts": [
+    {
+      "axis": "b",
+      "moment_error": 8.510579398042974e-16,
+      "nfev": 0,
+      "ordinary_relative_error": 2.051520686891146e-15,
+      "rank": 3,
+      "recurrence": "square",
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "axis": "b",
+      "moment_error": 1.3745940419155262e-15,
+      "nfev": 0,
+      "ordinary_relative_error": 3.3062940832483643e-15,
+      "rank": 3,
+      "recurrence": "all",
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "axis": "c",
+      "moment_error": 9.246121848188002e-15,
+      "nfev": 0,
+      "ordinary_relative_error": 1.780443820127238e-14,
+      "rank": 3,
+      "recurrence": "square",
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "axis": "c",
+      "moment_error": 1.5636399274462283e-14,
+      "nfev": 0,
+      "ordinary_relative_error": 3.2171140341371334e-14,
+      "rank": 3,
+      "recurrence": "all",
+      "refined": false,
+      "status": "accepted"
+    }
+  ],
+  "axis": "b",
+  "b": [
+    -0.800842050219338,
+    -0.4152547546044316,
+    0.6445716693336422,
+    -0.999,
+    -0.9221538461538461,
+    -0.8453076923076923,
+    -0.7684615384615385,
+    -0.6916153846153846,
+    -0.6147692307692307,
+    -0.537923076923077,
+    -0.46107692307692305,
+    -0.38423076923076926,
+    -0.3073846153846155
+  ],
+  "c": [
+    -0.6006996742217976,
+    -0.5134432701306838,
+    0.2517284163811538,
+    -0.999,
+    -0.9221538461538461,
+    -0.8453076923076923,
+    -0.7684615384615385,
+    -0.6916153846153846,
+    -0.6147692307692307,
+    -0.537923076923077,
+    -0.46107692307692305,
+    -0.38423076923076926,
+    -0.3073846153846155
+  ],
+  "case_id": "fresh_d12_r3_generic_i15",
+  "degree": 12,
+  "gamma_support": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "gap_to_planted": 0,
+  "grid_m": 13,
+  "grid_n": 13,
+  "group": "generic",
+  "independent_audit": {
+    "case_id": "fresh_d12_r3_generic_i15",
+    "moment_residual": 8.510579398042974e-16,
+    "ordinary_relative_residual": 2.0164909858744113e-15,
+    "terms": 3
+  },
+  "method": "known_moment_annihilating_polynomial_then_sparse_full_grid_embedding",
+  "moment_residual": 8.510579398042974e-16,
+  "nfev": 0,
+  "ordinary_relative_residual": 2.051520686891146e-15,
+  "planted_terms_for_evaluation_only": 3,
+  "rank_lower_bound_from_input": 3,
+  "recurrence": "square",
+  "refined": false,
+  "runtime_seconds": 0.0055287999857682735,
+  "status": "success",
+  "success": true,
+  "terms": 3,
+  "terms_data": [
+    {
+      "b": -0.800842050219338,
+      "c": -0.6006996742217976,
+      "p": 0,
+      "q": 0,
+      "weight": {
+        "imag": 0.0,
+        "real": 0.30902170250908606
+      }
+    },
+    {
+      "b": -0.4152547546044316,
+      "c": -0.5134432701306838,
+      "p": 1,
+      "q": 1,
+      "weight": {
+        "imag": 0.0,
+        "real": 0.22462504460170574
+      }
+    },
+    {
+      "b": 0.6445716693336422,
+      "c": 0.2517284163811538,
+      "p": 2,
+      "q": 2,
+      "weight": {
+        "imag": 0.0,
+        "real": 0.19647477890384887
+      }
+    }
+  ]
+}

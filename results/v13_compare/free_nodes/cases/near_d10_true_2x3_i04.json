@@ -1,0 +1,271 @@
+{
+  "case_id": "near_d10_true_2x3_i04",
+  "degree": 10,
+  "group": "true_2x3",
+  "construction_terms": 6,
+  "numerical_rank_lower_bound": 6,
+  "status": "success",
+  "terms": 6,
+  "chart": "identity",
+  "branch": "adaptive_joint",
+  "refinement": "shared_cartesian",
+  "refinement_diagnostics": {
+    "nfev": 4,
+    "shape": [
+      2,
+      3
+    ],
+    "initial_within_b": 4.836544942321552e-09,
+    "initial_within_c": 1.8147983116278965e-13
+  },
+  "grid": {
+    "grid_m": 11,
+    "grid_n": 11,
+    "b": [
+      -0.3742618913589058,
+      -0.37416189135860267,
+      -0.997,
+      -0.9063636363636364,
+      -0.8157272727272727,
+      -0.725090909090909,
+      -0.6344545454545454,
+      -0.5438181818181818,
+      -0.45318181818181813,
+      -0.3625454545454545,
+      -0.2719090909090909
+    ],
+    "c": [
+      -0.692648358660646,
+      0.7137690170915418,
+      0.0342408166115183,
+      -0.997,
+      -0.9063636363636364,
+      -0.8157272727272727,
+      -0.725090909090909,
+      -0.6344545454545454,
+      -0.5438181818181818,
+      -0.45318181818181813,
+      -0.3625454545454545
+    ],
+    "terms_data": [
+      {
+        "p": 0,
+        "q": 0,
+        "b": -0.3742618913589058,
+        "c": -0.692648358660646,
+        "weight": {
+          "real": 0.4044292233411057,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 0,
+        "q": 1,
+        "b": -0.3742618913589058,
+        "c": 0.7137690170915418,
+        "weight": {
+          "real": 0.3461541518504851,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 0,
+        "q": 2,
+        "b": -0.3742618913589058,
+        "c": 0.0342408166115183,
+        "weight": {
+          "real": 0.47019808952163,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "b": -0.37416189135860267,
+        "c": 0.7137690170915418,
+        "weight": {
+          "real": -0.5173436610365255,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 0,
+        "b": -0.37416189135860267,
+        "c": -0.692648358660646,
+        "weight": {
+          "real": -0.3379027832692952,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 2,
+        "b": -0.37416189135860267,
+        "c": 0.0342408166115183,
+        "weight": {
+          "real": 0.5447007528889556,
+          "imag": 0.0
+        }
+      }
+    ],
+    "terms": 6,
+    "gamma_support": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ]
+    ]
+  },
+  "transformed_audit": {
+    "case_id": "near_d10_true_2x3_i04",
+    "terms": 6,
+    "moment_residual": 1.6078180349467653e-16,
+    "ordinary_relative_residual": 5.428959011262308e-16
+  },
+  "original_audit": {
+    "moment_residual": 1.6078180349467653e-16,
+    "ordinary_relative_residual": 6.018902078839477e-16,
+    "factors": [
+      [
+        1.0,
+        -0.3742618913589058,
+        -0.692648358660646
+      ],
+      [
+        1.0,
+        -0.3742618913589058,
+        0.7137690170915418
+      ],
+      [
+        1.0,
+        -0.3742618913589058,
+        0.0342408166115183
+      ],
+      [
+        1.0,
+        -0.37416189135860267,
+        0.7137690170915418
+      ],
+      [
+        1.0,
+        -0.37416189135860267,
+        -0.692648358660646
+      ],
+      [
+        1.0,
+        -0.37416189135860267,
+        0.0342408166115183
+      ]
+    ],
+    "weights": [
+      0.4044292233411057,
+      0.3461541518504851,
+      0.47019808952163,
+      -0.5173436610365255,
+      -0.3379027832692952,
+      0.5447007528889556
+    ]
+  },
+  "runtime_seconds": 0.054788561537861824,
+  "tried": [
+    {
+      "target_rank": 6,
+      "chart": "identity",
+      "branch": "axial",
+      "extraction": [],
+      "candidate_count": 0,
+      "audit_rejections": [],
+      "refinement_trials": []
+    },
+    {
+      "target_rank": 6,
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "extraction": [
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": 0.37,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": 1.13,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": -0.71,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": 0.37,
+          "status": "accepted",
+          "moment_error": 4.2271102900400176e-16,
+          "ordinary_relative_error": 2.806461743705113e-15,
+          "refined": true,
+          "nfev": 2
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": 1.13,
+          "status": "accepted",
+          "moment_error": 9.693342085218237e-16,
+          "ordinary_relative_error": 7.396813855453116e-15,
+          "refined": true,
+          "nfev": 2
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": -0.71,
+          "status": "accepted",
+          "moment_error": 2.544261421802643e-16,
+          "ordinary_relative_error": 1.8308318643142498e-15,
+          "refined": true,
+          "nfev": 2
+        }
+      ],
+      "candidate_count": 3,
+      "audit_rejections": [
+        {
+          "method": "direct",
+          "error": "Residual exceeds tolerance: moment=9.073370217380517e-09, ordinary=2.7028168604204076e-08"
+        }
+      ],
+      "refinement_trials": []
+    }
+  ]
+}

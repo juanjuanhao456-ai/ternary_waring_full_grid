@@ -1,0 +1,3451 @@
+{
+  "report": {
+    "planned": 96,
+    "baseline": {
+      "verified_successes": 93,
+      "construction_count": 93,
+      "below_construction_tolerance_approximation": 0,
+      "above_construction_count": 0,
+      "by_group": {
+        "generic_r4": {
+          "construction_count": 12
+        },
+        "generic_r6": {
+          "construction_count": 12
+        },
+        "incomplete_grid_r5": {
+          "construction_count": 12
+        },
+        "l_shape_r3": {
+          "construction_count": 12
+        },
+        "pseudo_grid_r6": {
+          "construction_count": 9
+        },
+        "rotated_r6": {
+          "construction_count": 12
+        },
+        "shared_b_r6": {
+          "construction_count": 12
+        },
+        "shared_c_r6": {
+          "construction_count": 12
+        }
+      },
+      "max_moment_residual": 2.7451109585452953e-09,
+      "max_ordinary_relative_residual": 7.661723555041009e-09
+    },
+    "improved": {
+      "verified_successes": 93,
+      "construction_count": 93,
+      "below_construction_tolerance_approximation": 0,
+      "above_construction_count": 0,
+      "by_group": {
+        "generic_r4": {
+          "construction_count": 12
+        },
+        "generic_r6": {
+          "construction_count": 12
+        },
+        "incomplete_grid_r5": {
+          "construction_count": 12
+        },
+        "l_shape_r3": {
+          "construction_count": 12
+        },
+        "pseudo_grid_r6": {
+          "construction_count": 9
+        },
+        "rotated_r6": {
+          "construction_count": 12
+        },
+        "shared_b_r6": {
+          "construction_count": 12
+        },
+        "shared_c_r6": {
+          "construction_count": 12
+        }
+      },
+      "max_moment_residual": 2.7451109585452953e-09,
+      "max_ordinary_relative_residual": 7.661723555041009e-09
+    },
+    "rescued_cases": [],
+    "regressions": [],
+    "audit_failures": [],
+    "audit_passed": true
+  },
+  "paired_cases": {
+    "broad_d08_generic_r4_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_generic_r4_i00",
+          "degree": 8,
+          "group": "generic_r4",
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.026485599984880537,
+          "moment_residual": 9.023563411020953e-15,
+          "ordinary_relative_residual": 9.711306584865907e-15
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_generic_r4_i00",
+          "degree": 8,
+          "group": "generic_r4",
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.02173060001223348,
+          "moment_residual": 9.023563411020953e-15,
+          "ordinary_relative_residual": 9.711306584865907e-15
+        }
+      }
+    },
+    "broad_d08_generic_r4_i01": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_generic_r4_i01",
+          "degree": 8,
+          "group": "generic_r4",
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.018658099987078458,
+          "moment_residual": 1.1312036355535619e-14,
+          "ordinary_relative_residual": 1.1328247486853138e-14
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_generic_r4_i01",
+          "degree": 8,
+          "group": "generic_r4",
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.02445689999149181,
+          "moment_residual": 1.1312036355535619e-14,
+          "ordinary_relative_residual": 1.1328247486853138e-14
+        }
+      }
+    },
+    "broad_d08_generic_r4_i02": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_generic_r4_i02",
+          "degree": 8,
+          "group": "generic_r4",
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.01870690000941977,
+          "moment_residual": 2.9641082052438886e-14,
+          "ordinary_relative_residual": 7.093320099903992e-14
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_generic_r4_i02",
+          "degree": 8,
+          "group": "generic_r4",
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.026424899988342077,
+          "moment_residual": 2.9641082052438886e-14,
+          "ordinary_relative_residual": 7.093320099903992e-14
+        }
+      }
+    },
+    "broad_d08_generic_r4_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_generic_r4_i03",
+          "degree": 8,
+          "group": "generic_r4",
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.029128599999239668,
+          "moment_residual": 3.3759479933024924e-15,
+          "ordinary_relative_residual": 1.7336482095634637e-14
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_generic_r4_i03",
+          "degree": 8,
+          "group": "generic_r4",
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.02566119999391958,
+          "moment_residual": 3.3759479933024924e-15,
+          "ordinary_relative_residual": 1.7336482095634637e-14
+        }
+      }
+    },
+    "broad_d08_generic_r6_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_generic_r6_i00",
+          "degree": 8,
+          "group": "generic_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.020029500010423362,
+          "moment_residual": 5.484809248731598e-16,
+          "ordinary_relative_residual": 1.0878080347508047e-15
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_generic_r6_i00",
+          "degree": 8,
+          "group": "generic_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.021328100003302097,
+          "moment_residual": 5.484809248731598e-16,
+          "ordinary_relative_residual": 1.0878080347508047e-15
+        }
+      }
+    },
+    "broad_d08_generic_r6_i01": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_generic_r6_i01",
+          "degree": 8,
+          "group": "generic_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.019347400026163086,
+          "moment_residual": 6.769197510725694e-16,
+          "ordinary_relative_residual": 1.2518203514964567e-15
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_generic_r6_i01",
+          "degree": 8,
+          "group": "generic_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.02303010001196526,
+          "moment_residual": 6.769197510725694e-16,
+          "ordinary_relative_residual": 1.2518203514964567e-15
+        }
+      }
+    },
+    "broad_d08_generic_r6_i02": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_generic_r6_i02",
+          "degree": 8,
+          "group": "generic_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.025911500008078292,
+          "moment_residual": 6.66860728022938e-16,
+          "ordinary_relative_residual": 9.722976606480162e-16
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_generic_r6_i02",
+          "degree": 8,
+          "group": "generic_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.021517900022445247,
+          "moment_residual": 6.66860728022938e-16,
+          "ordinary_relative_residual": 9.722976606480162e-16
+        }
+      }
+    },
+    "broad_d08_generic_r6_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_generic_r6_i03",
+          "degree": 8,
+          "group": "generic_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.02041629998711869,
+          "moment_residual": 9.141616431937852e-16,
+          "ordinary_relative_residual": 6.6351330781331465e-16
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_generic_r6_i03",
+          "degree": 8,
+          "group": "generic_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.020873700006632134,
+          "moment_residual": 9.141616431937852e-16,
+          "ordinary_relative_residual": 6.6351330781331465e-16
+        }
+      }
+    },
+    "broad_d08_incomplete_grid_r5_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_incomplete_grid_r5_i00",
+          "degree": 8,
+          "group": "incomplete_grid_r5",
+          "construction_terms": 5,
+          "numerical_rank_lower_bound": 5,
+          "terms": 5,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.021929899987298995,
+          "moment_residual": 9.348514119597673e-16,
+          "ordinary_relative_residual": 1.0223816151717918e-15
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_incomplete_grid_r5_i00",
+          "degree": 8,
+          "group": "incomplete_grid_r5",
+          "construction_terms": 5,
+          "numerical_rank_lower_bound": 5,
+          "terms": 5,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.023429699998814613,
+          "moment_residual": 9.348514119597673e-16,
+          "ordinary_relative_residual": 1.0223816151717918e-15
+        }
+      }
+    },
+    "broad_d08_incomplete_grid_r5_i01": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_incomplete_grid_r5_i01",
+          "degree": 8,
+          "group": "incomplete_grid_r5",
+          "construction_terms": 5,
+          "numerical_rank_lower_bound": 5,
+          "terms": 5,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.022331599990138784,
+          "moment_residual": 6.987648599824226e-16,
+          "ordinary_relative_residual": 8.917205792842956e-16
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_incomplete_grid_r5_i01",
+          "degree": 8,
+          "group": "incomplete_grid_r5",
+          "construction_terms": 5,
+          "numerical_rank_lower_bound": 5,
+          "terms": 5,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.022915500012459233,
+          "moment_residual": 6.987648599824226e-16,
+          "ordinary_relative_residual": 8.917205792842956e-16
+        }
+      }
+    },
+    "broad_d08_incomplete_grid_r5_i02": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_incomplete_grid_r5_i02",
+          "degree": 8,
+          "group": "incomplete_grid_r5",
+          "construction_terms": 5,
+          "numerical_rank_lower_bound": 5,
+          "terms": 5,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.023024699999950826,
+          "moment_residual": 5.949039352197305e-16,
+          "ordinary_relative_residual": 4.821085209749271e-16
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_incomplete_grid_r5_i02",
+          "degree": 8,
+          "group": "incomplete_grid_r5",
+          "construction_terms": 5,
+          "numerical_rank_lower_bound": 5,
+          "terms": 5,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.02080759999807924,
+          "moment_residual": 5.949039352197305e-16,
+          "ordinary_relative_residual": 4.821085209749271e-16
+        }
+      }
+    },
+    "broad_d08_incomplete_grid_r5_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_incomplete_grid_r5_i03",
+          "degree": 8,
+          "group": "incomplete_grid_r5",
+          "construction_terms": 5,
+          "numerical_rank_lower_bound": 5,
+          "terms": 5,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.02432659998885356,
+          "moment_residual": 2.4202832158550883e-15,
+          "ordinary_relative_residual": 3.8934452093013835e-15
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_incomplete_grid_r5_i03",
+          "degree": 8,
+          "group": "incomplete_grid_r5",
+          "construction_terms": 5,
+          "numerical_rank_lower_bound": 5,
+          "terms": 5,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.02248019998660311,
+          "moment_residual": 2.4202832158550883e-15,
+          "ordinary_relative_residual": 3.8934452093013835e-15
+        }
+      }
+    },
+    "broad_d08_l_shape_r3_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_l_shape_r3_i00",
+          "degree": 8,
+          "group": "l_shape_r3",
+          "construction_terms": 3,
+          "numerical_rank_lower_bound": 3,
+          "terms": 3,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.027927600021939725,
+          "moment_residual": 8.965857703474242e-16,
+          "ordinary_relative_residual": 6.597195274635947e-16
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_l_shape_r3_i00",
+          "degree": 8,
+          "group": "l_shape_r3",
+          "construction_terms": 3,
+          "numerical_rank_lower_bound": 3,
+          "terms": 3,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.031043499999213964,
+          "moment_residual": 8.965857703474242e-16,
+          "ordinary_relative_residual": 6.597195274635947e-16
+        }
+      }
+    },
+    "broad_d08_l_shape_r3_i01": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_l_shape_r3_i01",
+          "degree": 8,
+          "group": "l_shape_r3",
+          "construction_terms": 3,
+          "numerical_rank_lower_bound": 3,
+          "terms": 3,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.02786150001338683,
+          "moment_residual": 3.925291040526577e-16,
+          "ordinary_relative_residual": 3.6550852642181294e-16
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_l_shape_r3_i01",
+          "degree": 8,
+          "group": "l_shape_r3",
+          "construction_terms": 3,
+          "numerical_rank_lower_bound": 3,
+          "terms": 3,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.03163410001434386,
+          "moment_residual": 3.925291040526577e-16,
+          "ordinary_relative_residual": 3.6550852642181294e-16
+        }
+      }
+    },
+    "broad_d08_l_shape_r3_i02": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_l_shape_r3_i02",
+          "degree": 8,
+          "group": "l_shape_r3",
+          "construction_terms": 3,
+          "numerical_rank_lower_bound": 3,
+          "terms": 3,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.02718159998767078,
+          "moment_residual": 4.1374524338101853e-16,
+          "ordinary_relative_residual": 4.0566864998798243e-16
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_l_shape_r3_i02",
+          "degree": 8,
+          "group": "l_shape_r3",
+          "construction_terms": 3,
+          "numerical_rank_lower_bound": 3,
+          "terms": 3,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.0239251000166405,
+          "moment_residual": 4.1374524338101853e-16,
+          "ordinary_relative_residual": 4.0566864998798243e-16
+        }
+      }
+    },
+    "broad_d08_l_shape_r3_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_l_shape_r3_i03",
+          "degree": 8,
+          "group": "l_shape_r3",
+          "construction_terms": 3,
+          "numerical_rank_lower_bound": 3,
+          "terms": 3,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.027404399996157736,
+          "moment_residual": 2.030592071944927e-16,
+          "ordinary_relative_residual": 3.4960183993932966e-16
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_l_shape_r3_i03",
+          "degree": 8,
+          "group": "l_shape_r3",
+          "construction_terms": 3,
+          "numerical_rank_lower_bound": 3,
+          "terms": 3,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.02595330000622198,
+          "moment_residual": 2.030592071944927e-16,
+          "ordinary_relative_residual": 3.4960183993932966e-16
+        }
+      }
+    },
+    "broad_d08_pseudo_grid_r6_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_pseudo_grid_r6_i00",
+          "degree": 8,
+          "group": "pseudo_grid_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "dense_xy_z",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.11244810000061989,
+          "moment_residual": 1.5471945321801053e-10,
+          "ordinary_relative_residual": 1.4416311016282122e-10
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_pseudo_grid_r6_i00",
+          "degree": 8,
+          "group": "pseudo_grid_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "dense_xy_z",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.18122840000432916,
+          "moment_residual": 1.5471945321801053e-10,
+          "ordinary_relative_residual": 1.4416311016282122e-10
+        }
+      }
+    },
+    "broad_d08_pseudo_grid_r6_i01": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_pseudo_grid_r6_i01",
+          "degree": 8,
+          "group": "pseudo_grid_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "dense_xy_z",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 3.0986287999839988,
+          "moment_residual": 2.7994175757767736e-13,
+          "ordinary_relative_residual": 1.0307973426023518e-12
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_pseudo_grid_r6_i01",
+          "degree": 8,
+          "group": "pseudo_grid_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "dense_xy_z",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 4.153911700006574,
+          "moment_residual": 2.7994175757767736e-13,
+          "ordinary_relative_residual": 1.0307973426023518e-12
+        }
+      }
+    },
+    "broad_d08_pseudo_grid_r6_i02": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_pseudo_grid_r6_i02",
+          "degree": 8,
+          "group": "pseudo_grid_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.022421800007577986,
+          "moment_residual": 1.9801162981906814e-09,
+          "ordinary_relative_residual": 2.047892099099987e-09
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_pseudo_grid_r6_i02",
+          "degree": 8,
+          "group": "pseudo_grid_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.04291359998751432,
+          "moment_residual": 1.9801162981906814e-09,
+          "ordinary_relative_residual": 2.047892099099987e-09
+        }
+      }
+    },
+    "broad_d08_pseudo_grid_r6_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_pseudo_grid_r6_i03",
+          "degree": 8,
+          "group": "pseudo_grid_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.019720399985089898,
+          "moment_residual": 2.7451109585452953e-09,
+          "ordinary_relative_residual": 7.65889967619193e-09
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_pseudo_grid_r6_i03",
+          "degree": 8,
+          "group": "pseudo_grid_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.022952200000872836,
+          "moment_residual": 2.7451109585452953e-09,
+          "ordinary_relative_residual": 7.65889967619193e-09
+        }
+      }
+    },
+    "broad_d08_rotated_r6_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_rotated_r6_i00",
+          "degree": 8,
+          "group": "rotated_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.028017500007990748,
+          "moment_residual": 2.867066987618401e-14,
+          "ordinary_relative_residual": 5.4402524054730135e-14
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_rotated_r6_i00",
+          "degree": 8,
+          "group": "rotated_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.02667349998955615,
+          "moment_residual": 2.867066987618401e-14,
+          "ordinary_relative_residual": 5.4402524054730135e-14
+        }
+      }
+    },
+    "broad_d08_rotated_r6_i01": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_rotated_r6_i01",
+          "degree": 8,
+          "group": "rotated_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.022528500005137175,
+          "moment_residual": 8.517860132972285e-16,
+          "ordinary_relative_residual": 9.104737156842953e-16
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_rotated_r6_i01",
+          "degree": 8,
+          "group": "rotated_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.021058499987702817,
+          "moment_residual": 8.517860132972285e-16,
+          "ordinary_relative_residual": 9.104737156842953e-16
+        }
+      }
+    },
+    "broad_d08_rotated_r6_i02": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_rotated_r6_i02",
+          "degree": 8,
+          "group": "rotated_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.020608200022252277,
+          "moment_residual": 9.129762382378094e-16,
+          "ordinary_relative_residual": 3.103381307193477e-15
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_rotated_r6_i02",
+          "degree": 8,
+          "group": "rotated_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.02172769999015145,
+          "moment_residual": 9.129762382378094e-16,
+          "ordinary_relative_residual": 3.103381307193477e-15
+        }
+      }
+    },
+    "broad_d08_rotated_r6_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_rotated_r6_i03",
+          "degree": 8,
+          "group": "rotated_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.021303199988324195,
+          "moment_residual": 9.80210251208735e-16,
+          "ordinary_relative_residual": 1.1606935242059662e-15
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_rotated_r6_i03",
+          "degree": 8,
+          "group": "rotated_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.020403699978487566,
+          "moment_residual": 9.80210251208735e-16,
+          "ordinary_relative_residual": 1.1606935242059662e-15
+        }
+      }
+    },
+    "broad_d08_shared_b_r6_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_shared_b_r6_i00",
+          "degree": 8,
+          "group": "shared_b_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.023512399988248944,
+          "moment_residual": 3.414801739657477e-13,
+          "ordinary_relative_residual": 3.299269670773875e-13
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_shared_b_r6_i00",
+          "degree": 8,
+          "group": "shared_b_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.020141999993938953,
+          "moment_residual": 3.414801739657477e-13,
+          "ordinary_relative_residual": 3.299269670773875e-13
+        }
+      }
+    },
+    "broad_d08_shared_b_r6_i01": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_shared_b_r6_i01",
+          "degree": 8,
+          "group": "shared_b_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.020643800002289936,
+          "moment_residual": 8.293067548738938e-14,
+          "ordinary_relative_residual": 1.792136158406315e-13
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_shared_b_r6_i01",
+          "degree": 8,
+          "group": "shared_b_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.020010300009744242,
+          "moment_residual": 8.293067548738938e-14,
+          "ordinary_relative_residual": 1.792136158406315e-13
+        }
+      }
+    },
+    "broad_d08_shared_b_r6_i02": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_shared_b_r6_i02",
+          "degree": 8,
+          "group": "shared_b_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.026777599996421486,
+          "moment_residual": 5.274075417194596e-13,
+          "ordinary_relative_residual": 3.7300959339365193e-13
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_shared_b_r6_i02",
+          "degree": 8,
+          "group": "shared_b_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.019396299991058186,
+          "moment_residual": 5.274075417194596e-13,
+          "ordinary_relative_residual": 3.7300959339365193e-13
+        }
+      }
+    },
+    "broad_d08_shared_b_r6_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_shared_b_r6_i03",
+          "degree": 8,
+          "group": "shared_b_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.02323730001808144,
+          "moment_residual": 7.295332200713267e-14,
+          "ordinary_relative_residual": 1.4736759995411236e-13
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_shared_b_r6_i03",
+          "degree": 8,
+          "group": "shared_b_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.020129799988353625,
+          "moment_residual": 7.295332200713267e-14,
+          "ordinary_relative_residual": 1.4736759995411236e-13
+        }
+      }
+    },
+    "broad_d08_shared_c_r6_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_shared_c_r6_i00",
+          "degree": 8,
+          "group": "shared_c_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.024632500018924475,
+          "moment_residual": 4.4665882902696823e-13,
+          "ordinary_relative_residual": 2.715925959159831e-13
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_shared_c_r6_i00",
+          "degree": 8,
+          "group": "shared_c_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.021091700007673353,
+          "moment_residual": 4.4665882902696823e-13,
+          "ordinary_relative_residual": 2.715925959159831e-13
+        }
+      }
+    },
+    "broad_d08_shared_c_r6_i01": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_shared_c_r6_i01",
+          "degree": 8,
+          "group": "shared_c_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.02268359999288805,
+          "moment_residual": 9.154181108481838e-13,
+          "ordinary_relative_residual": 6.45795627401686e-13
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_shared_c_r6_i01",
+          "degree": 8,
+          "group": "shared_c_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.02294239998445846,
+          "moment_residual": 9.154181108481838e-13,
+          "ordinary_relative_residual": 6.45795627401686e-13
+        }
+      }
+    },
+    "broad_d08_shared_c_r6_i02": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_shared_c_r6_i02",
+          "degree": 8,
+          "group": "shared_c_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.024580500001320615,
+          "moment_residual": 5.458802766138487e-13,
+          "ordinary_relative_residual": 6.001666333272257e-13
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_shared_c_r6_i02",
+          "degree": 8,
+          "group": "shared_c_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.020612799999071285,
+          "moment_residual": 5.458802766138487e-13,
+          "ordinary_relative_residual": 6.001666333272257e-13
+        }
+      }
+    },
+    "broad_d08_shared_c_r6_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_shared_c_r6_i03",
+          "degree": 8,
+          "group": "shared_c_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.025864900002488866,
+          "moment_residual": 1.6463584955448188e-12,
+          "ordinary_relative_residual": 1.901035302283086e-12
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d08_shared_c_r6_i03",
+          "degree": 8,
+          "group": "shared_c_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.029199799988418818,
+          "moment_residual": 1.6463584955448188e-12,
+          "ordinary_relative_residual": 1.901035302283086e-12
+        }
+      }
+    },
+    "broad_d10_generic_r4_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_generic_r4_i00",
+          "degree": 10,
+          "group": "generic_r4",
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.041276600008131936,
+          "moment_residual": 6.198390982050195e-15,
+          "ordinary_relative_residual": 2.344126958406344e-14
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_generic_r4_i00",
+          "degree": 10,
+          "group": "generic_r4",
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.0477398999792058,
+          "moment_residual": 6.198390982050195e-15,
+          "ordinary_relative_residual": 2.344126958406344e-14
+        }
+      }
+    },
+    "broad_d10_generic_r4_i01": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_generic_r4_i01",
+          "degree": 10,
+          "group": "generic_r4",
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.046059399988735095,
+          "moment_residual": 2.696322456882806e-14,
+          "ordinary_relative_residual": 4.309242675792194e-14
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_generic_r4_i01",
+          "degree": 10,
+          "group": "generic_r4",
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.03999260001000948,
+          "moment_residual": 2.696322456882806e-14,
+          "ordinary_relative_residual": 4.309242675792194e-14
+        }
+      }
+    },
+    "broad_d10_generic_r4_i02": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_generic_r4_i02",
+          "degree": 10,
+          "group": "generic_r4",
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.04066529998090118,
+          "moment_residual": 1.0461604055295818e-14,
+          "ordinary_relative_residual": 1.999554783047429e-14
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_generic_r4_i02",
+          "degree": 10,
+          "group": "generic_r4",
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.03580280000460334,
+          "moment_residual": 1.0461604055295818e-14,
+          "ordinary_relative_residual": 1.999554783047429e-14
+        }
+      }
+    },
+    "broad_d10_generic_r4_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_generic_r4_i03",
+          "degree": 10,
+          "group": "generic_r4",
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.047023899998748675,
+          "moment_residual": 5.1315454861356666e-15,
+          "ordinary_relative_residual": 1.0773407447957107e-14
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_generic_r4_i03",
+          "degree": 10,
+          "group": "generic_r4",
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.05153709999285638,
+          "moment_residual": 5.1315454861356666e-15,
+          "ordinary_relative_residual": 1.0773407447957107e-14
+        }
+      }
+    },
+    "broad_d10_generic_r6_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_generic_r6_i00",
+          "degree": 10,
+          "group": "generic_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.03696880000643432,
+          "moment_residual": 6.494168631468232e-16,
+          "ordinary_relative_residual": 1.011949022558364e-15
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_generic_r6_i00",
+          "degree": 10,
+          "group": "generic_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.05865049999556504,
+          "moment_residual": 6.494168631468232e-16,
+          "ordinary_relative_residual": 1.011949022558364e-15
+        }
+      }
+    },
+    "broad_d10_generic_r6_i01": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_generic_r6_i01",
+          "degree": 10,
+          "group": "generic_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.045787000010022894,
+          "moment_residual": 5.205236133312245e-16,
+          "ordinary_relative_residual": 6.007165511594601e-16
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_generic_r6_i01",
+          "degree": 10,
+          "group": "generic_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.055823200003942475,
+          "moment_residual": 5.205236133312245e-16,
+          "ordinary_relative_residual": 6.007165511594601e-16
+        }
+      }
+    },
+    "broad_d10_generic_r6_i02": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_generic_r6_i02",
+          "degree": 10,
+          "group": "generic_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.03520119999302551,
+          "moment_residual": 9.993684280569403e-16,
+          "ordinary_relative_residual": 1.1252971841689925e-15
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_generic_r6_i02",
+          "degree": 10,
+          "group": "generic_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.04684979998273775,
+          "moment_residual": 9.993684280569403e-16,
+          "ordinary_relative_residual": 1.1252971841689925e-15
+        }
+      }
+    },
+    "broad_d10_generic_r6_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_generic_r6_i03",
+          "degree": 10,
+          "group": "generic_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.04128469998249784,
+          "moment_residual": 7.444546203767916e-16,
+          "ordinary_relative_residual": 1.1002068333061497e-15
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_generic_r6_i03",
+          "degree": 10,
+          "group": "generic_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.04329679999500513,
+          "moment_residual": 7.444546203767916e-16,
+          "ordinary_relative_residual": 1.1002068333061497e-15
+        }
+      }
+    },
+    "broad_d10_incomplete_grid_r5_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_incomplete_grid_r5_i00",
+          "degree": 10,
+          "group": "incomplete_grid_r5",
+          "construction_terms": 5,
+          "numerical_rank_lower_bound": 5,
+          "terms": 5,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.038482400006614625,
+          "moment_residual": 1.5368880267759858e-15,
+          "ordinary_relative_residual": 3.3353473478048787e-15
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_incomplete_grid_r5_i00",
+          "degree": 10,
+          "group": "incomplete_grid_r5",
+          "construction_terms": 5,
+          "numerical_rank_lower_bound": 5,
+          "terms": 5,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.04766059998655692,
+          "moment_residual": 1.5368880267759858e-15,
+          "ordinary_relative_residual": 3.3353473478048787e-15
+        }
+      }
+    },
+    "broad_d10_incomplete_grid_r5_i01": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_incomplete_grid_r5_i01",
+          "degree": 10,
+          "group": "incomplete_grid_r5",
+          "construction_terms": 5,
+          "numerical_rank_lower_bound": 5,
+          "terms": 5,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.04243359999964014,
+          "moment_residual": 3.9570278151781807e-16,
+          "ordinary_relative_residual": 9.310037587452835e-16
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_incomplete_grid_r5_i01",
+          "degree": 10,
+          "group": "incomplete_grid_r5",
+          "construction_terms": 5,
+          "numerical_rank_lower_bound": 5,
+          "terms": 5,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.04124300001421943,
+          "moment_residual": 3.9570278151781807e-16,
+          "ordinary_relative_residual": 9.310037587452835e-16
+        }
+      }
+    },
+    "broad_d10_incomplete_grid_r5_i02": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_incomplete_grid_r5_i02",
+          "degree": 10,
+          "group": "incomplete_grid_r5",
+          "construction_terms": 5,
+          "numerical_rank_lower_bound": 5,
+          "terms": 5,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.0433164999994915,
+          "moment_residual": 8.595360866971653e-16,
+          "ordinary_relative_residual": 1.675220491182443e-15
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_incomplete_grid_r5_i02",
+          "degree": 10,
+          "group": "incomplete_grid_r5",
+          "construction_terms": 5,
+          "numerical_rank_lower_bound": 5,
+          "terms": 5,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.039796499971998855,
+          "moment_residual": 8.595360866971653e-16,
+          "ordinary_relative_residual": 1.675220491182443e-15
+        }
+      }
+    },
+    "broad_d10_incomplete_grid_r5_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_incomplete_grid_r5_i03",
+          "degree": 10,
+          "group": "incomplete_grid_r5",
+          "construction_terms": 5,
+          "numerical_rank_lower_bound": 5,
+          "terms": 5,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.052076099993428215,
+          "moment_residual": 7.01165305599622e-16,
+          "ordinary_relative_residual": 1.2090648077292997e-15
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_incomplete_grid_r5_i03",
+          "degree": 10,
+          "group": "incomplete_grid_r5",
+          "construction_terms": 5,
+          "numerical_rank_lower_bound": 5,
+          "terms": 5,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.04180159998941235,
+          "moment_residual": 7.01165305599622e-16,
+          "ordinary_relative_residual": 1.2090648077292997e-15
+        }
+      }
+    },
+    "broad_d10_l_shape_r3_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_l_shape_r3_i00",
+          "degree": 10,
+          "group": "l_shape_r3",
+          "construction_terms": 3,
+          "numerical_rank_lower_bound": 3,
+          "terms": 3,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.04153179997229017,
+          "moment_residual": 2.894858592481921e-16,
+          "ordinary_relative_residual": 5.576168435401383e-16
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_l_shape_r3_i00",
+          "degree": 10,
+          "group": "l_shape_r3",
+          "construction_terms": 3,
+          "numerical_rank_lower_bound": 3,
+          "terms": 3,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.03871839999919757,
+          "moment_residual": 2.894858592481921e-16,
+          "ordinary_relative_residual": 5.576168435401383e-16
+        }
+      }
+    },
+    "broad_d10_l_shape_r3_i01": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_l_shape_r3_i01",
+          "degree": 10,
+          "group": "l_shape_r3",
+          "construction_terms": 3,
+          "numerical_rank_lower_bound": 3,
+          "terms": 3,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.04551029999856837,
+          "moment_residual": 4.1408667454661407e-16,
+          "ordinary_relative_residual": 4.1092720611114565e-16
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_l_shape_r3_i01",
+          "degree": 10,
+          "group": "l_shape_r3",
+          "construction_terms": 3,
+          "numerical_rank_lower_bound": 3,
+          "terms": 3,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.03986150000127964,
+          "moment_residual": 4.1408667454661407e-16,
+          "ordinary_relative_residual": 4.1092720611114565e-16
+        }
+      }
+    },
+    "broad_d10_l_shape_r3_i02": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_l_shape_r3_i02",
+          "degree": 10,
+          "group": "l_shape_r3",
+          "construction_terms": 3,
+          "numerical_rank_lower_bound": 3,
+          "terms": 3,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.05096740002045408,
+          "moment_residual": 4.90527691851835e-16,
+          "ordinary_relative_residual": 2.5322187517940034e-16
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_l_shape_r3_i02",
+          "degree": 10,
+          "group": "l_shape_r3",
+          "construction_terms": 3,
+          "numerical_rank_lower_bound": 3,
+          "terms": 3,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.03512990000308491,
+          "moment_residual": 4.90527691851835e-16,
+          "ordinary_relative_residual": 2.5322187517940034e-16
+        }
+      }
+    },
+    "broad_d10_l_shape_r3_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_l_shape_r3_i03",
+          "degree": 10,
+          "group": "l_shape_r3",
+          "construction_terms": 3,
+          "numerical_rank_lower_bound": 3,
+          "terms": 3,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.03767669998342171,
+          "moment_residual": 6.222797471650891e-16,
+          "ordinary_relative_residual": 6.518894154581115e-16
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_l_shape_r3_i03",
+          "degree": 10,
+          "group": "l_shape_r3",
+          "construction_terms": 3,
+          "numerical_rank_lower_bound": 3,
+          "terms": 3,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.04364560000249185,
+          "moment_residual": 6.222797471650891e-16,
+          "ordinary_relative_residual": 6.518894154581115e-16
+        }
+      }
+    },
+    "broad_d10_pseudo_grid_r6_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_pseudo_grid_r6_i00",
+          "degree": 10,
+          "group": "pseudo_grid_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.05520719999913126,
+          "moment_residual": 1.8765376090396614e-11,
+          "ordinary_relative_residual": 6.674153849572918e-11
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_pseudo_grid_r6_i00",
+          "degree": 10,
+          "group": "pseudo_grid_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.058627599995816126,
+          "moment_residual": 1.8765376090396614e-11,
+          "ordinary_relative_residual": 6.674153849572918e-11
+        }
+      }
+    },
+    "broad_d10_pseudo_grid_r6_i01": {
+      "baseline": {
+        "status": "no_rank_bound_candidate"
+      },
+      "improved": {
+        "status": "no_candidate"
+      }
+    },
+    "broad_d10_pseudo_grid_r6_i02": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_pseudo_grid_r6_i02",
+          "degree": 10,
+          "group": "pseudo_grid_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.044377600017469376,
+          "moment_residual": 1.9085278139674798e-09,
+          "ordinary_relative_residual": 4.199927284170729e-09
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_pseudo_grid_r6_i02",
+          "degree": 10,
+          "group": "pseudo_grid_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.04293929997947998,
+          "moment_residual": 1.9085278139674798e-09,
+          "ordinary_relative_residual": 4.199927284170729e-09
+        }
+      }
+    },
+    "broad_d10_pseudo_grid_r6_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_pseudo_grid_r6_i03",
+          "degree": 10,
+          "group": "pseudo_grid_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.04706439998699352,
+          "moment_residual": 1.9936888361834103e-09,
+          "ordinary_relative_residual": 3.4472252505428046e-09
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_pseudo_grid_r6_i03",
+          "degree": 10,
+          "group": "pseudo_grid_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.05657469999277964,
+          "moment_residual": 1.9936888361834103e-09,
+          "ordinary_relative_residual": 3.4472252505428046e-09
+        }
+      }
+    },
+    "broad_d10_rotated_r6_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_rotated_r6_i00",
+          "degree": 10,
+          "group": "rotated_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.042134799994528294,
+          "moment_residual": 6.112872924855033e-16,
+          "ordinary_relative_residual": 8.159463050418283e-16
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_rotated_r6_i00",
+          "degree": 10,
+          "group": "rotated_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.047185300005367026,
+          "moment_residual": 6.112872924855033e-16,
+          "ordinary_relative_residual": 8.159463050418283e-16
+        }
+      }
+    },
+    "broad_d10_rotated_r6_i01": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_rotated_r6_i01",
+          "degree": 10,
+          "group": "rotated_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.04002299997955561,
+          "moment_residual": 5.395631429392073e-16,
+          "ordinary_relative_residual": 3.801545361556153e-16
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_rotated_r6_i01",
+          "degree": 10,
+          "group": "rotated_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.039032000000588596,
+          "moment_residual": 5.395631429392073e-16,
+          "ordinary_relative_residual": 3.801545361556153e-16
+        }
+      }
+    },
+    "broad_d10_rotated_r6_i02": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_rotated_r6_i02",
+          "degree": 10,
+          "group": "rotated_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.038763799995649606,
+          "moment_residual": 5.193300452274738e-16,
+          "ordinary_relative_residual": 6.031595211849961e-16
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_rotated_r6_i02",
+          "degree": 10,
+          "group": "rotated_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.05515979998745024,
+          "moment_residual": 5.193300452274738e-16,
+          "ordinary_relative_residual": 6.031595211849961e-16
+        }
+      }
+    },
+    "broad_d10_rotated_r6_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_rotated_r6_i03",
+          "degree": 10,
+          "group": "rotated_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.04217639999114908,
+          "moment_residual": 8.460656178934352e-16,
+          "ordinary_relative_residual": 7.980651755602643e-16
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_rotated_r6_i03",
+          "degree": 10,
+          "group": "rotated_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.042870999983279034,
+          "moment_residual": 8.460656178934352e-16,
+          "ordinary_relative_residual": 7.980651755602643e-16
+        }
+      }
+    },
+    "broad_d10_shared_b_r6_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_shared_b_r6_i00",
+          "degree": 10,
+          "group": "shared_b_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.04324020000058226,
+          "moment_residual": 4.015028854790852e-13,
+          "ordinary_relative_residual": 5.247435543887187e-13
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_shared_b_r6_i00",
+          "degree": 10,
+          "group": "shared_b_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.04005109998979606,
+          "moment_residual": 4.015028854790852e-13,
+          "ordinary_relative_residual": 5.247435543887187e-13
+        }
+      }
+    },
+    "broad_d10_shared_b_r6_i01": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_shared_b_r6_i01",
+          "degree": 10,
+          "group": "shared_b_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.03700420001405291,
+          "moment_residual": 6.880692753618087e-11,
+          "ordinary_relative_residual": 1.2568564948438608e-10
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_shared_b_r6_i01",
+          "degree": 10,
+          "group": "shared_b_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.04218550000223331,
+          "moment_residual": 6.880692753618087e-11,
+          "ordinary_relative_residual": 1.2568564948438608e-10
+        }
+      }
+    },
+    "broad_d10_shared_b_r6_i02": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_shared_b_r6_i02",
+          "degree": 10,
+          "group": "shared_b_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.03517610000562854,
+          "moment_residual": 1.9462480119517251e-13,
+          "ordinary_relative_residual": 3.1978731141125145e-13
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_shared_b_r6_i02",
+          "degree": 10,
+          "group": "shared_b_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.03731740001239814,
+          "moment_residual": 1.9462480119517251e-13,
+          "ordinary_relative_residual": 3.1978731141125145e-13
+        }
+      }
+    },
+    "broad_d10_shared_b_r6_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_shared_b_r6_i03",
+          "degree": 10,
+          "group": "shared_b_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.041540700010955334,
+          "moment_residual": 1.431360730510522e-10,
+          "ordinary_relative_residual": 2.8776851499319084e-10
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_shared_b_r6_i03",
+          "degree": 10,
+          "group": "shared_b_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.04481419999501668,
+          "moment_residual": 1.431360730510522e-10,
+          "ordinary_relative_residual": 2.8776851499319084e-10
+        }
+      }
+    },
+    "broad_d10_shared_c_r6_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_shared_c_r6_i00",
+          "degree": 10,
+          "group": "shared_c_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.052421600004890934,
+          "moment_residual": 1.747200805526135e-12,
+          "ordinary_relative_residual": 2.3489054540535014e-12
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_shared_c_r6_i00",
+          "degree": 10,
+          "group": "shared_c_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.039187899994431064,
+          "moment_residual": 1.747200805526135e-12,
+          "ordinary_relative_residual": 2.3489054540535014e-12
+        }
+      }
+    },
+    "broad_d10_shared_c_r6_i01": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_shared_c_r6_i01",
+          "degree": 10,
+          "group": "shared_c_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.0421368999814149,
+          "moment_residual": 7.326217750399657e-12,
+          "ordinary_relative_residual": 5.6130226337089215e-12
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_shared_c_r6_i01",
+          "degree": 10,
+          "group": "shared_c_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.03781520001939498,
+          "moment_residual": 7.326217750399657e-12,
+          "ordinary_relative_residual": 5.6130226337089215e-12
+        }
+      }
+    },
+    "broad_d10_shared_c_r6_i02": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_shared_c_r6_i02",
+          "degree": 10,
+          "group": "shared_c_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.047088899998925626,
+          "moment_residual": 1.933069743281988e-11,
+          "ordinary_relative_residual": 1.831420475857995e-11
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_shared_c_r6_i02",
+          "degree": 10,
+          "group": "shared_c_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.03895550000015646,
+          "moment_residual": 1.933069743281988e-11,
+          "ordinary_relative_residual": 1.831420475857995e-11
+        }
+      }
+    },
+    "broad_d10_shared_c_r6_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_shared_c_r6_i03",
+          "degree": 10,
+          "group": "shared_c_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.045937800023239106,
+          "moment_residual": 1.1730531643978131e-11,
+          "ordinary_relative_residual": 1.548545918133684e-11
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d10_shared_c_r6_i03",
+          "degree": 10,
+          "group": "shared_c_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.041060199990170076,
+          "moment_residual": 1.1730531643978131e-11,
+          "ordinary_relative_residual": 1.548545918133684e-11
+        }
+      }
+    },
+    "broad_d12_generic_r4_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_generic_r4_i00",
+          "degree": 12,
+          "group": "generic_r4",
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.10568069998407736,
+          "moment_residual": 1.3468671527586801e-14,
+          "ordinary_relative_residual": 2.6893080888225147e-14
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_generic_r4_i00",
+          "degree": 12,
+          "group": "generic_r4",
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.07028919999720529,
+          "moment_residual": 1.3468671527586801e-14,
+          "ordinary_relative_residual": 2.6893080888225147e-14
+        }
+      }
+    },
+    "broad_d12_generic_r4_i01": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_generic_r4_i01",
+          "degree": 12,
+          "group": "generic_r4",
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.07001120000495575,
+          "moment_residual": 1.2218165231157561e-14,
+          "ordinary_relative_residual": 1.9550880713393743e-14
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_generic_r4_i01",
+          "degree": 12,
+          "group": "generic_r4",
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.07826569999451749,
+          "moment_residual": 1.2218165231157561e-14,
+          "ordinary_relative_residual": 1.9550880713393743e-14
+        }
+      }
+    },
+    "broad_d12_generic_r4_i02": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_generic_r4_i02",
+          "degree": 12,
+          "group": "generic_r4",
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.06793389999074861,
+          "moment_residual": 1.7577463264541294e-14,
+          "ordinary_relative_residual": 7.910022831680617e-14
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_generic_r4_i02",
+          "degree": 12,
+          "group": "generic_r4",
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.06628500000806525,
+          "moment_residual": 1.7577463264541294e-14,
+          "ordinary_relative_residual": 7.910022831680617e-14
+        }
+      }
+    },
+    "broad_d12_generic_r4_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_generic_r4_i03",
+          "degree": 12,
+          "group": "generic_r4",
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.07789350001257844,
+          "moment_residual": 9.82323130468413e-15,
+          "ordinary_relative_residual": 2.649425595651503e-14
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_generic_r4_i03",
+          "degree": 12,
+          "group": "generic_r4",
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.07716159999836236,
+          "moment_residual": 9.82323130468413e-15,
+          "ordinary_relative_residual": 2.649425595651503e-14
+        }
+      }
+    },
+    "broad_d12_generic_r6_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_generic_r6_i00",
+          "degree": 12,
+          "group": "generic_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.0833996000001207,
+          "moment_residual": 4.624138287826855e-14,
+          "ordinary_relative_residual": 1.3001126503386643e-13
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_generic_r6_i00",
+          "degree": 12,
+          "group": "generic_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.0771536000247579,
+          "moment_residual": 4.624138287826855e-14,
+          "ordinary_relative_residual": 1.3001126503386643e-13
+        }
+      }
+    },
+    "broad_d12_generic_r6_i01": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_generic_r6_i01",
+          "degree": 12,
+          "group": "generic_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.07988199999090284,
+          "moment_residual": 3.43485387324643e-14,
+          "ordinary_relative_residual": 6.808482174438203e-14
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_generic_r6_i01",
+          "degree": 12,
+          "group": "generic_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.0730436000158079,
+          "moment_residual": 3.43485387324643e-14,
+          "ordinary_relative_residual": 6.808482174438203e-14
+        }
+      }
+    },
+    "broad_d12_generic_r6_i02": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_generic_r6_i02",
+          "degree": 12,
+          "group": "generic_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.08013149999896996,
+          "moment_residual": 6.271399802370603e-14,
+          "ordinary_relative_residual": 6.886415663684823e-14
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_generic_r6_i02",
+          "degree": 12,
+          "group": "generic_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.07723899997654371,
+          "moment_residual": 6.271399802370603e-14,
+          "ordinary_relative_residual": 6.886415663684823e-14
+        }
+      }
+    },
+    "broad_d12_generic_r6_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_generic_r6_i03",
+          "degree": 12,
+          "group": "generic_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.0773717999982182,
+          "moment_residual": 6.214208607126042e-14,
+          "ordinary_relative_residual": 8.693442167622561e-14
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_generic_r6_i03",
+          "degree": 12,
+          "group": "generic_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.07404909998876974,
+          "moment_residual": 6.214208607126042e-14,
+          "ordinary_relative_residual": 8.693442167622561e-14
+        }
+      }
+    },
+    "broad_d12_incomplete_grid_r5_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_incomplete_grid_r5_i00",
+          "degree": 12,
+          "group": "incomplete_grid_r5",
+          "construction_terms": 5,
+          "numerical_rank_lower_bound": 5,
+          "terms": 5,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.07193170001846738,
+          "moment_residual": 1.8791365592761675e-15,
+          "ordinary_relative_residual": 1.1465871454241325e-15
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_incomplete_grid_r5_i00",
+          "degree": 12,
+          "group": "incomplete_grid_r5",
+          "construction_terms": 5,
+          "numerical_rank_lower_bound": 5,
+          "terms": 5,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.07870429998729378,
+          "moment_residual": 1.8791365592761675e-15,
+          "ordinary_relative_residual": 1.1465871454241325e-15
+        }
+      }
+    },
+    "broad_d12_incomplete_grid_r5_i01": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_incomplete_grid_r5_i01",
+          "degree": 12,
+          "group": "incomplete_grid_r5",
+          "construction_terms": 5,
+          "numerical_rank_lower_bound": 5,
+          "terms": 5,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.07620959999621846,
+          "moment_residual": 6.73793864963111e-16,
+          "ordinary_relative_residual": 1.3762604078848163e-15
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_incomplete_grid_r5_i01",
+          "degree": 12,
+          "group": "incomplete_grid_r5",
+          "construction_terms": 5,
+          "numerical_rank_lower_bound": 5,
+          "terms": 5,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.06760780001059175,
+          "moment_residual": 6.73793864963111e-16,
+          "ordinary_relative_residual": 1.3762604078848163e-15
+        }
+      }
+    },
+    "broad_d12_incomplete_grid_r5_i02": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_incomplete_grid_r5_i02",
+          "degree": 12,
+          "group": "incomplete_grid_r5",
+          "construction_terms": 5,
+          "numerical_rank_lower_bound": 5,
+          "terms": 5,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.08060230000410229,
+          "moment_residual": 4.921967826201452e-16,
+          "ordinary_relative_residual": 9.892353626415348e-16
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_incomplete_grid_r5_i02",
+          "degree": 12,
+          "group": "incomplete_grid_r5",
+          "construction_terms": 5,
+          "numerical_rank_lower_bound": 5,
+          "terms": 5,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.07849260000512004,
+          "moment_residual": 4.921967826201452e-16,
+          "ordinary_relative_residual": 9.892353626415348e-16
+        }
+      }
+    },
+    "broad_d12_incomplete_grid_r5_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_incomplete_grid_r5_i03",
+          "degree": 12,
+          "group": "incomplete_grid_r5",
+          "construction_terms": 5,
+          "numerical_rank_lower_bound": 5,
+          "terms": 5,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.07450430002063513,
+          "moment_residual": 1.3156493911395186e-15,
+          "ordinary_relative_residual": 1.3845760199884651e-15
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_incomplete_grid_r5_i03",
+          "degree": 12,
+          "group": "incomplete_grid_r5",
+          "construction_terms": 5,
+          "numerical_rank_lower_bound": 5,
+          "terms": 5,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.0738742999965325,
+          "moment_residual": 1.3156493911395186e-15,
+          "ordinary_relative_residual": 1.3845760199884651e-15
+        }
+      }
+    },
+    "broad_d12_l_shape_r3_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_l_shape_r3_i00",
+          "degree": 12,
+          "group": "l_shape_r3",
+          "construction_terms": 3,
+          "numerical_rank_lower_bound": 3,
+          "terms": 3,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.08794639998814091,
+          "moment_residual": 5.951722406820894e-16,
+          "ordinary_relative_residual": 1.1105200537966762e-15
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_l_shape_r3_i00",
+          "degree": 12,
+          "group": "l_shape_r3",
+          "construction_terms": 3,
+          "numerical_rank_lower_bound": 3,
+          "terms": 3,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.06578619999345392,
+          "moment_residual": 5.951722406820894e-16,
+          "ordinary_relative_residual": 1.1105200537966762e-15
+        }
+      }
+    },
+    "broad_d12_l_shape_r3_i01": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_l_shape_r3_i01",
+          "degree": 12,
+          "group": "l_shape_r3",
+          "construction_terms": 3,
+          "numerical_rank_lower_bound": 3,
+          "terms": 3,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.09134059998905286,
+          "moment_residual": 1.713405036406656e-15,
+          "ordinary_relative_residual": 2.079206484251148e-15
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_l_shape_r3_i01",
+          "degree": 12,
+          "group": "l_shape_r3",
+          "construction_terms": 3,
+          "numerical_rank_lower_bound": 3,
+          "terms": 3,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.07312889999593608,
+          "moment_residual": 1.713405036406656e-15,
+          "ordinary_relative_residual": 2.079206484251148e-15
+        }
+      }
+    },
+    "broad_d12_l_shape_r3_i02": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_l_shape_r3_i02",
+          "degree": 12,
+          "group": "l_shape_r3",
+          "construction_terms": 3,
+          "numerical_rank_lower_bound": 3,
+          "terms": 3,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.08902149999630637,
+          "moment_residual": 2.5983555855283764e-16,
+          "ordinary_relative_residual": 5.522869610309839e-16
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_l_shape_r3_i02",
+          "degree": 12,
+          "group": "l_shape_r3",
+          "construction_terms": 3,
+          "numerical_rank_lower_bound": 3,
+          "terms": 3,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.07516330000362359,
+          "moment_residual": 2.5983555855283764e-16,
+          "ordinary_relative_residual": 5.522869610309839e-16
+        }
+      }
+    },
+    "broad_d12_l_shape_r3_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_l_shape_r3_i03",
+          "degree": 12,
+          "group": "l_shape_r3",
+          "construction_terms": 3,
+          "numerical_rank_lower_bound": 3,
+          "terms": 3,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.08375469999737106,
+          "moment_residual": 1.9975096601757268e-16,
+          "ordinary_relative_residual": 5.768650781414678e-16
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_l_shape_r3_i03",
+          "degree": 12,
+          "group": "l_shape_r3",
+          "construction_terms": 3,
+          "numerical_rank_lower_bound": 3,
+          "terms": 3,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.08108619999256916,
+          "moment_residual": 1.9975096601757268e-16,
+          "ordinary_relative_residual": 5.768650781414678e-16
+        }
+      }
+    },
+    "broad_d12_pseudo_grid_r6_i00": {
+      "baseline": {
+        "status": "no_rank_bound_candidate"
+      },
+      "improved": {
+        "status": "no_candidate"
+      }
+    },
+    "broad_d12_pseudo_grid_r6_i01": {
+      "baseline": {
+        "status": "no_rank_bound_candidate"
+      },
+      "improved": {
+        "status": "no_candidate"
+      }
+    },
+    "broad_d12_pseudo_grid_r6_i02": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_pseudo_grid_r6_i02",
+          "degree": 12,
+          "group": "pseudo_grid_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.08821859999443404,
+          "moment_residual": 2.140966951209769e-09,
+          "ordinary_relative_residual": 3.7225468637616706e-09
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_pseudo_grid_r6_i02",
+          "degree": 12,
+          "group": "pseudo_grid_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.07511639999574982,
+          "moment_residual": 2.140966951209769e-09,
+          "ordinary_relative_residual": 3.7225468637616706e-09
+        }
+      }
+    },
+    "broad_d12_pseudo_grid_r6_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_pseudo_grid_r6_i03",
+          "degree": 12,
+          "group": "pseudo_grid_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.08075210000970401,
+          "moment_residual": 1.5502723573954194e-09,
+          "ordinary_relative_residual": 7.661723555041009e-09
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_pseudo_grid_r6_i03",
+          "degree": 12,
+          "group": "pseudo_grid_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.0757088000245858,
+          "moment_residual": 1.5502723573954194e-09,
+          "ordinary_relative_residual": 7.661723555041009e-09
+        }
+      }
+    },
+    "broad_d12_rotated_r6_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_rotated_r6_i00",
+          "degree": 12,
+          "group": "rotated_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.08507499998086132,
+          "moment_residual": 2.8565132502907295e-13,
+          "ordinary_relative_residual": 8.98497633072225e-13
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_rotated_r6_i00",
+          "degree": 12,
+          "group": "rotated_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.07932150000124238,
+          "moment_residual": 2.8565132502907295e-13,
+          "ordinary_relative_residual": 8.98497633072225e-13
+        }
+      }
+    },
+    "broad_d12_rotated_r6_i01": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_rotated_r6_i01",
+          "degree": 12,
+          "group": "rotated_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.09172659998876043,
+          "moment_residual": 7.804120311893087e-15,
+          "ordinary_relative_residual": 6.243820229154536e-14
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_rotated_r6_i01",
+          "degree": 12,
+          "group": "rotated_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.07558630002313294,
+          "moment_residual": 7.804120311893087e-15,
+          "ordinary_relative_residual": 6.243820229154536e-14
+        }
+      }
+    },
+    "broad_d12_rotated_r6_i02": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_rotated_r6_i02",
+          "degree": 12,
+          "group": "rotated_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.08719210000708699,
+          "moment_residual": 6.425546286159218e-14,
+          "ordinary_relative_residual": 4.4807433974276064e-13
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_rotated_r6_i02",
+          "degree": 12,
+          "group": "rotated_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.07259880000492558,
+          "moment_residual": 6.425546286159218e-14,
+          "ordinary_relative_residual": 4.4807433974276064e-13
+        }
+      }
+    },
+    "broad_d12_rotated_r6_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_rotated_r6_i03",
+          "degree": 12,
+          "group": "rotated_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.08038670002133586,
+          "moment_residual": 6.952188733410535e-13,
+          "ordinary_relative_residual": 2.4260595340641897e-13
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_rotated_r6_i03",
+          "degree": 12,
+          "group": "rotated_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.07681480000610463,
+          "moment_residual": 6.952188733410535e-13,
+          "ordinary_relative_residual": 2.4260595340641897e-13
+        }
+      }
+    },
+    "broad_d12_shared_b_r6_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_shared_b_r6_i00",
+          "degree": 12,
+          "group": "shared_b_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.080206199985696,
+          "moment_residual": 1.0733169057089663e-14,
+          "ordinary_relative_residual": 8.49858711439113e-15
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_shared_b_r6_i00",
+          "degree": 12,
+          "group": "shared_b_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.06346580001991242,
+          "moment_residual": 1.0733169057089663e-14,
+          "ordinary_relative_residual": 8.49858711439113e-15
+        }
+      }
+    },
+    "broad_d12_shared_b_r6_i01": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_shared_b_r6_i01",
+          "degree": 12,
+          "group": "shared_b_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.06799179999507032,
+          "moment_residual": 2.4611819420873628e-14,
+          "ordinary_relative_residual": 4.608393709130405e-14
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_shared_b_r6_i01",
+          "degree": 12,
+          "group": "shared_b_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.06981479999376461,
+          "moment_residual": 2.4611819420873628e-14,
+          "ordinary_relative_residual": 4.608393709130405e-14
+        }
+      }
+    },
+    "broad_d12_shared_b_r6_i02": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_shared_b_r6_i02",
+          "degree": 12,
+          "group": "shared_b_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.07433880001190118,
+          "moment_residual": 8.699205240511871e-15,
+          "ordinary_relative_residual": 4.533227402071206e-15
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_shared_b_r6_i02",
+          "degree": 12,
+          "group": "shared_b_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.0778240000072401,
+          "moment_residual": 8.699205240511871e-15,
+          "ordinary_relative_residual": 4.533227402071206e-15
+        }
+      }
+    },
+    "broad_d12_shared_b_r6_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_shared_b_r6_i03",
+          "degree": 12,
+          "group": "shared_b_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.06649540000944398,
+          "moment_residual": 7.741315674637504e-14,
+          "ordinary_relative_residual": 2.7182151072698242e-14
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_shared_b_r6_i03",
+          "degree": 12,
+          "group": "shared_b_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.07773940000333823,
+          "moment_residual": 7.741315674637504e-14,
+          "ordinary_relative_residual": 2.7182151072698242e-14
+        }
+      }
+    },
+    "broad_d12_shared_c_r6_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_shared_c_r6_i00",
+          "degree": 12,
+          "group": "shared_c_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.08656080000218935,
+          "moment_residual": 2.6499866043528483e-14,
+          "ordinary_relative_residual": 5.648788610365465e-14
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_shared_c_r6_i00",
+          "degree": 12,
+          "group": "shared_c_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.07359879999421537,
+          "moment_residual": 2.6499866043528483e-14,
+          "ordinary_relative_residual": 5.648788610365465e-14
+        }
+      }
+    },
+    "broad_d12_shared_c_r6_i01": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_shared_c_r6_i01",
+          "degree": 12,
+          "group": "shared_c_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.07092050000210293,
+          "moment_residual": 1.2403843986345332e-14,
+          "ordinary_relative_residual": 7.952475396972993e-15
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_shared_c_r6_i01",
+          "degree": 12,
+          "group": "shared_c_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.07974450002075173,
+          "moment_residual": 1.2403843986345332e-14,
+          "ordinary_relative_residual": 7.952475396972993e-15
+        }
+      }
+    },
+    "broad_d12_shared_c_r6_i02": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_shared_c_r6_i02",
+          "degree": 12,
+          "group": "shared_c_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.07280900000478141,
+          "moment_residual": 1.645626141825606e-14,
+          "ordinary_relative_residual": 4.746199553973162e-14
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_shared_c_r6_i02",
+          "degree": 12,
+          "group": "shared_c_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.0651644000026863,
+          "moment_residual": 1.645626141825606e-14,
+          "ordinary_relative_residual": 4.746199553973162e-14
+        }
+      }
+    },
+    "broad_d12_shared_c_r6_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_shared_c_r6_i03",
+          "degree": 12,
+          "group": "shared_c_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.06940589999430813,
+          "moment_residual": 1.7894061095277775e-14,
+          "ordinary_relative_residual": 4.635314726426715e-14
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "broad_d12_shared_c_r6_i03",
+          "degree": 12,
+          "group": "shared_c_r6",
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.06622219999553636,
+          "moment_residual": 1.7894061095277775e-14,
+          "ordinary_relative_residual": 4.635314726426715e-14
+        }
+      }
+    }
+  }
+}

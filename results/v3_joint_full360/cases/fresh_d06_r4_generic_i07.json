@@ -1,0 +1,136 @@
+{
+  "axial_attempts": [],
+  "axis": "joint",
+  "b": [
+    -0.7775589216907243,
+    0.16766472237703473,
+    0.5432096411792239,
+    0.7229018621044369,
+    -0.999,
+    -0.8562857142857143,
+    -0.7135714285714285
+  ],
+  "c": [
+    0.5503145606146203,
+    0.48578600797746024,
+    0.6385010342508686,
+    -0.49182495572534773,
+    -0.999,
+    -0.8562857142857143,
+    -0.7135714285714285
+  ],
+  "case_id": "fresh_d06_r4_generic_i07",
+  "degree": 6,
+  "gamma_support": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      3
+    ]
+  ],
+  "gap_to_planted": 0,
+  "grid_m": 7,
+  "grid_n": 7,
+  "group": "generic",
+  "independent_audit": {
+    "case_id": "fresh_d06_r4_generic_i07",
+    "moment_residual": 6.069059681535875e-16,
+    "ordinary_relative_residual": 4.760985266654504e-16,
+    "terms": 4
+  },
+  "joint_attempts": [
+    {
+      "mixing": 0.37,
+      "moment_error": 1.1694484274036359e-15,
+      "nfev": 0,
+      "ordinary_relative_error": 9.358279481877108e-16,
+      "rank": 4,
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "mixing": 1.13,
+      "moment_error": 6.069059681535875e-16,
+      "nfev": 0,
+      "ordinary_relative_error": 4.542141612094618e-16,
+      "rank": 4,
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "mixing": -0.71,
+      "moment_error": 8.752470755676e-16,
+      "nfev": 0,
+      "ordinary_relative_error": 7.559046419374839e-16,
+      "rank": 4,
+      "refined": false,
+      "status": "accepted"
+    }
+  ],
+  "method": "axial_then_joint_known_moment_sparse_support",
+  "moment_residual": 6.069059681535875e-16,
+  "nfev": 0,
+  "ordinary_relative_residual": 4.542141612094618e-16,
+  "planted_terms_for_evaluation_only": 4,
+  "rank_lower_bound_from_input": 4,
+  "recurrence": "mixing=1.13",
+  "refined": false,
+  "runtime_seconds": 0.0043274000054225326,
+  "selected_branch": "joint",
+  "status": "success",
+  "success": true,
+  "terms": 4,
+  "terms_data": [
+    {
+      "b": -0.7775589216907243,
+      "c": 0.5503145606146203,
+      "p": 0,
+      "q": 0,
+      "weight": {
+        "imag": 0.0,
+        "real": -0.48488690293439435
+      }
+    },
+    {
+      "b": 0.16766472237703473,
+      "c": 0.48578600797746024,
+      "p": 1,
+      "q": 1,
+      "weight": {
+        "imag": 0.0,
+        "real": 0.4822070877584931
+      }
+    },
+    {
+      "b": 0.5432096411792239,
+      "c": 0.6385010342508686,
+      "p": 2,
+      "q": 2,
+      "weight": {
+        "imag": 0.0,
+        "real": 0.3531634394220151
+      }
+    },
+    {
+      "b": 0.7229018621044369,
+      "c": -0.49182495572534773,
+      "p": 3,
+      "q": 3,
+      "weight": {
+        "imag": 0.0,
+        "real": -0.4330843851255247
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "baseline_runner_sha256": "6ffb9534dc46cbb4ff98cc4eae4d627eb89d35c5f49704e7cbc557a9095d3d2d",
+  "case_limit_seconds": 900.0,
+  "cohort": "quartic_rank4_24",
+  "grid_rule": "m=n=d+1",
+  "manifest_sha256": "dd48af907486dc56d71e1db9bd1815528463fc44e2c046fcc4b925d3cbd6df7f",
+  "n_starts": 8,
+  "residual_tol": 1e-08,
+  "runner_sha256": "26eb641cd331b5339465f433660cb3e05f512328b9a211ff1701176fc3498eda",
+  "source_sha256": "08ead84dac7773fb6f994ea1c8d4fb1cbb07a64c25e1aefc29da19a37ef147d8"
+}

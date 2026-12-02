@@ -1,0 +1,115 @@
+{
+  "attempts": [
+    {
+      "axis": "b",
+      "moment_error": 2.2393654552424775e-16,
+      "nfev": 0,
+      "ordinary_relative_error": 1.9836453196901403e-16,
+      "rank": 2,
+      "recurrence": "square",
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "axis": "b",
+      "moment_error": 3.4611931317584417e-16,
+      "nfev": 0,
+      "ordinary_relative_error": 4.3343713088155835e-16,
+      "rank": 2,
+      "recurrence": "all",
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "axis": "c",
+      "moment_error": 1.241710198968406e-16,
+      "nfev": 0,
+      "ordinary_relative_error": 2.4093433280908104e-16,
+      "rank": 2,
+      "recurrence": "square",
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "axis": "c",
+      "moment_error": 1.3137399010567955e-16,
+      "nfev": 0,
+      "ordinary_relative_error": 3.0542571309330554e-16,
+      "rank": 2,
+      "recurrence": "all",
+      "refined": false,
+      "status": "accepted"
+    }
+  ],
+  "axis": "c",
+  "b": [
+    -0.32046589823809774,
+    0.03662688924868572,
+    -0.999,
+    -0.7992,
+    -0.5993999999999999
+  ],
+  "c": [
+    -0.22780711083863697,
+    0.15740328226653133,
+    -0.999,
+    -0.7992,
+    -0.5993999999999999
+  ],
+  "case_id": "fresh_d04_r2_generic_i02",
+  "degree": 4,
+  "gamma_support": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "gap_to_planted": 0,
+  "grid_m": 5,
+  "grid_n": 5,
+  "group": "generic",
+  "independent_audit": {
+    "case_id": "fresh_d04_r2_generic_i02",
+    "moment_residual": 1.241710198968406e-16,
+    "ordinary_relative_residual": 2.1286191210748665e-16,
+    "terms": 2
+  },
+  "method": "known_moment_annihilating_polynomial_then_sparse_full_grid_embedding",
+  "moment_residual": 1.241710198968406e-16,
+  "nfev": 0,
+  "ordinary_relative_residual": 2.4093433280908104e-16,
+  "planted_terms_for_evaluation_only": 2,
+  "rank_lower_bound_from_input": 2,
+  "recurrence": "square",
+  "refined": false,
+  "runtime_seconds": 0.0022341000149026513,
+  "status": "success",
+  "success": true,
+  "terms": 2,
+  "terms_data": [
+    {
+      "b": -0.32046589823809774,
+      "c": -0.22780711083863697,
+      "p": 0,
+      "q": 0,
+      "weight": {
+        "imag": 0.0,
+        "real": 0.49046872545041803
+      }
+    },
+    {
+      "b": 0.03662688924868572,
+      "c": 0.15740328226653133,
+      "p": 1,
+      "q": 1,
+      "weight": {
+        "imag": 0.0,
+        "real": 0.49619494446511153
+      }
+    }
+  ]
+}

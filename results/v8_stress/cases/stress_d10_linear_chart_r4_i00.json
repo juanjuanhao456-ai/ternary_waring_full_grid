@@ -1,0 +1,220 @@
+{
+  "status": "success",
+  "chart": "identity",
+  "branch": "adaptive_joint",
+  "terms": 4,
+  "basis_degree": 2,
+  "transformed_audit": {
+    "case_id": "stress_d10_linear_chart_r4_i00",
+    "terms": 4,
+    "moment_residual": 1.9374769486680186e-11,
+    "ordinary_relative_residual": 6.430092581982889e-11
+  },
+  "original_audit": {
+    "moment_residual": 1.9374769486680186e-11,
+    "ordinary_relative_residual": 6.430092580304347e-11,
+    "factors": [
+      [
+        1.0,
+        -16.84149722875231,
+        -10.456747321837101
+      ],
+      [
+        1.0,
+        0.40375096783164655,
+        -1.612850203916094
+      ],
+      [
+        1.0,
+        0.420363546662944,
+        -0.039248685591991475
+      ],
+      [
+        1.0,
+        0.5219960950945592,
+        -0.21647358909169806
+      ]
+    ],
+    "weights": [
+      8.648246742829073e-21,
+      -2.02065415959643e-06,
+      0.17145949264722693,
+      -0.9856230358479938
+    ]
+  },
+  "grid": {
+    "grid_m": 11,
+    "grid_n": 11,
+    "b": [
+      -16.84149722875231,
+      0.40375096783164655,
+      0.420363546662944,
+      0.5219960950945592,
+      -0.997,
+      -0.9063636363636364,
+      -0.8157272727272727,
+      -0.725090909090909,
+      -0.6344545454545454,
+      -0.5438181818181818,
+      -0.45318181818181813
+    ],
+    "c": [
+      -10.456747321837101,
+      -1.612850203916094,
+      -0.039248685591991475,
+      -0.21647358909169806,
+      -0.997,
+      -0.9063636363636364,
+      -0.8157272727272727,
+      -0.725090909090909,
+      -0.6344545454545454,
+      -0.5438181818181818,
+      -0.45318181818181813
+    ],
+    "terms_data": [
+      {
+        "p": 0,
+        "q": 0,
+        "b": -16.84149722875231,
+        "c": -10.456747321837101,
+        "weight": {
+          "real": 8.648246742829073e-21,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "b": 0.40375096783164655,
+        "c": -1.612850203916094,
+        "weight": {
+          "real": -2.02065415959643e-06,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 2,
+        "q": 2,
+        "b": 0.420363546662944,
+        "c": -0.039248685591991475,
+        "weight": {
+          "real": 0.17145949264722693,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 3,
+        "q": 3,
+        "b": 0.5219960950945592,
+        "c": -0.21647358909169806,
+        "weight": {
+          "real": -0.9856230358479938,
+          "imag": 0.0
+        }
+      }
+    ],
+    "terms": 4,
+    "gamma_support": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ]
+    ]
+  },
+  "case_id": "stress_d10_linear_chart_r4_i00",
+  "degree": 10,
+  "group": "linear_chart_r4",
+  "construction_terms": 4,
+  "numerical_rank_lower_bound": 4,
+  "runtime_seconds": 0.04476699998485856,
+  "tried": [
+    {
+      "chart": "identity",
+      "branch": "axial",
+      "attempts": [
+        {
+          "rank": 4,
+          "axis": "b",
+          "recurrence": "square",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Extracted weight is too small to pair nodes"
+        },
+        {
+          "rank": 4,
+          "axis": "b",
+          "recurrence": "all",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Extracted weight is too small to pair nodes"
+        },
+        {
+          "rank": 4,
+          "axis": "c",
+          "recurrence": "square",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Extracted weight is too small to pair nodes"
+        },
+        {
+          "rank": 4,
+          "axis": "c",
+          "recurrence": "all",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Extracted weight is too small to pair nodes"
+        }
+      ],
+      "accepted_by_extractor": 0
+    },
+    {
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "attempts": [
+        {
+          "rank": 4,
+          "basis_degree": 2,
+          "mixing": 0.37,
+          "status": "accepted",
+          "moment_error": 1.937479856931733e-11,
+          "ordinary_relative_error": 6.430090945153198e-11,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 4,
+          "basis_degree": 2,
+          "mixing": 1.13,
+          "status": "accepted",
+          "moment_error": 1.9374769486680186e-11,
+          "ordinary_relative_error": 6.430092580304347e-11,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 4,
+          "basis_degree": 2,
+          "mixing": -0.71,
+          "status": "accepted",
+          "moment_error": 1.9374790364633123e-11,
+          "ordinary_relative_error": 6.43009115108393e-11,
+          "refined": false,
+          "nfev": 0
+        }
+      ],
+      "accepted_by_extractor": 3
+    }
+  ]
+}

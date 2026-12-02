@@ -1,0 +1,28 @@
+{
+  "axial_attempts": [],
+  "case_id": "fresh_d04_r4_near_pair_i02",
+  "degree": 4,
+  "gap_to_planted": null,
+  "group": "near_pair",
+  "joint_attempts": [
+    {
+      "rank": 4,
+      "status": "insufficient_degree"
+    },
+    {
+      "rank": 5,
+      "status": "insufficient_degree"
+    },
+    {
+      "rank": 6,
+      "status": "insufficient_degree"
+    }
+  ],
+  "method": "axial_then_joint_known_moment_sparse_support",
+  "planted_terms_for_evaluation_only": 4,
+  "rank_lower_bound_from_input": 4,
+  "runtime_seconds": 0.0003034000110346824,
+  "status": "no_sparse_candidate",
+  "success": false,
+  "terms": null
+}

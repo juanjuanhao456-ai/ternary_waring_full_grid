@@ -1,0 +1,191 @@
+{
+  "status": "success",
+  "chart": "identity",
+  "branch": "axial",
+  "terms": 4,
+  "basis_degree": null,
+  "transformed_audit": {
+    "case_id": "stress_d10_linear_chart_r4_i02",
+    "terms": 4,
+    "moment_residual": 8.232641270474424e-17,
+    "ordinary_relative_residual": 5.962967532587991e-16
+  },
+  "original_audit": {
+    "moment_residual": 8.232641270474424e-17,
+    "ordinary_relative_residual": 5.644300592628419e-16,
+    "factors": [
+      [
+        1.0,
+        -3.5112241506812976,
+        -2.089138189083358
+      ],
+      [
+        1.0,
+        0.3915193372717517,
+        -1.5541894480860745
+      ],
+      [
+        1.0,
+        0.44357342066817496,
+        -0.051045610475544415
+      ],
+      [
+        1.0,
+        0.5542388352809232,
+        -0.23704641168841503
+      ]
+    ],
+    "weights": [
+      5.760505643741895e-14,
+      -3.085040666351655e-06,
+      0.08887649519122509,
+      0.730410599262324
+    ]
+  },
+  "grid": {
+    "grid_m": 11,
+    "grid_n": 11,
+    "b": [
+      -3.5112241506812976,
+      0.3915193372717517,
+      0.44357342066817496,
+      0.5542388352809232,
+      -0.997,
+      -0.9063636363636364,
+      -0.8157272727272727,
+      -0.725090909090909,
+      -0.6344545454545454,
+      -0.5438181818181818,
+      -0.45318181818181813
+    ],
+    "c": [
+      -2.089138189083358,
+      -1.5541894480860745,
+      -0.051045610475544415,
+      -0.23704641168841503,
+      -0.997,
+      -0.9063636363636364,
+      -0.8157272727272727,
+      -0.725090909090909,
+      -0.6344545454545454,
+      -0.5438181818181818,
+      -0.45318181818181813
+    ],
+    "terms_data": [
+      {
+        "p": 0,
+        "q": 0,
+        "b": -3.5112241506812976,
+        "c": -2.089138189083358,
+        "weight": {
+          "real": 5.760505643741895e-14,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "b": 0.3915193372717517,
+        "c": -1.5541894480860745,
+        "weight": {
+          "real": -3.085040666351655e-06,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 2,
+        "q": 2,
+        "b": 0.44357342066817496,
+        "c": -0.051045610475544415,
+        "weight": {
+          "real": 0.08887649519122509,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 3,
+        "q": 3,
+        "b": 0.5542388352809232,
+        "c": -0.23704641168841503,
+        "weight": {
+          "real": 0.730410599262324,
+          "imag": 0.0
+        }
+      }
+    ],
+    "terms": 4,
+    "gamma_support": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ]
+    ]
+  },
+  "case_id": "stress_d10_linear_chart_r4_i02",
+  "degree": 10,
+  "group": "linear_chart_r4",
+  "construction_terms": 4,
+  "numerical_rank_lower_bound": 4,
+  "runtime_seconds": 0.04843019999680109,
+  "tried": [
+    {
+      "chart": "identity",
+      "branch": "axial",
+      "attempts": [
+        {
+          "rank": 4,
+          "axis": "b",
+          "recurrence": "square",
+          "status": "accepted",
+          "moment_error": 8.232641270474424e-17,
+          "ordinary_relative_error": 5.644300592628419e-16,
+          "refined": true,
+          "nfev": 23
+        },
+        {
+          "rank": 4,
+          "axis": "b",
+          "recurrence": "all",
+          "status": "accepted",
+          "moment_error": 3.2565780232452593e-09,
+          "ordinary_relative_error": 2.7332128940735144e-09,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 4,
+          "axis": "c",
+          "recurrence": "square",
+          "status": "accepted",
+          "moment_error": 1.97989747525691e-12,
+          "ordinary_relative_error": 2.332437612648671e-12,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 4,
+          "axis": "c",
+          "recurrence": "all",
+          "status": "accepted",
+          "moment_error": 3.076465601731174e-12,
+          "ordinary_relative_error": 2.98660583112189e-12,
+          "refined": false,
+          "nfev": 0
+        }
+      ],
+      "accepted_by_extractor": 4
+    }
+  ]
+}

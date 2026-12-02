@@ -1,0 +1,145 @@
+{
+  "attempts": [
+    {
+      "axis": "b",
+      "moment_error": 3.5937434230796273e-16,
+      "nfev": 0,
+      "ordinary_relative_error": 5.154686692846882e-15,
+      "rank": 3,
+      "recurrence": "square",
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "axis": "b",
+      "moment_error": 5.056293529811537e-16,
+      "nfev": 0,
+      "ordinary_relative_error": 7.475775339396091e-15,
+      "rank": 3,
+      "recurrence": "all",
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "axis": "c",
+      "moment_error": 8.758280022890179e-16,
+      "nfev": 0,
+      "ordinary_relative_error": 1.3871088526722469e-14,
+      "rank": 3,
+      "recurrence": "square",
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "axis": "c",
+      "moment_error": 7.521210369626353e-16,
+      "nfev": 0,
+      "ordinary_relative_error": 1.1860025914799532e-14,
+      "rank": 3,
+      "recurrence": "all",
+      "refined": false,
+      "status": "accepted"
+    }
+  ],
+  "axis": "b",
+  "b": [
+    -0.3115964135750552,
+    0.01243712674702894,
+    0.17930104544001713,
+    -0.999,
+    -0.9221538461538461,
+    -0.8453076923076923,
+    -0.7684615384615385,
+    -0.6916153846153846,
+    -0.6147692307692307,
+    -0.537923076923077,
+    -0.46107692307692305,
+    -0.38423076923076926,
+    -0.3073846153846155
+  ],
+  "c": [
+    -0.14187502486310777,
+    -0.5059652658276609,
+    0.15486497768285495,
+    -0.999,
+    -0.9221538461538461,
+    -0.8453076923076923,
+    -0.7684615384615385,
+    -0.6916153846153846,
+    -0.6147692307692307,
+    -0.537923076923077,
+    -0.46107692307692305,
+    -0.38423076923076926,
+    -0.3073846153846155
+  ],
+  "case_id": "fresh_d12_r3_weight_imbalance_i01",
+  "degree": 12,
+  "gamma_support": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "gap_to_planted": 0,
+  "grid_m": 13,
+  "grid_n": 13,
+  "group": "weight_imbalance",
+  "independent_audit": {
+    "case_id": "fresh_d12_r3_weight_imbalance_i01",
+    "moment_residual": 3.5937434230796273e-16,
+    "ordinary_relative_residual": 5.152194227014169e-15,
+    "terms": 3
+  },
+  "method": "known_moment_annihilating_polynomial_then_sparse_full_grid_embedding",
+  "moment_residual": 3.5937434230796273e-16,
+  "nfev": 0,
+  "ordinary_relative_residual": 5.154686692846882e-15,
+  "planted_terms_for_evaluation_only": 3,
+  "rank_lower_bound_from_input": 3,
+  "recurrence": "square",
+  "refined": false,
+  "runtime_seconds": 0.007473500008927658,
+  "status": "success",
+  "success": true,
+  "terms": 3,
+  "terms_data": [
+    {
+      "b": -0.3115964135750552,
+      "c": -0.14187502486310777,
+      "p": 0,
+      "q": 0,
+      "weight": {
+        "imag": 0.0,
+        "real": -0.3653098176397591
+      }
+    },
+    {
+      "b": 0.01243712674702894,
+      "c": -0.5059652658276609,
+      "p": 1,
+      "q": 1,
+      "weight": {
+        "imag": 0.0,
+        "real": -0.008039325173939016
+      }
+    },
+    {
+      "b": 0.17930104544001713,
+      "c": 0.15486497768285495,
+      "p": 2,
+      "q": 2,
+      "weight": {
+        "imag": 0.0,
+        "real": -0.6233794989496325
+      }
+    }
+  ]
+}

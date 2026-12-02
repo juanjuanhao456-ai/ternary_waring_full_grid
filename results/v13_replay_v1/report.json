@@ -1,0 +1,46 @@
+[
+  {
+    "case_id": "fresh_d12_r3_generic_i00",
+    "input_sha256": "92d1dab33275bddb0a69d4cc32595406956d92c369a4ff5712b5b9024c9f3529",
+    "status": "success",
+    "terms": 3,
+    "construction_terms": 3,
+    "runtime_seconds": 0.06772120000096038,
+    "audit": {
+      "case_id": "fresh_d12_r3_generic_i00",
+      "degree": 12,
+      "group": "generic",
+      "construction_terms": 3,
+      "numerical_rank_lower_bound": 3,
+      "terms": 3,
+      "chart": "identity",
+      "branch": "axial",
+      "refinement": "direct",
+      "runtime_seconds": 0.06772120000096038,
+      "moment_residual": 3.2304486210797898e-15,
+      "ordinary_relative_residual": 5.890422736678116e-15
+    }
+  },
+  {
+    "case_id": "fresh_d12_r4_generic_i00",
+    "input_sha256": "356ac6cc2eee57697df90f729fd561768db08967b0b6079fc85932058a4f7b3c",
+    "status": "success",
+    "terms": 4,
+    "construction_terms": 4,
+    "runtime_seconds": 0.07893709998461418,
+    "audit": {
+      "case_id": "fresh_d12_r4_generic_i00",
+      "degree": 12,
+      "group": "generic",
+      "construction_terms": 4,
+      "numerical_rank_lower_bound": 4,
+      "terms": 4,
+      "chart": "identity",
+      "branch": "axial",
+      "refinement": "direct",
+      "runtime_seconds": 0.07893709998461418,
+      "moment_residual": 1.6647771977629936e-13,
+      "ordinary_relative_residual": 3.1484587061732505e-13
+    }
+  }
+]

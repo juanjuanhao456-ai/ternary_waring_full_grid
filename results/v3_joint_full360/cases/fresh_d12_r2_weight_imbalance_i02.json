@@ -1,0 +1,133 @@
+{
+  "axial_attempts": [
+    {
+      "axis": "b",
+      "moment_error": 9.557629343846282e-16,
+      "nfev": 0,
+      "ordinary_relative_error": 2.48005004169201e-15,
+      "rank": 2,
+      "recurrence": "square",
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "axis": "b",
+      "moment_error": 1.2872248110915973e-15,
+      "nfev": 0,
+      "ordinary_relative_error": 3.69268731447815e-15,
+      "rank": 2,
+      "recurrence": "all",
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "axis": "c",
+      "moment_error": 5.993687555334361e-16,
+      "nfev": 0,
+      "ordinary_relative_error": 9.93532711882851e-16,
+      "rank": 2,
+      "recurrence": "square",
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "axis": "c",
+      "moment_error": 8.196318748528921e-16,
+      "nfev": 0,
+      "ordinary_relative_error": 1.385357744244317e-15,
+      "rank": 2,
+      "recurrence": "all",
+      "refined": false,
+      "status": "accepted"
+    }
+  ],
+  "axis": "c",
+  "b": [
+    -0.5813514347318547,
+    -0.0955653284893075,
+    -0.999,
+    -0.9221538461538461,
+    -0.8453076923076923,
+    -0.7684615384615385,
+    -0.6916153846153846,
+    -0.6147692307692307,
+    -0.537923076923077,
+    -0.46107692307692305,
+    -0.38423076923076926,
+    -0.3073846153846155,
+    -0.23053846153846158
+  ],
+  "c": [
+    -0.030248807040795685,
+    0.7393500781674988,
+    -0.999,
+    -0.9221538461538461,
+    -0.8453076923076923,
+    -0.7684615384615385,
+    -0.6916153846153846,
+    -0.6147692307692307,
+    -0.537923076923077,
+    -0.46107692307692305,
+    -0.38423076923076926,
+    -0.3073846153846155,
+    -0.23053846153846158
+  ],
+  "case_id": "fresh_d12_r2_weight_imbalance_i02",
+  "degree": 12,
+  "gamma_support": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "gap_to_planted": 0,
+  "grid_m": 13,
+  "grid_n": 13,
+  "group": "weight_imbalance",
+  "independent_audit": {
+    "case_id": "fresh_d12_r2_weight_imbalance_i02",
+    "moment_residual": 5.993687555334362e-16,
+    "ordinary_relative_residual": 9.894708895783484e-16,
+    "terms": 2
+  },
+  "joint_attempts": [],
+  "method": "axial_then_joint_known_moment_sparse_support",
+  "moment_residual": 5.993687555334361e-16,
+  "nfev": 0,
+  "ordinary_relative_residual": 9.93532711882851e-16,
+  "planted_terms_for_evaluation_only": 2,
+  "rank_lower_bound_from_input": 2,
+  "recurrence": "square",
+  "refined": false,
+  "runtime_seconds": 0.005484699999215081,
+  "selected_branch": "axial",
+  "status": "success",
+  "success": true,
+  "terms": 2,
+  "terms_data": [
+    {
+      "b": -0.5813514347318547,
+      "c": -0.030248807040795685,
+      "p": 0,
+      "q": 0,
+      "weight": {
+        "imag": 0.0,
+        "real": -0.004416331578983359
+      }
+    },
+    {
+      "b": -0.0955653284893075,
+      "c": 0.7393500781674988,
+      "p": 1,
+      "q": 1,
+      "weight": {
+        "imag": 0.0,
+        "real": -0.6683087848595807
+      }
+    }
+  ]
+}

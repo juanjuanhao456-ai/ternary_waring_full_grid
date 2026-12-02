@@ -1,0 +1,556 @@
+{
+  "report": {
+    "planned": 48,
+    "verified": 48,
+    "failures": [],
+    "passed": true,
+    "by_group_and_chart": {
+      "cartesian_2x3": {
+        "identity": 12
+      },
+      "cartesian_3x2": {
+        "identity": 12
+      },
+      "projective_axes": {
+        "dense_xy_z": 12
+      },
+      "projective_mixed": {
+        "dense_xy_z": 12
+      }
+    },
+    "max_moment_residual": 5.192297630892599e-13,
+    "max_ordinary_relative_residual": 5.224045151335238e-12,
+    "median_runtime_seconds": 0.052440549989114515,
+    "max_runtime_seconds": 1.1140340999991167
+  },
+  "verified_cases": [
+    {
+      "case_id": "boundary_d08_cartesian_2x3_i00",
+      "degree": 8,
+      "group": "cartesian_2x3",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.023108000023057684,
+      "moment_residual": 7.489526724488808e-16,
+      "ordinary_relative_residual": 5.977890029629116e-16
+    },
+    {
+      "case_id": "boundary_d08_cartesian_2x3_i01",
+      "degree": 8,
+      "group": "cartesian_2x3",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.021159399999305606,
+      "moment_residual": 1.4275585882792125e-15,
+      "ordinary_relative_residual": 1.7469143755770648e-15
+    },
+    {
+      "case_id": "boundary_d08_cartesian_2x3_i02",
+      "degree": 8,
+      "group": "cartesian_2x3",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.020039900002302602,
+      "moment_residual": 3.520505793950563e-16,
+      "ordinary_relative_residual": 5.042799571669486e-16
+    },
+    {
+      "case_id": "boundary_d08_cartesian_2x3_i03",
+      "degree": 8,
+      "group": "cartesian_2x3",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.018944800016470253,
+      "moment_residual": 7.045567171531191e-16,
+      "ordinary_relative_residual": 4.756712160731299e-16
+    },
+    {
+      "case_id": "boundary_d08_cartesian_3x2_i00",
+      "degree": 8,
+      "group": "cartesian_3x2",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.017703099991194904,
+      "moment_residual": 7.046656229929367e-16,
+      "ordinary_relative_residual": 7.963047511428394e-16
+    },
+    {
+      "case_id": "boundary_d08_cartesian_3x2_i01",
+      "degree": 8,
+      "group": "cartesian_3x2",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.020426399976713583,
+      "moment_residual": 3.7311478438118224e-16,
+      "ordinary_relative_residual": 3.386532499202006e-16
+    },
+    {
+      "case_id": "boundary_d08_cartesian_3x2_i02",
+      "degree": 8,
+      "group": "cartesian_3x2",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.019065800006501377,
+      "moment_residual": 4.994246480485216e-16,
+      "ordinary_relative_residual": 7.380618292694571e-16
+    },
+    {
+      "case_id": "boundary_d08_cartesian_3x2_i03",
+      "degree": 8,
+      "group": "cartesian_3x2",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.01916780002648011,
+      "moment_residual": 7.976876772314835e-16,
+      "ordinary_relative_residual": 6.558833610493942e-16
+    },
+    {
+      "case_id": "boundary_d08_projective_axes_i00",
+      "degree": 8,
+      "group": "projective_axes",
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "terms": 3,
+      "runtime_seconds": 0.028279899997869506,
+      "moment_residual": 2.472987783315203e-15,
+      "ordinary_relative_residual": 3.0573831509034167e-15
+    },
+    {
+      "case_id": "boundary_d08_projective_axes_i01",
+      "degree": 8,
+      "group": "projective_axes",
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "terms": 3,
+      "runtime_seconds": 0.026035100017907098,
+      "moment_residual": 6.157708808157507e-15,
+      "ordinary_relative_residual": 8.591348420927091e-15
+    },
+    {
+      "case_id": "boundary_d08_projective_axes_i02",
+      "degree": 8,
+      "group": "projective_axes",
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "terms": 3,
+      "runtime_seconds": 0.02363760001026094,
+      "moment_residual": 5.5560720365494096e-15,
+      "ordinary_relative_residual": 8.909409508267763e-15
+    },
+    {
+      "case_id": "boundary_d08_projective_axes_i03",
+      "degree": 8,
+      "group": "projective_axes",
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "terms": 3,
+      "runtime_seconds": 0.02400330000091344,
+      "moment_residual": 8.750196840760008e-16,
+      "ordinary_relative_residual": 1.199766116675469e-15
+    },
+    {
+      "case_id": "boundary_d08_projective_mixed_i00",
+      "degree": 8,
+      "group": "projective_mixed",
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "terms": 4,
+      "runtime_seconds": 0.7356280000240076,
+      "moment_residual": 2.5303327595629515e-14,
+      "ordinary_relative_residual": 2.3755036551831738e-14
+    },
+    {
+      "case_id": "boundary_d08_projective_mixed_i01",
+      "degree": 8,
+      "group": "projective_mixed",
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "terms": 4,
+      "runtime_seconds": 0.6587694000045303,
+      "moment_residual": 1.5937158556171422e-13,
+      "ordinary_relative_residual": 2.671611048576696e-13
+    },
+    {
+      "case_id": "boundary_d08_projective_mixed_i02",
+      "degree": 8,
+      "group": "projective_mixed",
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "terms": 4,
+      "runtime_seconds": 1.1140340999991167,
+      "moment_residual": 2.516574005354122e-16,
+      "ordinary_relative_residual": 1.0705767883273677e-15
+    },
+    {
+      "case_id": "boundary_d08_projective_mixed_i03",
+      "degree": 8,
+      "group": "projective_mixed",
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "terms": 4,
+      "runtime_seconds": 0.9611547999957111,
+      "moment_residual": 1.823979443398979e-13,
+      "ordinary_relative_residual": 1.057220469491613e-12
+    },
+    {
+      "case_id": "boundary_d10_cartesian_2x3_i00",
+      "degree": 10,
+      "group": "cartesian_2x3",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.0368589999852702,
+      "moment_residual": 8.197042246800179e-16,
+      "ordinary_relative_residual": 1.3389271956152409e-15
+    },
+    {
+      "case_id": "boundary_d10_cartesian_2x3_i01",
+      "degree": 10,
+      "group": "cartesian_2x3",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.03510229999665171,
+      "moment_residual": 7.246244110805121e-16,
+      "ordinary_relative_residual": 7.287625739281357e-16
+    },
+    {
+      "case_id": "boundary_d10_cartesian_2x3_i02",
+      "degree": 10,
+      "group": "cartesian_2x3",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.03694409999297932,
+      "moment_residual": 5.958783030820614e-16,
+      "ordinary_relative_residual": 1.0390463593398824e-15
+    },
+    {
+      "case_id": "boundary_d10_cartesian_2x3_i03",
+      "degree": 10,
+      "group": "cartesian_2x3",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.03490689999307506,
+      "moment_residual": 7.215803605631194e-16,
+      "ordinary_relative_residual": 1.3817268097351294e-15
+    },
+    {
+      "case_id": "boundary_d10_cartesian_3x2_i00",
+      "degree": 10,
+      "group": "cartesian_3x2",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.03700720000779256,
+      "moment_residual": 7.24538493644154e-16,
+      "ordinary_relative_residual": 1.4831524932813365e-15
+    },
+    {
+      "case_id": "boundary_d10_cartesian_3x2_i01",
+      "degree": 10,
+      "group": "cartesian_3x2",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.034145799989346415,
+      "moment_residual": 6.194930460259726e-16,
+      "ordinary_relative_residual": 8.739507712071699e-16
+    },
+    {
+      "case_id": "boundary_d10_cartesian_3x2_i02",
+      "degree": 10,
+      "group": "cartesian_3x2",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.03616700001293793,
+      "moment_residual": 3.8013836690554987e-16,
+      "ordinary_relative_residual": 6.055046982224445e-16
+    },
+    {
+      "case_id": "boundary_d10_cartesian_3x2_i03",
+      "degree": 10,
+      "group": "cartesian_3x2",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.03698089998215437,
+      "moment_residual": 6.191833044207288e-16,
+      "ordinary_relative_residual": 7.208042000797322e-16
+    },
+    {
+      "case_id": "boundary_d10_projective_axes_i00",
+      "degree": 10,
+      "group": "projective_axes",
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "terms": 3,
+      "runtime_seconds": 0.043068099999800324,
+      "moment_residual": 1.2477089180685277e-14,
+      "ordinary_relative_residual": 1.5994916708685657e-14
+    },
+    {
+      "case_id": "boundary_d10_projective_axes_i01",
+      "degree": 10,
+      "group": "projective_axes",
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "terms": 3,
+      "runtime_seconds": 0.0407100000011269,
+      "moment_residual": 3.9007645658768495e-15,
+      "ordinary_relative_residual": 6.870672712204867e-15
+    },
+    {
+      "case_id": "boundary_d10_projective_axes_i02",
+      "degree": 10,
+      "group": "projective_axes",
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "terms": 3,
+      "runtime_seconds": 0.042287199990823865,
+      "moment_residual": 2.448820721465355e-15,
+      "ordinary_relative_residual": 5.459539378659855e-15
+    },
+    {
+      "case_id": "boundary_d10_projective_axes_i03",
+      "degree": 10,
+      "group": "projective_axes",
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "terms": 3,
+      "runtime_seconds": 0.04337589998613112,
+      "moment_residual": 2.5689921912614e-15,
+      "ordinary_relative_residual": 4.889454031187817e-15
+    },
+    {
+      "case_id": "boundary_d10_projective_mixed_i00",
+      "degree": 10,
+      "group": "projective_mixed",
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "terms": 4,
+      "runtime_seconds": 1.0103810000000522,
+      "moment_residual": 6.61252205664156e-14,
+      "ordinary_relative_residual": 2.562555249166144e-13
+    },
+    {
+      "case_id": "boundary_d10_projective_mixed_i01",
+      "degree": 10,
+      "group": "projective_mixed",
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "terms": 4,
+      "runtime_seconds": 0.07290939998347312,
+      "moment_residual": 2.677579036292714e-14,
+      "ordinary_relative_residual": 1.4175606122927248e-13
+    },
+    {
+      "case_id": "boundary_d10_projective_mixed_i02",
+      "degree": 10,
+      "group": "projective_mixed",
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "terms": 4,
+      "runtime_seconds": 0.3414739999861922,
+      "moment_residual": 2.7223704113557712e-14,
+      "ordinary_relative_residual": 7.303816406871687e-14
+    },
+    {
+      "case_id": "boundary_d10_projective_mixed_i03",
+      "degree": 10,
+      "group": "projective_mixed",
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "terms": 4,
+      "runtime_seconds": 0.956168600008823,
+      "moment_residual": 5.936064796253745e-14,
+      "ordinary_relative_residual": 8.455481729078829e-13
+    },
+    {
+      "case_id": "boundary_d12_cartesian_2x3_i00",
+      "degree": 12,
+      "group": "cartesian_2x3",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.08221349999075755,
+      "moment_residual": 6.155393345824523e-16,
+      "ordinary_relative_residual": 6.759160190575443e-16
+    },
+    {
+      "case_id": "boundary_d12_cartesian_2x3_i01",
+      "degree": 12,
+      "group": "cartesian_2x3",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.06246449999161996,
+      "moment_residual": 4.555189753889387e-16,
+      "ordinary_relative_residual": 7.665814541633694e-16
+    },
+    {
+      "case_id": "boundary_d12_cartesian_2x3_i02",
+      "degree": 12,
+      "group": "cartesian_2x3",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.061505199992097914,
+      "moment_residual": 6.052258038675452e-16,
+      "ordinary_relative_residual": 1.127928450542893e-15
+    },
+    {
+      "case_id": "boundary_d12_cartesian_2x3_i03",
+      "degree": 12,
+      "group": "cartesian_2x3",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.06622160002007149,
+      "moment_residual": 8.590403404965054e-16,
+      "ordinary_relative_residual": 1.1942988034871937e-15
+    },
+    {
+      "case_id": "boundary_d12_cartesian_3x2_i00",
+      "degree": 12,
+      "group": "cartesian_3x2",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.06180029999813996,
+      "moment_residual": 4.756562272267158e-16,
+      "ordinary_relative_residual": 7.701797394035749e-16
+    },
+    {
+      "case_id": "boundary_d12_cartesian_3x2_i01",
+      "degree": 12,
+      "group": "cartesian_3x2",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.06801550000091083,
+      "moment_residual": 5.429127256434404e-16,
+      "ordinary_relative_residual": 1.2542489191527397e-15
+    },
+    {
+      "case_id": "boundary_d12_cartesian_3x2_i02",
+      "degree": 12,
+      "group": "cartesian_3x2",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.06358089999412186,
+      "moment_residual": 1.2830612371337504e-15,
+      "ordinary_relative_residual": 2.025383881432618e-15
+    },
+    {
+      "case_id": "boundary_d12_cartesian_3x2_i03",
+      "degree": 12,
+      "group": "cartesian_3x2",
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "terms": 6,
+      "runtime_seconds": 0.06645459998981096,
+      "moment_residual": 4.485356142033852e-16,
+      "ordinary_relative_residual": 6.750148571573695e-16
+    },
+    {
+      "case_id": "boundary_d12_projective_axes_i00",
+      "degree": 12,
+      "group": "projective_axes",
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "terms": 3,
+      "runtime_seconds": 0.07588989997748286,
+      "moment_residual": 7.373901064441105e-15,
+      "ordinary_relative_residual": 1.0388304526665783e-14
+    },
+    {
+      "case_id": "boundary_d12_projective_axes_i01",
+      "degree": 12,
+      "group": "projective_axes",
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "terms": 3,
+      "runtime_seconds": 0.07365710000158288,
+      "moment_residual": 1.5024196230171478e-14,
+      "ordinary_relative_residual": 1.9109199210247416e-14
+    },
+    {
+      "case_id": "boundary_d12_projective_axes_i02",
+      "degree": 12,
+      "group": "projective_axes",
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "terms": 3,
+      "runtime_seconds": 0.0756532000086736,
+      "moment_residual": 5.10843042095714e-16,
+      "ordinary_relative_residual": 2.4189520116855015e-15
+    },
+    {
+      "case_id": "boundary_d12_projective_axes_i03",
+      "degree": 12,
+      "group": "projective_axes",
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "terms": 3,
+      "runtime_seconds": 0.07331149998935871,
+      "moment_residual": 1.58090339801988e-14,
+      "ordinary_relative_residual": 2.0745214987260174e-14
+    },
+    {
+      "case_id": "boundary_d12_projective_mixed_i00",
+      "degree": 12,
+      "group": "projective_mixed",
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "terms": 4,
+      "runtime_seconds": 0.8968951999850105,
+      "moment_residual": 5.192297630892599e-13,
+      "ordinary_relative_residual": 5.224045151335238e-12
+    },
+    {
+      "case_id": "boundary_d12_projective_mixed_i01",
+      "degree": 12,
+      "group": "projective_mixed",
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "terms": 4,
+      "runtime_seconds": 0.10785449997638352,
+      "moment_residual": 2.1327257462178685e-15,
+      "ordinary_relative_residual": 1.806020809237134e-15
+    },
+    {
+      "case_id": "boundary_d12_projective_mixed_i02",
+      "degree": 12,
+      "group": "projective_mixed",
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "terms": 4,
+      "runtime_seconds": 0.8349129999987781,
+      "moment_residual": 2.93365619961162e-14,
+      "ordinary_relative_residual": 2.7605325798185713e-13
+    },
+    {
+      "case_id": "boundary_d12_projective_mixed_i03",
+      "degree": 12,
+      "group": "projective_mixed",
+      "chart": "dense_xy_z",
+      "branch": "axial",
+      "terms": 4,
+      "runtime_seconds": 1.000636399985524,
+      "moment_residual": 1.2127763809526385e-15,
+      "ordinary_relative_residual": 6.278261404139581e-15
+    }
+  ]
+}

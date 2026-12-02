@@ -1,0 +1,30 @@
+{
+  "mode": "baseline",
+  "planned": 32,
+  "completed": 32,
+  "timeout_seconds_per_case": 120,
+  "workers": 4,
+  "statuses": {
+    "success": 28,
+    "no_rank_bound_candidate": 4
+  },
+  "success_at_construction_terms": 24,
+  "tolerance_success_below_construction_terms": 4,
+  "success_above_construction_terms": 0,
+  "by_group": {
+    "tiny_chart_r4": {
+      "success": 8
+    },
+    "tiny_chart_r6": {
+      "success": 8
+    },
+    "tiny_gap_2x3": {
+      "success": 6,
+      "no_rank_bound_candidate": 2
+    },
+    "tiny_gap_3x2": {
+      "success": 6,
+      "no_rank_bound_candidate": 2
+    }
+  }
+}

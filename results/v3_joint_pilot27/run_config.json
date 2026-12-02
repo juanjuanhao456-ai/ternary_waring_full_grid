@@ -1,0 +1,11 @@
+{
+  "axial_solver_sha256": "e4630de0e4978271972ad4ecbb6f8d8e5183617b244028261b9feef8b99e15f6",
+  "baseline_source_sha256": "08ead84dac7773fb6f994ea1c8d4fb1cbb07a64c25e1aefc29da19a37ef147d8",
+  "cohort": "pilot27",
+  "extra_ranks": 2,
+  "joint_solver_sha256": "110a5aae8bf858551dd1da3e5c94e5228c11c03a384e1f0a74467d4ad8a41ea3",
+  "manifest_sha256": "dd48af907486dc56d71e1db9bd1815528463fc44e2c046fcc4b925d3cbd6df7f",
+  "method": "axial_then_joint_known_moment_sparse_support",
+  "residual_tolerance": 1e-08,
+  "runner_sha256": "93e682e9c8afc031ef9972371ff0983d8b4474ff8be3e5375b583b1ee34429f2"
+}

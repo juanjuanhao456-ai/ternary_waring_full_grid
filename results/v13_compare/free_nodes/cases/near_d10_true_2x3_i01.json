@@ -1,0 +1,271 @@
+{
+  "case_id": "near_d10_true_2x3_i01",
+  "degree": 10,
+  "group": "true_2x3",
+  "construction_terms": 6,
+  "numerical_rank_lower_bound": 6,
+  "status": "success",
+  "terms": 6,
+  "chart": "identity",
+  "branch": "adaptive_joint",
+  "refinement": "shared_cartesian",
+  "refinement_diagnostics": {
+    "nfev": 14,
+    "shape": [
+      2,
+      3
+    ],
+    "initial_within_b": 1.2449725694807512e-09,
+    "initial_within_c": 1.907363156306019e-13
+  },
+  "grid": {
+    "grid_m": 11,
+    "grid_n": 11,
+    "b": [
+      -0.3975852974700076,
+      -0.3973852974700809,
+      -0.997,
+      -0.9063636363636364,
+      -0.8157272727272727,
+      -0.725090909090909,
+      -0.6344545454545454,
+      -0.5438181818181818,
+      -0.45318181818181813,
+      -0.3625454545454545,
+      -0.2719090909090909
+    ],
+    "c": [
+      -0.6797548379803737,
+      0.7017627631722743,
+      0.03175026763374335,
+      -0.997,
+      -0.9063636363636364,
+      -0.8157272727272727,
+      -0.725090909090909,
+      -0.6344545454545454,
+      -0.5438181818181818,
+      -0.45318181818181813,
+      -0.3625454545454545
+    ],
+    "terms_data": [
+      {
+        "p": 0,
+        "q": 0,
+        "b": -0.3975852974700076,
+        "c": -0.6797548379803737,
+        "weight": {
+          "real": -0.42655686319015135,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 0,
+        "q": 1,
+        "b": -0.3975852974700076,
+        "c": 0.7017627631722743,
+        "weight": {
+          "real": -0.3786353819039809,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 0,
+        "q": 2,
+        "b": -0.3975852974700076,
+        "c": 0.03175026763374335,
+        "weight": {
+          "real": 0.3758653912721716,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "b": -0.3973852974700809,
+        "c": 0.7017627631722743,
+        "weight": {
+          "real": 0.4528838368102997,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 0,
+        "b": -0.3973852974700809,
+        "c": -0.6797548379803737,
+        "weight": {
+          "real": 0.37761360989274256,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 2,
+        "b": -0.3973852974700809,
+        "c": 0.03175026763374335,
+        "weight": {
+          "real": 0.5081173926793924,
+          "imag": 0.0
+        }
+      }
+    ],
+    "terms": 6,
+    "gamma_support": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ]
+    ]
+  },
+  "transformed_audit": {
+    "case_id": "near_d10_true_2x3_i01",
+    "terms": 6,
+    "moment_residual": 9.651862490263467e-17,
+    "ordinary_relative_residual": 1.2116136863382149e-15
+  },
+  "original_audit": {
+    "moment_residual": 9.651862490263467e-17,
+    "ordinary_relative_residual": 1.1652555636694655e-15,
+    "factors": [
+      [
+        1.0,
+        -0.3975852974700076,
+        -0.6797548379803737
+      ],
+      [
+        1.0,
+        -0.3975852974700076,
+        0.7017627631722743
+      ],
+      [
+        1.0,
+        -0.3975852974700076,
+        0.03175026763374335
+      ],
+      [
+        1.0,
+        -0.3973852974700809,
+        0.7017627631722743
+      ],
+      [
+        1.0,
+        -0.3973852974700809,
+        -0.6797548379803737
+      ],
+      [
+        1.0,
+        -0.3973852974700809,
+        0.03175026763374335
+      ]
+    ],
+    "weights": [
+      -0.42655686319015135,
+      -0.3786353819039809,
+      0.3758653912721716,
+      0.4528838368102997,
+      0.37761360989274256,
+      0.5081173926793924
+    ]
+  },
+  "runtime_seconds": 0.057532441802322865,
+  "tried": [
+    {
+      "target_rank": 6,
+      "chart": "identity",
+      "branch": "axial",
+      "extraction": [],
+      "candidate_count": 0,
+      "audit_rejections": [],
+      "refinement_trials": []
+    },
+    {
+      "target_rank": 6,
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "extraction": [
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": 0.37,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": 1.13,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": -0.71,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": 0.37,
+          "status": "accepted",
+          "moment_error": 3.166525038595368e-16,
+          "ordinary_relative_error": 3.953866025260669e-15,
+          "refined": true,
+          "nfev": 2
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": 1.13,
+          "status": "accepted",
+          "moment_error": 2.4132236125439564e-16,
+          "ordinary_relative_error": 3.1130188092012378e-15,
+          "refined": true,
+          "nfev": 2
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": -0.71,
+          "status": "accepted",
+          "moment_error": 2.0318775231385026e-16,
+          "ordinary_relative_error": 2.693264649964869e-15,
+          "refined": true,
+          "nfev": 2
+        }
+      ],
+      "candidate_count": 3,
+      "audit_rejections": [
+        {
+          "method": "direct",
+          "error": "Residual exceeds tolerance: moment=1.9479231732352435e-09, ordinary=1.382412547466169e-08"
+        }
+      ],
+      "refinement_trials": []
+    }
+  ]
+}

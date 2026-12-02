@@ -1,0 +1,14 @@
+{
+  "attempts": [],
+  "case_id": "fresh_d06_r4_weight_imbalance_i00",
+  "degree": 6,
+  "gap_to_planted": null,
+  "group": "weight_imbalance",
+  "method": "known_moment_annihilating_polynomial_then_sparse_full_grid_embedding",
+  "planted_terms_for_evaluation_only": 4,
+  "rank_lower_bound_from_input": 4,
+  "runtime_seconds": 0.0003761999832931906,
+  "status": "no_sparse_candidate",
+  "success": false,
+  "terms": null
+}

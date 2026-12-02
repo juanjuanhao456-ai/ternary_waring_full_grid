@@ -1,0 +1,108 @@
+{
+  "at_lower_bound": false,
+  "b": [
+    1.7107865721041962,
+    -0.7622957562294759,
+    0.7852239059113302,
+    0.1162198374075735,
+    0.06567122850728747
+  ],
+  "best_initialization_index": 4,
+  "c": [
+    0.25018109726987786,
+    0.7324564218146101,
+    -110.56780601739366,
+    -13.641117856614809,
+    -0.505234613050774
+  ],
+  "case_id": "fresh_d04_r4_near_pair_i02",
+  "completed_n_starts": 8,
+  "completed_start_runtime_seconds": 25.725528600043617,
+  "degree": 4,
+  "exit_kind": "completed",
+  "gap_to_planted": 2,
+  "grid_m": 5,
+  "grid_n": 5,
+  "group": "near_pair",
+  "independent_audit": {
+    "case_id": "fresh_d04_r4_near_pair_i02",
+    "moment_residual": 1.2918475392563843e-09,
+    "ordinary_relative_residual": 1.9559865106676873e-09,
+    "terms": 6
+  },
+  "moment_residual": 1.2918475392563843e-09,
+  "numerical_rank_lower_bound": 4,
+  "ordinary_relative_residual": 1.9559865106676873e-09,
+  "planted_terms": 4,
+  "requested_n_starts": 8,
+  "runtime_seconds": 29.151117200002773,
+  "search_complete": true,
+  "start_statuses": {
+    "success": 8
+  },
+  "status": "success",
+  "success": true,
+  "terms": 6,
+  "terms_data": [
+    {
+      "b": 1.7107865721041962,
+      "c": 0.7324564218146101,
+      "p": 0,
+      "q": 1,
+      "weight": {
+        "imag": 0.0,
+        "real": 2.499773880472725e-05
+      }
+    },
+    {
+      "b": -0.7622957562294759,
+      "c": -13.641117856614809,
+      "p": 1,
+      "q": 3,
+      "weight": {
+        "imag": 0.0,
+        "real": -5.879102169285486e-11
+      }
+    },
+    {
+      "b": -0.7622957562294759,
+      "c": -0.505234613050774,
+      "p": 1,
+      "q": 4,
+      "weight": {
+        "imag": 0.0,
+        "real": 0.39564689333430075
+      }
+    },
+    {
+      "b": 0.7852239059113302,
+      "c": 0.25018109726987786,
+      "p": 2,
+      "q": 0,
+      "weight": {
+        "imag": 0.0,
+        "real": 0.20349143619891102
+      }
+    },
+    {
+      "b": 0.1162198374075735,
+      "c": 0.7324564218146101,
+      "p": 3,
+      "q": 1,
+      "weight": {
+        "imag": 0.0,
+        "real": 0.21930062086178806
+      }
+    },
+    {
+      "b": 0.06567122850728747,
+      "c": 0.25018109726987786,
+      "p": 4,
+      "q": 0,
+      "weight": {
+        "imag": 0.0,
+        "real": 7.824743505638748e-05
+      }
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "attempts": [
+    {
+      "axis": "b",
+      "moment_error": 1.2415414644847897e-13,
+      "nfev": 0,
+      "ordinary_relative_error": 1.962258128086211e-13,
+      "rank": 3,
+      "recurrence": "square",
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "axis": "b",
+      "moment_error": 8.903819746836519e-14,
+      "nfev": 0,
+      "ordinary_relative_error": 1.308600271538135e-13,
+      "rank": 3,
+      "recurrence": "all",
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "axis": "c",
+      "moment_error": 1.2541002925377225e-15,
+      "nfev": 0,
+      "ordinary_relative_error": 6.845691153443061e-15,
+      "rank": 3,
+      "recurrence": "square",
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "axis": "c",
+      "moment_error": 5.444289226303305e-15,
+      "nfev": 0,
+      "ordinary_relative_error": 2.1047688467184528e-14,
+      "rank": 3,
+      "recurrence": "all",
+      "refined": false,
+      "status": "accepted"
+    }
+  ],
+  "axis": "c",
+  "b": [
+    0.07030781498554571,
+    -0.725822022254807,
+    0.18370021542430695,
+    -0.999,
+    -0.9221538461538461,
+    -0.8453076923076923,
+    -0.7684615384615385,
+    -0.6916153846153846,
+    -0.6147692307692307,
+    -0.537923076923077,
+    -0.46107692307692305,
+    -0.38423076923076926,
+    -0.3073846153846155
+  ],
+  "c": [
+    -0.7126841269962456,
+    -0.3201570835671525,
+    0.6217242357023391,
+    -0.999,
+    -0.9221538461538461,
+    -0.8453076923076923,
+    -0.7684615384615385,
+    -0.6916153846153846,
+    -0.6147692307692307,
+    -0.537923076923077,
+    -0.46107692307692305,
+    -0.38423076923076926,
+    -0.3073846153846155
+  ],
+  "case_id": "fresh_d12_r3_weight_imbalance_i02",
+  "degree": 12,
+  "gamma_support": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "gap_to_planted": 0,
+  "grid_m": 13,
+  "grid_n": 13,
+  "group": "weight_imbalance",
+  "independent_audit": {
+    "case_id": "fresh_d12_r3_weight_imbalance_i02",
+    "moment_residual": 1.2541002925377225e-15,
+    "ordinary_relative_residual": 6.824669435526173e-15,
+    "terms": 3
+  },
+  "method": "known_moment_annihilating_polynomial_then_sparse_full_grid_embedding",
+  "moment_residual": 1.2541002925377225e-15,
+  "nfev": 0,
+  "ordinary_relative_residual": 6.845691153443061e-15,
+  "planted_terms_for_evaluation_only": 3,
+  "rank_lower_bound_from_input": 3,
+  "recurrence": "square",
+  "refined": false,
+  "runtime_seconds": 0.00662279999232851,
+  "status": "success",
+  "success": true,
+  "terms": 3,
+  "terms_data": [
+    {
+      "b": 0.07030781498554571,
+      "c": -0.7126841269962456,
+      "p": 0,
+      "q": 0,
+      "weight": {
+        "imag": 0.0,
+        "real": 0.3049289001870744
+      }
+    },
+    {
+      "b": -0.725822022254807,
+      "c": -0.3201570835671525,
+      "p": 1,
+      "q": 1,
+      "weight": {
+        "imag": 0.0,
+        "real": 0.45411149940471857
+      }
+    },
+    {
+      "b": 0.18370021542430695,
+      "c": 0.6217242357023391,
+      "p": 2,
+      "q": 2,
+      "weight": {
+        "imag": 0.0,
+        "real": -0.015614859010173426
+      }
+    }
+  ]
+}

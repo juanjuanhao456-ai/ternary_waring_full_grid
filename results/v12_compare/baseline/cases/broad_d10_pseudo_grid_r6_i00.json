@@ -1,0 +1,251 @@
+{
+  "status": "success",
+  "chart": "identity",
+  "branch": "adaptive_joint",
+  "terms": 6,
+  "basis_degree": 3,
+  "transformed_audit": {
+    "case_id": "broad_d10_pseudo_grid_r6_i00",
+    "terms": 6,
+    "moment_residual": 1.8765375720664513e-11,
+    "ordinary_relative_residual": 6.674152533568356e-11
+  },
+  "original_audit": {
+    "moment_residual": 5.721688681837092e-15,
+    "ordinary_relative_residual": 5.6172232290224716e-15,
+    "factors": [
+      [
+        1.0,
+        -0.3590830313526628,
+        -0.6800000000015596
+      ],
+      [
+        1.0,
+        -0.3590830313322419,
+        0.7200000003660412
+      ],
+      [
+        1.0,
+        -0.35908301159175593,
+        0.039999999983921196
+      ],
+      [
+        1.0,
+        -0.3589830518320115,
+        0.03999999998339257
+      ],
+      [
+        1.0,
+        -0.3589830313300576,
+        0.7220000004100581
+      ],
+      [
+        1.0,
+        -0.3589830313466553,
+        -0.6800000000019372
+      ]
+    ],
+    "weights": [
+      0.41966506447313306,
+      0.3319503973272791,
+      -0.373558663765211,
+      0.3605027186872986,
+      0.29197733298332773,
+      -0.3388205567995405
+    ]
+  },
+  "grid": {
+    "grid_m": 11,
+    "grid_n": 11,
+    "b": [
+      -0.3590830313526628,
+      -0.35908301159175593,
+      -0.3589830518320115,
+      -0.3589830313300576,
+      -0.997,
+      -0.9063636363636364,
+      -0.8157272727272727,
+      -0.725090909090909,
+      -0.6344545454545454,
+      -0.5438181818181818,
+      -0.45318181818181813
+    ],
+    "c": [
+      -0.6800000000015596,
+      0.7200000003660412,
+      0.039999999983921196,
+      0.7220000004100581,
+      -0.997,
+      -0.9063636363636364,
+      -0.8157272727272727,
+      -0.725090909090909,
+      -0.6344545454545454,
+      -0.5438181818181818,
+      -0.45318181818181813
+    ],
+    "terms_data": [
+      {
+        "p": 0,
+        "q": 0,
+        "b": -0.3590830313526628,
+        "c": -0.6800000000015596,
+        "weight": {
+          "real": 0.41966506447313306,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 0,
+        "q": 1,
+        "b": -0.3590830313526628,
+        "c": 0.7200000003660412,
+        "weight": {
+          "real": 0.3319503973272791,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 2,
+        "b": -0.35908301159175593,
+        "c": 0.039999999983921196,
+        "weight": {
+          "real": -0.373558663765211,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 2,
+        "q": 2,
+        "b": -0.3589830518320115,
+        "c": 0.039999999983921196,
+        "weight": {
+          "real": 0.3605027186872986,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 3,
+        "q": 3,
+        "b": -0.3589830313300576,
+        "c": 0.7220000004100581,
+        "weight": {
+          "real": 0.29197733298332773,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 3,
+        "q": 0,
+        "b": -0.3589830313300576,
+        "c": -0.6800000000015596,
+        "weight": {
+          "real": -0.3388205567995405,
+          "imag": 0.0
+        }
+      }
+    ],
+    "terms": 6,
+    "gamma_support": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        0
+      ]
+    ]
+  },
+  "case_id": "broad_d10_pseudo_grid_r6_i00",
+  "degree": 10,
+  "group": "pseudo_grid_r6",
+  "construction_terms": 6,
+  "numerical_rank_lower_bound": 6,
+  "runtime_seconds": 0.05520719999913126,
+  "tried": [
+    {
+      "chart": "identity",
+      "branch": "axial",
+      "attempts": [],
+      "accepted_by_extractor": 0
+    },
+    {
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "attempts": [
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": 0.37,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": 1.13,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": -0.71,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": 0.37,
+          "status": "accepted",
+          "moment_error": 1.2287644897638689e-14,
+          "ordinary_relative_error": 2.2026569745006832e-14,
+          "refined": true,
+          "nfev": 2
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": 1.13,
+          "status": "accepted",
+          "moment_error": 1.0065040600785942e-14,
+          "ordinary_relative_error": 1.3004735858850812e-14,
+          "refined": true,
+          "nfev": 2
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": -0.71,
+          "status": "accepted",
+          "moment_error": 5.721688681837092e-15,
+          "ordinary_relative_error": 5.6172232290224716e-15,
+          "refined": true,
+          "nfev": 2
+        }
+      ],
+      "accepted_by_extractor": 3
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "at_lower_bound": true,
+  "b": [
+    -0.8096387174528065,
+    2.0651582809580753,
+    -11.842931282707877,
+    0.4077454273104979,
+    0.0649464690586276
+  ],
+  "best_initialization_index": 0,
+  "c": [
+    -0.026940552473479814,
+    -0.7197433724661373,
+    0.8068827507131515,
+    0.13624435437343976,
+    0.5105333134697378
+  ],
+  "case_id": "fresh_d04_r2_generic_i00",
+  "completed_n_starts": 1,
+  "completed_start_runtime_seconds": 1.6971317999996245,
+  "degree": 4,
+  "exit_kind": "completed",
+  "gap_to_planted": 0,
+  "grid_m": 5,
+  "grid_n": 5,
+  "group": "generic",
+  "moment_residual": 3.430455039240637e-15,
+  "numerical_rank_lower_bound": 2,
+  "ordinary_relative_residual": 6.4682399312966944e-15,
+  "planted_terms": 2,
+  "requested_n_starts": 8,
+  "runtime_seconds": 5.205142500024522,
+  "search_complete": true,
+  "start_statuses": {
+    "success": 1
+  },
+  "status": "success",
+  "success": true,
+  "terms": 2,
+  "terms_data": [
+    {
+      "b": -0.8096387174528065,
+      "c": 0.5105333134697378,
+      "p": 0,
+      "q": 4,
+      "weight": {
+        "imag": 0.0,
+        "real": 0.3464312606138565
+      }
+    },
+    {
+      "b": 0.0649464690586276,
+      "c": -0.026940552473479814,
+      "p": 4,
+      "q": 0,
+      "weight": {
+        "imag": 0.0,
+        "real": 0.5136485493276156
+      }
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "axial_attempts": [],
+  "axis": "joint",
+  "b": [
+    0.08106707163134766,
+    0.31450731596911774,
+    0.3192458171893739,
+    0.847187979685891,
+    -0.999,
+    -0.8562857142857143,
+    -0.7135714285714285
+  ],
+  "c": [
+    -0.7206674278671885,
+    -0.3941239290554461,
+    -0.35972849476131313,
+    0.36721297796926117,
+    -0.999,
+    -0.8562857142857143,
+    -0.7135714285714285
+  ],
+  "case_id": "fresh_d06_r4_near_pair_i03",
+  "degree": 6,
+  "gamma_support": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      3
+    ]
+  ],
+  "gap_to_planted": 0,
+  "grid_m": 7,
+  "grid_n": 7,
+  "group": "near_pair",
+  "independent_audit": {
+    "case_id": "fresh_d06_r4_near_pair_i03",
+    "moment_residual": 3.4272675378602736e-13,
+    "ordinary_relative_residual": 8.076339846339591e-13,
+    "terms": 4
+  },
+  "joint_attempts": [
+    {
+      "mixing": 0.37,
+      "moment_error": 3.4405575784607294e-13,
+      "nfev": 0,
+      "ordinary_relative_error": 8.106468649465131e-13,
+      "rank": 4,
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "mixing": 1.13,
+      "moment_error": 3.438538761374463e-13,
+      "nfev": 0,
+      "ordinary_relative_error": 8.09802254891279e-13,
+      "rank": 4,
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "mixing": -0.71,
+      "moment_error": 3.4272675378602736e-13,
+      "nfev": 0,
+      "ordinary_relative_error": 8.076487432307765e-13,
+      "rank": 4,
+      "refined": false,
+      "status": "accepted"
+    }
+  ],
+  "method": "axial_then_joint_known_moment_sparse_support",
+  "moment_residual": 3.4272675378602736e-13,
+  "nfev": 0,
+  "ordinary_relative_residual": 8.076487432307765e-13,
+  "planted_terms_for_evaluation_only": 4,
+  "rank_lower_bound_from_input": 4,
+  "recurrence": "mixing=-0.71",
+  "refined": false,
+  "runtime_seconds": 0.0036349000001791865,
+  "selected_branch": "joint",
+  "status": "success",
+  "success": true,
+  "terms": 4,
+  "terms_data": [
+    {
+      "b": 0.08106707163134766,
+      "c": -0.7206674278671885,
+      "p": 0,
+      "q": 0,
+      "weight": {
+        "imag": 0.0,
+        "real": -0.3532309682514385
+      }
+    },
+    {
+      "b": 0.31450731596911774,
+      "c": -0.3941239290554461,
+      "p": 1,
+      "q": 1,
+      "weight": {
+        "imag": 0.0,
+        "real": -0.41992725944495835
+      }
+    },
+    {
+      "b": 0.3192458171893739,
+      "c": -0.35972849476131313,
+      "p": 2,
+      "q": 2,
+      "weight": {
+        "imag": 0.0,
+        "real": 0.3074990428795491
+      }
+    },
+    {
+      "b": 0.847187979685891,
+      "c": 0.36721297796926117,
+      "p": 3,
+      "q": 3,
+      "weight": {
+        "imag": 0.0,
+        "real": -0.30407802671812684
+      }
+    }
+  ]
+}

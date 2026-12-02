@@ -1,0 +1,144 @@
+[
+  {
+    "case_id": "pure_y_d12_rank1",
+    "chart": "x=U+V, y=U-V, z=W",
+    "lower_bound": 1,
+    "axial_attempts": [
+      {
+        "rank": 1,
+        "axis": "b",
+        "recurrence": "square",
+        "status": "accepted",
+        "moment_error": 2.401779625492033e-15,
+        "ordinary_relative_error": 6.788356806474715e-16,
+        "refined": false,
+        "nfev": 0
+      },
+      {
+        "rank": 1,
+        "axis": "b",
+        "recurrence": "all",
+        "status": "accepted",
+        "moment_error": 2.9955454923751383e-15,
+        "ordinary_relative_error": 3.065121420793394e-16,
+        "refined": false,
+        "nfev": 0
+      },
+      {
+        "rank": 1,
+        "axis": "c",
+        "recurrence": "square",
+        "status": "accepted",
+        "moment_error": 0.0,
+        "ordinary_relative_error": 0.0,
+        "refined": false,
+        "nfev": 0
+      },
+      {
+        "rank": 1,
+        "axis": "c",
+        "recurrence": "all",
+        "status": "accepted",
+        "moment_error": 0.0,
+        "ordinary_relative_error": 0.0,
+        "refined": false,
+        "nfev": 0
+      }
+    ],
+    "joint_attempts": [],
+    "candidate_count": 4,
+    "transformed_chart_audit": {
+      "case_id": "pure_y_d12_rank1",
+      "terms": 1,
+      "moment_residual": 0.0,
+      "ordinary_relative_residual": 0.0
+    },
+    "original_chart_audit": {
+      "ordinary_relative_residual": 0.0,
+      "factors": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "weights": [
+        1.0
+      ]
+    }
+  },
+  {
+    "case_id": "x_plus_y_d12_rank2",
+    "chart": "x=U+V, y=U-V, z=W",
+    "lower_bound": 2,
+    "axial_attempts": [
+      {
+        "rank": 2,
+        "axis": "b",
+        "recurrence": "square",
+        "status": "accepted",
+        "moment_error": 2.9914279021231404e-15,
+        "ordinary_relative_error": 6.10414051696403e-16,
+        "refined": false,
+        "nfev": 0
+      },
+      {
+        "rank": 2,
+        "axis": "b",
+        "recurrence": "all",
+        "status": "accepted",
+        "moment_error": 4.8469850251071806e-15,
+        "ordinary_relative_error": 3.7278953606443233e-16,
+        "refined": false,
+        "nfev": 0
+      },
+      {
+        "rank": 2,
+        "axis": "c",
+        "recurrence": "square",
+        "status": "accepted",
+        "moment_error": 2.7194799110210365e-16,
+        "ordinary_relative_error": 5.5492186517854815e-17,
+        "refined": true,
+        "nfev": 4
+      },
+      {
+        "rank": 2,
+        "axis": "c",
+        "recurrence": "all",
+        "status": "accepted",
+        "moment_error": 2.7194799110210365e-16,
+        "ordinary_relative_error": 5.5492186517854815e-17,
+        "refined": true,
+        "nfev": 4
+      }
+    ],
+    "joint_attempts": [],
+    "candidate_count": 4,
+    "transformed_chart_audit": {
+      "case_id": "x_plus_y_d12_rank2",
+      "terms": 2,
+      "moment_residual": 2.7194799110210365e-16,
+      "ordinary_relative_residual": 7.125814118651997e-17
+    },
+    "original_chart_audit": {
+      "ordinary_relative_residual": 7.850462293418875e-17,
+      "factors": [
+        [
+          0.0,
+          1.0,
+          -1.981201512438747e-31
+        ],
+        [
+          1.0,
+          0.0,
+          -1.851641816475297e-31
+        ]
+      ],
+      "weights": [
+        0.9999999999999999,
+        1.0
+      ]
+    }
+  }
+]

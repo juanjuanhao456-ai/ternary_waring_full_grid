@@ -1,0 +1,14 @@
+{
+  "attempts": [],
+  "case_id": "fresh_d04_r3_generic_i01",
+  "degree": 4,
+  "gap_to_planted": null,
+  "group": "generic",
+  "method": "known_moment_annihilating_polynomial_then_sparse_full_grid_embedding",
+  "planted_terms_for_evaluation_only": 3,
+  "rank_lower_bound_from_input": 3,
+  "runtime_seconds": 0.00020680000307038426,
+  "status": "no_sparse_candidate",
+  "success": false,
+  "terms": null
+}

@@ -1,0 +1,47 @@
+{
+  "cohort": "extreme_numerical_boundary_v9",
+  "planned": 32,
+  "completed": 32,
+  "timeout_seconds_per_case": 120,
+  "workers": 4,
+  "statuses": {
+    "success": 27,
+    "no_rank_bound_candidate": 5
+  },
+  "success_at_construction_terms": 24,
+  "tolerance_success_below_construction_terms": 3,
+  "by_group": {
+    "tiny_chart_r4": {
+      "success": 8
+    },
+    "tiny_chart_r6": {
+      "success": 8
+    },
+    "tiny_gap_2x3": {
+      "success": 6,
+      "no_rank_bound_candidate": 2
+    },
+    "tiny_gap_3x2": {
+      "success": 5,
+      "no_rank_bound_candidate": 3
+    }
+  },
+  "by_degree": {
+    "8": {
+      "success": 14,
+      "no_rank_bound_candidate": 2
+    },
+    "12": {
+      "success": 13,
+      "no_rank_bound_candidate": 3
+    }
+  },
+  "success_by_chart": {
+    "identity": 23,
+    "dense_xy_z": 4
+  },
+  "success_by_branch": {
+    "adaptive_joint": 17,
+    "axial": 10
+  }
+}

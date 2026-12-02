@@ -1,0 +1,29 @@
+{
+  "mode": "free_nodes",
+  "planned": 96,
+  "completed": 96,
+  "timeout_seconds_per_case": 120,
+  "workers": 12,
+  "statuses": {
+    "success": 94,
+    "no_candidate": 2
+  },
+  "success_at_construction_terms": 94,
+  "tolerance_success_below_construction_terms": 0,
+  "success_above_construction_terms": 0,
+  "by_group": {
+    "generic_r6": {
+      "success": 24
+    },
+    "pseudo_2x3": {
+      "success": 22,
+      "no_candidate": 2
+    },
+    "pseudo_3x2": {
+      "success": 24
+    },
+    "true_2x3": {
+      "success": 24
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "axial_attempts": [],
+  "axis": "joint",
+  "b": [
+    -0.4670882488432246,
+    -0.1521246544876615,
+    0.002307523426364092,
+    0.5713471359427734,
+    -0.999,
+    -0.8562857142857143,
+    -0.7135714285714285
+  ],
+  "c": [
+    0.2473207890429348,
+    -0.3900610920504665,
+    0.7433868064453886,
+    0.14830435584330068,
+    -0.999,
+    -0.8562857142857143,
+    -0.7135714285714285
+  ],
+  "case_id": "fresh_d06_r4_generic_i12",
+  "degree": 6,
+  "gamma_support": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      3
+    ]
+  ],
+  "gap_to_planted": 0,
+  "grid_m": 7,
+  "grid_n": 7,
+  "group": "generic",
+  "independent_audit": {
+    "case_id": "fresh_d06_r4_generic_i12",
+    "moment_residual": 6.176928800255396e-16,
+    "ordinary_relative_residual": 4.26157860387521e-16,
+    "terms": 4
+  },
+  "joint_attempts": [
+    {
+      "mixing": 0.37,
+      "moment_error": 6.176928800255396e-16,
+      "nfev": 0,
+      "ordinary_relative_error": 4.208800612611066e-16,
+      "rank": 4,
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "mixing": 1.13,
+      "moment_error": 1.0811043912285613e-15,
+      "nfev": 0,
+      "ordinary_relative_error": 8.85746045509325e-16,
+      "rank": 4,
+      "refined": false,
+      "status": "accepted"
+    },
+    {
+      "mixing": -0.71,
+      "moment_error": 1.0399547536602903e-15,
+      "nfev": 0,
+      "ordinary_relative_error": 1.1193487032221404e-15,
+      "rank": 4,
+      "refined": false,
+      "status": "accepted"
+    }
+  ],
+  "method": "axial_then_joint_known_moment_sparse_support",
+  "moment_residual": 6.176928800255396e-16,
+  "nfev": 0,
+  "ordinary_relative_residual": 4.208800612611066e-16,
+  "planted_terms_for_evaluation_only": 4,
+  "rank_lower_bound_from_input": 4,
+  "recurrence": "mixing=0.37",
+  "refined": false,
+  "runtime_seconds": 0.00406109998584725,
+  "selected_branch": "joint",
+  "status": "success",
+  "success": true,
+  "terms": 4,
+  "terms_data": [
+    {
+      "b": -0.4670882488432246,
+      "c": 0.2473207890429348,
+      "p": 0,
+      "q": 0,
+      "weight": {
+        "imag": 0.0,
+        "real": -0.3439186572713972
+      }
+    },
+    {
+      "b": -0.1521246544876615,
+      "c": -0.3900610920504665,
+      "p": 1,
+      "q": 1,
+      "weight": {
+        "imag": 0.0,
+        "real": 0.4116675918277102
+      }
+    },
+    {
+      "b": 0.002307523426364092,
+      "c": 0.7433868064453886,
+      "p": 2,
+      "q": 2,
+      "weight": {
+        "imag": 0.0,
+        "real": 0.36092607668053334
+      }
+    },
+    {
+      "b": 0.5713471359427734,
+      "c": 0.14830435584330068,
+      "p": 3,
+      "q": 3,
+      "weight": {
+        "imag": 0.0,
+        "real": 0.4316522430081318
+      }
+    }
+  ]
+}

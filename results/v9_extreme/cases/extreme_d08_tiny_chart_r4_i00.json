@@ -1,0 +1,216 @@
+{
+  "status": "success",
+  "chart": "identity",
+  "branch": "adaptive_joint",
+  "terms": 4,
+  "basis_degree": 2,
+  "transformed_audit": {
+    "case_id": "extreme_d08_tiny_chart_r4_i00",
+    "terms": 4,
+    "moment_residual": 3.4048226013097065e-13,
+    "ordinary_relative_residual": 7.405878204366835e-13
+  },
+  "original_audit": {
+    "moment_residual": 3.4048226013097065e-13,
+    "ordinary_relative_residual": 7.405884650632294e-13,
+    "factors": [
+      [
+        1.0,
+        -37.45314187281588,
+        -16.265330667968414
+      ],
+      [
+        1.0,
+        0.36044185112870003,
+        -2.0306377766265054
+      ],
+      [
+        1.0,
+        0.4149357056649038,
+        -0.023914771701139544
+      ],
+      [
+        1.0,
+        0.5270736314560588,
+        -0.20385360606136282
+      ]
+    ],
+    "weights": [
+      2.38730239258172e-19,
+      -4.750651918912496e-06,
+      0.14917389280598564,
+      -0.9641895015393239
+    ]
+  },
+  "grid": {
+    "grid_m": 9,
+    "grid_n": 9,
+    "b": [
+      -37.45314187281588,
+      0.36044185112870003,
+      0.4149357056649038,
+      0.5270736314560588,
+      -0.997,
+      -0.8862222222222222,
+      -0.7754444444444444,
+      -0.6646666666666666,
+      -0.5538888888888889
+    ],
+    "c": [
+      -16.265330667968414,
+      -2.0306377766265054,
+      -0.023914771701139544,
+      -0.20385360606136282,
+      -0.997,
+      -0.8862222222222222,
+      -0.7754444444444444,
+      -0.6646666666666666,
+      -0.5538888888888889
+    ],
+    "terms_data": [
+      {
+        "p": 0,
+        "q": 0,
+        "b": -37.45314187281588,
+        "c": -16.265330667968414,
+        "weight": {
+          "real": 2.38730239258172e-19,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "b": 0.36044185112870003,
+        "c": -2.0306377766265054,
+        "weight": {
+          "real": -4.750651918912496e-06,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 2,
+        "q": 2,
+        "b": 0.4149357056649038,
+        "c": -0.023914771701139544,
+        "weight": {
+          "real": 0.14917389280598564,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 3,
+        "q": 3,
+        "b": 0.5270736314560588,
+        "c": -0.20385360606136282,
+        "weight": {
+          "real": -0.9641895015393239,
+          "imag": 0.0
+        }
+      }
+    ],
+    "terms": 4,
+    "gamma_support": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ]
+    ]
+  },
+  "case_id": "extreme_d08_tiny_chart_r4_i00",
+  "degree": 8,
+  "group": "tiny_chart_r4",
+  "construction_terms": 4,
+  "numerical_rank_lower_bound": 4,
+  "runtime_seconds": 0.01974069999414496,
+  "tried": [
+    {
+      "chart": "identity",
+      "branch": "axial",
+      "attempts": [
+        {
+          "rank": 4,
+          "axis": "b",
+          "recurrence": "square",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Extracted weight is too small to pair nodes"
+        },
+        {
+          "rank": 4,
+          "axis": "b",
+          "recurrence": "all",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Extracted weight is too small to pair nodes"
+        },
+        {
+          "rank": 4,
+          "axis": "c",
+          "recurrence": "square",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Extracted weight is too small to pair nodes"
+        },
+        {
+          "rank": 4,
+          "axis": "c",
+          "recurrence": "all",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Extracted weight is too small to pair nodes"
+        }
+      ],
+      "accepted_by_extractor": 0
+    },
+    {
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "attempts": [
+        {
+          "rank": 4,
+          "basis_degree": 2,
+          "mixing": 0.37,
+          "status": "accepted",
+          "moment_error": 3.4050730890774357e-13,
+          "ordinary_relative_error": 7.405657519744686e-13,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 4,
+          "basis_degree": 2,
+          "mixing": 1.13,
+          "status": "accepted",
+          "moment_error": 3.4069387214651916e-13,
+          "ordinary_relative_error": 7.406233730025146e-13,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 4,
+          "basis_degree": 2,
+          "mixing": -0.71,
+          "status": "accepted",
+          "moment_error": 3.4048226013097065e-13,
+          "ordinary_relative_error": 7.405884650632294e-13,
+          "refined": false,
+          "nfev": 0
+        }
+      ],
+      "accepted_by_extractor": 3
+    }
+  ]
+}

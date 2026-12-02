@@ -1,0 +1,258 @@
+{
+  "case_id": "near_d10_pseudo_2x3_i02",
+  "degree": 10,
+  "group": "pseudo_2x3",
+  "construction_terms": 6,
+  "numerical_rank_lower_bound": 6,
+  "status": "success",
+  "terms": 6,
+  "chart": "identity",
+  "branch": "adaptive_joint",
+  "refinement": "direct",
+  "refinement_diagnostics": null,
+  "grid": {
+    "grid_m": 11,
+    "grid_n": 11,
+    "b": [
+      -0.3654321753915784,
+      -0.36503217532443083,
+      -0.997,
+      -0.9063636363636364,
+      -0.8157272727272727,
+      -0.725090909090909,
+      -0.6344545454545454,
+      -0.5438181818181818,
+      -0.45318181818181813,
+      -0.3625454545454545,
+      -0.2719090909090909
+    ],
+    "c": [
+      0.025635071963133024,
+      0.7328049218700534,
+      -0.6853324812508929,
+      0.7348049218472165,
+      -0.997,
+      -0.9063636363636364,
+      -0.8157272727272727,
+      -0.725090909090909,
+      -0.6344545454545454,
+      -0.5438181818181818,
+      -0.45318181818181813
+    ],
+    "terms_data": [
+      {
+        "p": 0,
+        "q": 0,
+        "b": -0.3654321753915784,
+        "c": 0.025635071963133024,
+        "weight": {
+          "real": -0.3341923994815554,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 0,
+        "q": 1,
+        "b": -0.3654321753915784,
+        "c": 0.7328049218700534,
+        "weight": {
+          "real": 0.3105245124453062,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 0,
+        "q": 2,
+        "b": -0.3654321753915784,
+        "c": -0.6853324812508929,
+        "weight": {
+          "real": 0.30569512172580265,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 3,
+        "b": -0.36503217532443083,
+        "c": 0.7348049218472165,
+        "weight": {
+          "real": -0.2624903238813096,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 0,
+        "b": -0.36503217532443083,
+        "c": 0.025635071963133024,
+        "weight": {
+          "real": 0.30374367976530064,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 2,
+        "b": -0.36503217532443083,
+        "c": -0.6853324812508929,
+        "weight": {
+          "real": 0.3700845809446216,
+          "imag": 0.0
+        }
+      }
+    ],
+    "terms": 6,
+    "gamma_support": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ]
+    ]
+  },
+  "transformed_audit": {
+    "case_id": "near_d10_pseudo_2x3_i02",
+    "terms": 6,
+    "moment_residual": 1.601395680057774e-09,
+    "ordinary_relative_residual": 3.218312406105614e-09
+  },
+  "original_audit": {
+    "moment_residual": 6.962380058087833e-10,
+    "ordinary_relative_residual": 1.495857113023964e-09,
+    "factors": [
+      [
+        1.0,
+        -0.3654321753915784,
+        0.025635071963133024
+      ],
+      [
+        1.0,
+        -0.36543217530827277,
+        0.7328049218700534
+      ],
+      [
+        1.0,
+        -0.36543217456668475,
+        -0.6853324812508929
+      ],
+      [
+        1.0,
+        -0.36503217532443083,
+        0.7348049218472165
+      ],
+      [
+        1.0,
+        -0.36503217523359116,
+        0.025635074674503024
+      ],
+      [
+        1.0,
+        -0.3650321746972219,
+        -0.6853324814019524
+      ]
+    ],
+    "weights": [
+      -0.3341923994815554,
+      0.3105245124453062,
+      0.30569512172580265,
+      -0.2624903238813096,
+      0.30374367976530064,
+      0.3700845809446216
+    ]
+  },
+  "runtime_seconds": 0.0313631622120738,
+  "tried": [
+    {
+      "target_rank": 6,
+      "chart": "identity",
+      "branch": "axial",
+      "extraction": [],
+      "candidate_count": 0,
+      "audit_rejections": [],
+      "refinement_trials": []
+    },
+    {
+      "target_rank": 6,
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "extraction": [
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": 0.37,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": 1.13,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 2,
+          "mixing": -0.71,
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "No numerically invertible rank-sized Hankel basis"
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": 0.37,
+          "status": "accepted",
+          "moment_error": 6.963048494278477e-10,
+          "ordinary_relative_error": 1.4959707109350117e-09,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": 1.13,
+          "status": "accepted",
+          "moment_error": 6.962461653925564e-10,
+          "ordinary_relative_error": 1.4958367389202262e-09,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 6,
+          "basis_degree": 3,
+          "mixing": -0.71,
+          "status": "accepted",
+          "moment_error": 6.962380058087833e-10,
+          "ordinary_relative_error": 1.495857113023964e-09,
+          "refined": false,
+          "nfev": 0
+        }
+      ],
+      "candidate_count": 3,
+      "audit_rejections": [],
+      "refinement_trials": []
+    }
+  ]
+}

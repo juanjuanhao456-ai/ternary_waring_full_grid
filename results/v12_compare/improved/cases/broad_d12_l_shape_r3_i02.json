@@ -1,0 +1,211 @@
+{
+  "case_id": "broad_d12_l_shape_r3_i02",
+  "degree": 12,
+  "group": "l_shape_r3",
+  "construction_terms": 3,
+  "numerical_rank_lower_bound": 3,
+  "status": "success",
+  "terms": 3,
+  "chart": "identity",
+  "branch": "adaptive_joint",
+  "refinement": "direct",
+  "refinement_diagnostics": null,
+  "grid": {
+    "grid_m": 13,
+    "grid_n": 13,
+    "b": [
+      -0.450341960399244,
+      0.5766013110118141,
+      -0.997,
+      -0.9203076923076923,
+      -0.8436153846153847,
+      -0.7669230769230769,
+      -0.6902307692307692,
+      -0.6135384615384616,
+      -0.5368461538461538,
+      -0.46015384615384614,
+      -0.3834615384615384,
+      -0.3067692307692307,
+      -0.23007692307692307
+    ],
+    "c": [
+      0.4736925378705316,
+      -0.5930379758200961,
+      -0.997,
+      -0.9203076923076923,
+      -0.8436153846153847,
+      -0.7669230769230769,
+      -0.6902307692307692,
+      -0.6135384615384616,
+      -0.5368461538461538,
+      -0.46015384615384614,
+      -0.3834615384615384,
+      -0.3067692307692307,
+      -0.23007692307692307
+    ],
+    "terms_data": [
+      {
+        "p": 0,
+        "q": 0,
+        "b": -0.450341960399244,
+        "c": 0.4736925378705316,
+        "weight": {
+          "real": -0.6879462732047296,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 0,
+        "q": 1,
+        "b": -0.450341960399244,
+        "c": -0.5930379758200961,
+        "weight": {
+          "real": 0.6955828863598819,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 0,
+        "b": 0.5766013110118141,
+        "c": 0.4736925378705316,
+        "weight": {
+          "real": 0.5181792664171908,
+          "imag": 0.0
+        }
+      }
+    ],
+    "terms": 3,
+    "gamma_support": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  "transformed_audit": {
+    "case_id": "broad_d12_l_shape_r3_i02",
+    "terms": 3,
+    "moment_residual": 2.599284647675142e-16,
+    "ordinary_relative_residual": 5.242250242191463e-16
+  },
+  "original_audit": {
+    "moment_residual": 3.0672982618776473e-16,
+    "ordinary_relative_residual": 1.1154962009937198e-15,
+    "factors": [
+      [
+        1.0,
+        -0.450341960399244,
+        0.4736925378705316
+      ],
+      [
+        1.0,
+        -0.4503419603992438,
+        -0.5930379758200961
+      ],
+      [
+        1.0,
+        0.5766013110118141,
+        0.4736925378705314
+      ]
+    ],
+    "weights": [
+      -0.6879462732047296,
+      0.6955828863598819,
+      0.5181792664171908
+    ]
+  },
+  "runtime_seconds": 0.07516330000362359,
+  "tried": [
+    {
+      "target_rank": 3,
+      "chart": "identity",
+      "branch": "axial",
+      "extraction": [
+        {
+          "rank": 3,
+          "axis": "b",
+          "recurrence": "square",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Extracted weight is too small to pair nodes"
+        },
+        {
+          "rank": 3,
+          "axis": "b",
+          "recurrence": "all",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Extracted weight is too small to pair nodes"
+        },
+        {
+          "rank": 3,
+          "axis": "c",
+          "recurrence": "square",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Extracted weight is too small to pair nodes"
+        },
+        {
+          "rank": 3,
+          "axis": "c",
+          "recurrence": "all",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Extracted weight is too small to pair nodes"
+        }
+      ],
+      "candidate_count": 0,
+      "audit_rejections": [],
+      "refinement_trials": []
+    },
+    {
+      "target_rank": 3,
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "extraction": [
+        {
+          "rank": 3,
+          "basis_degree": 1,
+          "mixing": 0.37,
+          "status": "accepted",
+          "moment_error": 8.183945519784999e-16,
+          "ordinary_relative_error": 1.242151222566213e-15,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 3,
+          "basis_degree": 1,
+          "mixing": 1.13,
+          "status": "accepted",
+          "moment_error": 8.554519505591882e-16,
+          "ordinary_relative_error": 1.1909832357208564e-15,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 3,
+          "basis_degree": 1,
+          "mixing": -0.71,
+          "status": "accepted",
+          "moment_error": 3.0672982618776473e-16,
+          "ordinary_relative_error": 1.1154962009937198e-15,
+          "refined": false,
+          "nfev": 0
+        }
+      ],
+      "candidate_count": 3,
+      "audit_rejections": [],
+      "refinement_trials": []
+    }
+  ]
+}

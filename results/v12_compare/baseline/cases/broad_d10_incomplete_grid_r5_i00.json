@@ -1,0 +1,240 @@
+{
+  "status": "success",
+  "chart": "identity",
+  "branch": "adaptive_joint",
+  "terms": 5,
+  "basis_degree": 2,
+  "transformed_audit": {
+    "case_id": "broad_d10_incomplete_grid_r5_i00",
+    "terms": 5,
+    "moment_residual": 1.543758311295282e-15,
+    "ordinary_relative_residual": 3.2685763146540212e-15
+  },
+  "original_audit": {
+    "moment_residual": 1.5290896961170825e-15,
+    "ordinary_relative_residual": 1.5069296016405205e-15,
+    "factors": [
+      [
+        1.0,
+        -0.545641099264211,
+        0.018652669014292935
+      ],
+      [
+        1.0,
+        -0.5456410992642106,
+        0.7317323056767452
+      ],
+      [
+        1.0,
+        0.5618767083603903,
+        0.018652669014292692
+      ],
+      [
+        1.0,
+        0.5618767083603909,
+        -0.6588962023335403
+      ],
+      [
+        1.0,
+        0.561876708360391,
+        0.7317323056767456
+      ]
+    ],
+    "weights": [
+      0.4874053925246601,
+      -0.5520319757585115,
+      -0.4513962868250348,
+      0.4672902783150289,
+      0.5439680031562681
+    ]
+  },
+  "grid": {
+    "grid_m": 11,
+    "grid_n": 11,
+    "b": [
+      -0.545641099264211,
+      0.5618767083603903,
+      -0.997,
+      -0.9063636363636364,
+      -0.8157272727272727,
+      -0.725090909090909,
+      -0.6344545454545454,
+      -0.5438181818181818,
+      -0.45318181818181813,
+      -0.3625454545454545,
+      -0.2719090909090909
+    ],
+    "c": [
+      0.018652669014292935,
+      0.7317323056767452,
+      -0.6588962023335403,
+      -0.997,
+      -0.9063636363636364,
+      -0.8157272727272727,
+      -0.725090909090909,
+      -0.6344545454545454,
+      -0.5438181818181818,
+      -0.45318181818181813,
+      -0.3625454545454545
+    ],
+    "terms_data": [
+      {
+        "p": 0,
+        "q": 0,
+        "b": -0.545641099264211,
+        "c": 0.018652669014292935,
+        "weight": {
+          "real": 0.4874053925246601,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 0,
+        "q": 1,
+        "b": -0.545641099264211,
+        "c": 0.7317323056767452,
+        "weight": {
+          "real": -0.5520319757585115,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 0,
+        "b": 0.5618767083603903,
+        "c": 0.018652669014292935,
+        "weight": {
+          "real": -0.4513962868250348,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 2,
+        "b": 0.5618767083603903,
+        "c": -0.6588962023335403,
+        "weight": {
+          "real": 0.4672902783150289,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "b": 0.5618767083603903,
+        "c": 0.7317323056767452,
+        "weight": {
+          "real": 0.5439680031562681,
+          "imag": 0.0
+        }
+      }
+    ],
+    "terms": 5,
+    "gamma_support": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  "case_id": "broad_d10_incomplete_grid_r5_i00",
+  "degree": 10,
+  "group": "incomplete_grid_r5",
+  "construction_terms": 5,
+  "numerical_rank_lower_bound": 5,
+  "runtime_seconds": 0.038482400006614625,
+  "tried": [
+    {
+      "chart": "identity",
+      "branch": "axial",
+      "attempts": [
+        {
+          "rank": 5,
+          "axis": "b",
+          "recurrence": "square",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Annihilating polynomial has nonreal or invalid roots"
+        },
+        {
+          "rank": 5,
+          "axis": "b",
+          "recurrence": "all",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Annihilating polynomial has nonreal or invalid roots"
+        },
+        {
+          "rank": 5,
+          "axis": "c",
+          "recurrence": "square",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Annihilating polynomial has nonreal or invalid roots"
+        },
+        {
+          "rank": 5,
+          "axis": "c",
+          "recurrence": "all",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Annihilating polynomial has nonreal or invalid roots"
+        }
+      ],
+      "accepted_by_extractor": 0
+    },
+    {
+      "chart": "identity",
+      "branch": "adaptive_joint",
+      "attempts": [
+        {
+          "rank": 5,
+          "basis_degree": 2,
+          "mixing": 0.37,
+          "status": "accepted",
+          "moment_error": 1.6205468139464057e-15,
+          "ordinary_relative_error": 2.1800295325023817e-15,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 5,
+          "basis_degree": 2,
+          "mixing": 1.13,
+          "status": "accepted",
+          "moment_error": 1.5290896961170825e-15,
+          "ordinary_relative_error": 1.5069296016405205e-15,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 5,
+          "basis_degree": 2,
+          "mixing": -0.71,
+          "status": "accepted",
+          "moment_error": 1.6715986487738574e-15,
+          "ordinary_relative_error": 1.4742976447464709e-15,
+          "refined": false,
+          "nfev": 0
+        }
+      ],
+      "accepted_by_extractor": 3
+    }
+  ]
+}

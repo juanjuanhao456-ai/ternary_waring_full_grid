@@ -1,0 +1,27 @@
+{
+  "audit_failures": [],
+  "audit_passed": true,
+  "checked": 1,
+  "cohort": "fresh_generic_pilot9",
+  "missing": [
+    "fresh_d04_r3_generic_i00",
+    "fresh_d04_r4_generic_i00",
+    "fresh_d08_r2_generic_i00",
+    "fresh_d08_r3_generic_i00",
+    "fresh_d08_r4_generic_i00",
+    "fresh_d12_r2_generic_i00",
+    "fresh_d12_r3_generic_i00",
+    "fresh_d12_r4_generic_i00"
+  ],
+  "planned": 9,
+  "verified_start_success_count": 1,
+  "verified_success_count": 1,
+  "verified_successes": [
+    {
+      "case_id": "fresh_d04_r2_generic_i00",
+      "moment_residual": 3.430455039240637e-15,
+      "ordinary_relative_residual": 6.4682399312966944e-15,
+      "terms": 2
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "at_numerical_lower_bound": 359,
+  "audit_passed": true,
+  "branches": {
+    "axial": 288,
+    "greedy_fallback": 24,
+    "joint": 48
+  },
+  "by_degree": {
+    "10": {
+      "at_numerical_lower_bound": 72,
+      "checked": 72
+    },
+    "12": {
+      "at_numerical_lower_bound": 72,
+      "checked": 72
+    },
+    "4": {
+      "at_numerical_lower_bound": 71,
+      "checked": 72
+    },
+    "6": {
+      "at_numerical_lower_bound": 72,
+      "checked": 72
+    },
+    "8": {
+      "at_numerical_lower_bound": 72,
+      "checked": 72
+    }
+  },
+  "by_group": {
+    "generic": {
+      "at_numerical_lower_bound": 240,
+      "checked": 240
+    },
+    "near_pair": {
+      "at_numerical_lower_bound": 59,
+      "checked": 60
+    },
+    "weight_imbalance": {
+      "at_numerical_lower_bound": 60,
+      "checked": 60
+    }
+  },
+  "checked": 360,
+  "max_moment_residual": 3.184585606184121e-09,
+  "max_ordinary_relative_residual": 3.3615730306849863e-09,
+  "not_at_lower_bound": [
+    {
+      "at_numerical_lower_bound": false,
+      "branch": "greedy_fallback",
+      "case_id": "fresh_d04_r4_near_pair_i02",
+      "degree": 4,
+      "gap_to_planted": 2,
+      "group": "near_pair",
+      "moment_residual": 1.2918475392563843e-09,
+      "numerical_rank_lower_bound": 4,
+      "ordinary_relative_residual": 1.9559865106676873e-09,
+      "planted_terms": 4,
+      "runtime_seconds": 29.151117200002773,
+      "terms": 6
+    }
+  ],
+  "planned": 360,
+  "verified_reconstructions": 360
+}

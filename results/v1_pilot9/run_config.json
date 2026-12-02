@@ -1,0 +1,17 @@
+{
+  "case_limit_seconds_by_degree": {
+    "12": 10800.0,
+    "4": 900.0,
+    "8": 3600.0
+  },
+  "cohort": "fresh_generic_pilot9",
+  "grid_rule": "m=n=d+1",
+  "init_scale": 1.0,
+  "manifest_sha256": "dd48af907486dc56d71e1db9bd1815528463fc44e2c046fcc4b925d3cbd6df7f",
+  "n_starts": 8,
+  "optimizer_gtol": 1e-08,
+  "residual_tol": 1e-08,
+  "runner_sha256": "6ffb9534dc46cbb4ff98cc4eae4d627eb89d35c5f49704e7cbc557a9095d3d2d",
+  "source_sha256": "08ead84dac7773fb6f994ea1c8d4fb1cbb07a64c25e1aefc29da19a37ef147d8",
+  "stop_at_numerical_rank_lower_bound": true
+}

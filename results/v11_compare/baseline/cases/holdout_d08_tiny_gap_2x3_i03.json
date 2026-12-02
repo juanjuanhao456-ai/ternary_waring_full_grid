@@ -1,0 +1,183 @@
+{
+  "status": "success",
+  "chart": "identity",
+  "branch": "axial",
+  "terms": 4,
+  "basis_degree": null,
+  "transformed_audit": {
+    "case_id": "holdout_d08_tiny_gap_2x3_i03",
+    "terms": 4,
+    "moment_residual": 1.187632055608446e-09,
+    "ordinary_relative_residual": 4.8538947021222075e-09
+  },
+  "original_audit": {
+    "moment_residual": 1.1876320556084463e-09,
+    "ordinary_relative_residual": 4.853894682257551e-09,
+    "factors": [
+      [
+        1.0,
+        -0.3573917896787409,
+        -0.72
+      ],
+      [
+        1.0,
+        -0.7760223048327137,
+        -0.0017055025430420298
+      ],
+      [
+        1.0,
+        -0.3575623576790632,
+        0.029999999999988626
+      ],
+      [
+        1.0,
+        -0.357490696918336,
+        0.68
+      ]
+    ],
+    "weights": [
+      0.036368620888914356,
+      -1.4932499681208355e-14,
+      0.04753772750094959,
+      0.6437126316095708
+    ]
+  },
+  "grid": {
+    "grid_m": 9,
+    "grid_n": 9,
+    "b": [
+      -0.3573917896787409,
+      -0.7760223048327137,
+      -0.3575623576790632,
+      -0.357490696918336,
+      -0.997,
+      -0.8862222222222222,
+      -0.7754444444444444,
+      -0.6646666666666666,
+      -0.5538888888888889
+    ],
+    "c": [
+      -0.72,
+      -0.0017055025430420298,
+      0.029999999999988626,
+      0.68,
+      -0.997,
+      -0.8862222222222222,
+      -0.7754444444444444,
+      -0.6646666666666666,
+      -0.5538888888888889
+    ],
+    "terms_data": [
+      {
+        "p": 0,
+        "q": 0,
+        "b": -0.3573917896787409,
+        "c": -0.72,
+        "weight": {
+          "real": 0.036368620888914356,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "b": -0.7760223048327137,
+        "c": -0.0017055025430420298,
+        "weight": {
+          "real": -1.4932499681208355e-14,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 2,
+        "q": 2,
+        "b": -0.3575623576790632,
+        "c": 0.029999999999988626,
+        "weight": {
+          "real": 0.04753772750094959,
+          "imag": 0.0
+        }
+      },
+      {
+        "p": 3,
+        "q": 3,
+        "b": -0.357490696918336,
+        "c": 0.68,
+        "weight": {
+          "real": 0.6437126316095708,
+          "imag": 0.0
+        }
+      }
+    ],
+    "terms": 4,
+    "gamma_support": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ]
+    ]
+  },
+  "case_id": "holdout_d08_tiny_gap_2x3_i03",
+  "degree": 8,
+  "group": "tiny_gap_2x3",
+  "construction_terms": 6,
+  "numerical_rank_lower_bound": 4,
+  "runtime_seconds": 0.01927699998486787,
+  "tried": [
+    {
+      "chart": "identity",
+      "branch": "axial",
+      "attempts": [
+        {
+          "rank": 4,
+          "axis": "b",
+          "recurrence": "square",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Annihilating polynomial has nonreal or invalid roots"
+        },
+        {
+          "rank": 4,
+          "axis": "b",
+          "recurrence": "all",
+          "status": "exception",
+          "exception_type": "ValueError",
+          "exception": "Annihilating polynomial has nonreal or invalid roots"
+        },
+        {
+          "rank": 4,
+          "axis": "c",
+          "recurrence": "square",
+          "status": "accepted",
+          "moment_error": 1.1876378271545232e-09,
+          "ordinary_relative_error": 4.8538956008623356e-09,
+          "refined": false,
+          "nfev": 0
+        },
+        {
+          "rank": 4,
+          "axis": "c",
+          "recurrence": "all",
+          "status": "accepted",
+          "moment_error": 1.1876320556084463e-09,
+          "ordinary_relative_error": 4.853894682257551e-09,
+          "refined": false,
+          "nfev": 0
+        }
+      ],
+      "accepted_by_extractor": 2
+    }
+  ]
+}

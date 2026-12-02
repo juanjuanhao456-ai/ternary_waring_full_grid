@@ -1,0 +1,11 @@
+{
+  "at_numerical_lower_bound": 336,
+  "cohort": "full360",
+  "planned": 360,
+  "selected_branches": {
+    "axial": 288,
+    "joint": 48,
+    "none": 24
+  },
+  "successes": 336
+}

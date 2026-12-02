@@ -1,0 +1,11 @@
+{
+  "at_numerical_lower_bound": 24,
+  "cohort": "pilot27",
+  "planned": 27,
+  "selected_branches": {
+    "axial": 21,
+    "joint": 3,
+    "none": 3
+  },
+  "successes": 24
+}

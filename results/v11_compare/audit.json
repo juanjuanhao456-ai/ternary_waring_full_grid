@@ -1,0 +1,1276 @@
+{
+  "report": {
+    "planned": 32,
+    "baseline": {
+      "verified_successes": 28,
+      "construction_count": 24,
+      "below_construction_tolerance_approximation": 4,
+      "above_construction_count": 0,
+      "by_group": {
+        "tiny_chart_r4": {
+          "construction_count": 8
+        },
+        "tiny_chart_r6": {
+          "construction_count": 8
+        },
+        "tiny_gap_2x3": {
+          "construction_count": 4,
+          "below_construction": 2
+        },
+        "tiny_gap_3x2": {
+          "construction_count": 4,
+          "below_construction": 2
+        }
+      },
+      "max_moment_residual": 6.336921521334491e-09,
+      "max_ordinary_relative_residual": 5.731092548355276e-09
+    },
+    "improved": {
+      "verified_successes": 32,
+      "construction_count": 28,
+      "below_construction_tolerance_approximation": 4,
+      "above_construction_count": 0,
+      "by_group": {
+        "tiny_chart_r4": {
+          "construction_count": 8
+        },
+        "tiny_chart_r6": {
+          "construction_count": 8
+        },
+        "tiny_gap_2x3": {
+          "construction_count": 6,
+          "below_construction": 2
+        },
+        "tiny_gap_3x2": {
+          "construction_count": 6,
+          "below_construction": 2
+        }
+      },
+      "max_moment_residual": 6.336921521334491e-09,
+      "max_ordinary_relative_residual": 5.731092548355276e-09
+    },
+    "rescued_cases": [
+      {
+        "case_id": "holdout_d08_tiny_gap_2x3_i02",
+        "degree": 8,
+        "group": "tiny_gap_2x3",
+        "scale_parameter": 5e-05,
+        "construction_terms": 6,
+        "numerical_rank_lower_bound": 6,
+        "terms": 6,
+        "chart": "identity",
+        "branch": "adaptive_joint",
+        "refinement": "shared_cartesian",
+        "runtime_seconds": 0.02680789999430999,
+        "moment_residual": 1.643191400092806e-16,
+        "ordinary_relative_residual": 2.0364500132573462e-16
+      },
+      {
+        "case_id": "holdout_d08_tiny_gap_3x2_i02",
+        "degree": 8,
+        "group": "tiny_gap_3x2",
+        "scale_parameter": 5e-05,
+        "construction_terms": 6,
+        "numerical_rank_lower_bound": 6,
+        "terms": 6,
+        "chart": "identity",
+        "branch": "adaptive_joint",
+        "refinement": "shared_cartesian",
+        "runtime_seconds": 0.042353900003945455,
+        "moment_residual": 1.2420137187016172e-16,
+        "ordinary_relative_residual": 5.150956555090286e-16
+      },
+      {
+        "case_id": "holdout_d12_tiny_gap_2x3_i01",
+        "degree": 12,
+        "group": "tiny_gap_2x3",
+        "scale_parameter": 0.0001,
+        "construction_terms": 6,
+        "numerical_rank_lower_bound": 6,
+        "terms": 6,
+        "chart": "identity",
+        "branch": "adaptive_joint",
+        "refinement": "shared_cartesian",
+        "runtime_seconds": 0.12626210000598803,
+        "moment_residual": 1.3394544648505892e-16,
+        "ordinary_relative_residual": 7.384433257772104e-16
+      },
+      {
+        "case_id": "holdout_d12_tiny_gap_3x2_i02",
+        "degree": 12,
+        "group": "tiny_gap_3x2",
+        "scale_parameter": 5e-05,
+        "construction_terms": 6,
+        "numerical_rank_lower_bound": 6,
+        "terms": 6,
+        "chart": "identity",
+        "branch": "adaptive_joint",
+        "refinement": "shared_cartesian",
+        "runtime_seconds": 0.09095630000228994,
+        "moment_residual": 7.308745994768411e-17,
+        "ordinary_relative_residual": 7.698410939079712e-16
+      }
+    ],
+    "regressions": [],
+    "audit_failures": [],
+    "audit_passed": true
+  },
+  "paired_cases": {
+    "holdout_d08_tiny_chart_r4_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d08_tiny_chart_r4_i00",
+          "degree": 8,
+          "group": "tiny_chart_r4",
+          "scale_parameter": 0.0002,
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "dense_xy_z",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.058952199993655086,
+          "moment_residual": 2.106654726561683e-11,
+          "ordinary_relative_residual": 4.4404643953662766e-11
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d08_tiny_chart_r4_i00",
+          "degree": 8,
+          "group": "tiny_chart_r4",
+          "scale_parameter": 0.0002,
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "dense_xy_z",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.05431400000816211,
+          "moment_residual": 2.106654726561683e-11,
+          "ordinary_relative_residual": 4.4404643953662766e-11
+        }
+      }
+    },
+    "holdout_d08_tiny_chart_r4_i01": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d08_tiny_chart_r4_i01",
+          "degree": 8,
+          "group": "tiny_chart_r4",
+          "scale_parameter": 0.0001,
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "dense_xy_z",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.462313299998641,
+          "moment_residual": 7.034383635650803e-16,
+          "ordinary_relative_residual": 1.2210246589120541e-15
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d08_tiny_chart_r4_i01",
+          "degree": 8,
+          "group": "tiny_chart_r4",
+          "scale_parameter": 0.0001,
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "dense_xy_z",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.40791740000713617,
+          "moment_residual": 7.034383635650803e-16,
+          "ordinary_relative_residual": 1.2210246589120541e-15
+        }
+      }
+    },
+    "holdout_d08_tiny_chart_r4_i02": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d08_tiny_chart_r4_i02",
+          "degree": 8,
+          "group": "tiny_chart_r4",
+          "scale_parameter": 5e-05,
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "dense_xy_z",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.37851409998256713,
+          "moment_residual": 2.0101186274833686e-11,
+          "ordinary_relative_residual": 2.189423867311344e-11
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d08_tiny_chart_r4_i02",
+          "degree": 8,
+          "group": "tiny_chart_r4",
+          "scale_parameter": 5e-05,
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "dense_xy_z",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.3495933999947738,
+          "moment_residual": 2.0101186274833686e-11,
+          "ordinary_relative_residual": 2.189423867311344e-11
+        }
+      }
+    },
+    "holdout_d08_tiny_chart_r4_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d08_tiny_chart_r4_i03",
+          "degree": 8,
+          "group": "tiny_chart_r4",
+          "scale_parameter": 1e-05,
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "dense_xy_z",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 1.3121200999885332,
+          "moment_residual": 3.002380948467161e-16,
+          "ordinary_relative_residual": 2.7333891421326835e-16
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d08_tiny_chart_r4_i03",
+          "degree": 8,
+          "group": "tiny_chart_r4",
+          "scale_parameter": 1e-05,
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "dense_xy_z",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 1.2908369000069797,
+          "moment_residual": 3.002380948467161e-16,
+          "ordinary_relative_residual": 2.7333891421326835e-16
+        }
+      }
+    },
+    "holdout_d08_tiny_chart_r6_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d08_tiny_chart_r6_i00",
+          "degree": 8,
+          "group": "tiny_chart_r6",
+          "scale_parameter": 0.0002,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "dense_xy_z",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.07690960000036284,
+          "moment_residual": 2.33927754887504e-13,
+          "ordinary_relative_residual": 2.8251096679828065e-13
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d08_tiny_chart_r6_i00",
+          "degree": 8,
+          "group": "tiny_chart_r6",
+          "scale_parameter": 0.0002,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "dense_xy_z",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.06295500000123866,
+          "moment_residual": 2.33927754887504e-13,
+          "ordinary_relative_residual": 2.8251096679828065e-13
+        }
+      }
+    },
+    "holdout_d08_tiny_chart_r6_i01": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d08_tiny_chart_r6_i01",
+          "degree": 8,
+          "group": "tiny_chart_r6",
+          "scale_parameter": 0.0001,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "dense_xy_z",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.06736119999550283,
+          "moment_residual": 6.1804554438262e-14,
+          "ordinary_relative_residual": 1.2352189444688106e-13
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d08_tiny_chart_r6_i01",
+          "degree": 8,
+          "group": "tiny_chart_r6",
+          "scale_parameter": 0.0001,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "dense_xy_z",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.0692269999999553,
+          "moment_residual": 6.1804554438262e-14,
+          "ordinary_relative_residual": 1.2352189444688106e-13
+        }
+      }
+    },
+    "holdout_d08_tiny_chart_r6_i02": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d08_tiny_chart_r6_i02",
+          "degree": 8,
+          "group": "tiny_chart_r6",
+          "scale_parameter": 5e-05,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "dense_xy_z",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.06396400000085123,
+          "moment_residual": 1.4504806038522163e-11,
+          "ordinary_relative_residual": 1.714341219894582e-11
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d08_tiny_chart_r6_i02",
+          "degree": 8,
+          "group": "tiny_chart_r6",
+          "scale_parameter": 5e-05,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "dense_xy_z",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.06905069999629632,
+          "moment_residual": 1.4504806038522163e-11,
+          "ordinary_relative_residual": 1.714341219894582e-11
+        }
+      }
+    },
+    "holdout_d08_tiny_chart_r6_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d08_tiny_chart_r6_i03",
+          "degree": 8,
+          "group": "tiny_chart_r6",
+          "scale_parameter": 1e-05,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "dense_xy_z",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.06716200002119876,
+          "moment_residual": 1.562557147380661e-13,
+          "ordinary_relative_residual": 1.483900584906922e-12
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d08_tiny_chart_r6_i03",
+          "degree": 8,
+          "group": "tiny_chart_r6",
+          "scale_parameter": 1e-05,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "dense_xy_z",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.05710810000891797,
+          "moment_residual": 1.562557147380661e-13,
+          "ordinary_relative_residual": 1.483900584906922e-12
+        }
+      }
+    },
+    "holdout_d08_tiny_gap_2x3_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d08_tiny_gap_2x3_i00",
+          "degree": 8,
+          "group": "tiny_gap_2x3",
+          "scale_parameter": 0.0002,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.030934900016291067,
+          "moment_residual": 1.7608908114641742e-09,
+          "ordinary_relative_residual": 2.577413903280988e-09
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d08_tiny_gap_2x3_i00",
+          "degree": 8,
+          "group": "tiny_gap_2x3",
+          "scale_parameter": 0.0002,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.023163800011388958,
+          "moment_residual": 1.7608908114641742e-09,
+          "ordinary_relative_residual": 2.577413903280988e-09
+        }
+      }
+    },
+    "holdout_d08_tiny_gap_2x3_i01": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d08_tiny_gap_2x3_i01",
+          "degree": 8,
+          "group": "tiny_gap_2x3",
+          "scale_parameter": 0.0001,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "dense_xy_z",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.13841580000007525,
+          "moment_residual": 3.480836588352215e-14,
+          "ordinary_relative_residual": 1.9156912411025844e-13
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d08_tiny_gap_2x3_i01",
+          "degree": 8,
+          "group": "tiny_gap_2x3",
+          "scale_parameter": 0.0001,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "shared_cartesian",
+          "runtime_seconds": 0.044010399986291304,
+          "moment_residual": 1.3251314634030533e-16,
+          "ordinary_relative_residual": 1.3396814282211248e-15
+        }
+      }
+    },
+    "holdout_d08_tiny_gap_2x3_i02": {
+      "baseline": {
+        "status": "no_rank_bound_candidate"
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d08_tiny_gap_2x3_i02",
+          "degree": 8,
+          "group": "tiny_gap_2x3",
+          "scale_parameter": 5e-05,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "shared_cartesian",
+          "runtime_seconds": 0.02680789999430999,
+          "moment_residual": 1.643191400092806e-16,
+          "ordinary_relative_residual": 2.0364500132573462e-16
+        }
+      }
+    },
+    "holdout_d08_tiny_gap_2x3_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d08_tiny_gap_2x3_i03",
+          "degree": 8,
+          "group": "tiny_gap_2x3",
+          "scale_parameter": 1e-05,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.01927699998486787,
+          "moment_residual": 1.187632062143972e-09,
+          "ordinary_relative_residual": 4.853894682257551e-09
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d08_tiny_gap_2x3_i03",
+          "degree": 8,
+          "group": "tiny_gap_2x3",
+          "scale_parameter": 1e-05,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.021457299997564405,
+          "moment_residual": 1.187632062143972e-09,
+          "ordinary_relative_residual": 4.853894682257551e-09
+        }
+      }
+    },
+    "holdout_d08_tiny_gap_3x2_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d08_tiny_gap_3x2_i00",
+          "degree": 8,
+          "group": "tiny_gap_3x2",
+          "scale_parameter": 0.0002,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.028150800004368648,
+          "moment_residual": 6.336921521334491e-09,
+          "ordinary_relative_residual": 4.565047112251847e-09
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d08_tiny_gap_3x2_i00",
+          "degree": 8,
+          "group": "tiny_gap_3x2",
+          "scale_parameter": 0.0002,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.022417800006223843,
+          "moment_residual": 6.336921521334491e-09,
+          "ordinary_relative_residual": 4.565047112251847e-09
+        }
+      }
+    },
+    "holdout_d08_tiny_gap_3x2_i01": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d08_tiny_gap_3x2_i01",
+          "degree": 8,
+          "group": "tiny_gap_3x2",
+          "scale_parameter": 0.0001,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "dense_xy_z",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.1036106999963522,
+          "moment_residual": 1.917337829956596e-13,
+          "ordinary_relative_residual": 1.0102083400140449e-12
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d08_tiny_gap_3x2_i01",
+          "degree": 8,
+          "group": "tiny_gap_3x2",
+          "scale_parameter": 0.0001,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "shared_cartesian",
+          "runtime_seconds": 0.030221399996662512,
+          "moment_residual": 6.926255250085148e-17,
+          "ordinary_relative_residual": 1.7938349059820292e-16
+        }
+      }
+    },
+    "holdout_d08_tiny_gap_3x2_i02": {
+      "baseline": {
+        "status": "no_rank_bound_candidate"
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d08_tiny_gap_3x2_i02",
+          "degree": 8,
+          "group": "tiny_gap_3x2",
+          "scale_parameter": 5e-05,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "shared_cartesian",
+          "runtime_seconds": 0.042353900003945455,
+          "moment_residual": 1.2420137187016172e-16,
+          "ordinary_relative_residual": 5.150956555090286e-16
+        }
+      }
+    },
+    "holdout_d08_tiny_gap_3x2_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d08_tiny_gap_3x2_i03",
+          "degree": 8,
+          "group": "tiny_gap_3x2",
+          "scale_parameter": 1e-05,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 5,
+          "terms": 5,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.27284670001245104,
+          "moment_residual": 3.4928992835469294e-11,
+          "ordinary_relative_residual": 9.468408495369239e-10
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d08_tiny_gap_3x2_i03",
+          "degree": 8,
+          "group": "tiny_gap_3x2",
+          "scale_parameter": 1e-05,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 5,
+          "terms": 5,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.23837839998304844,
+          "moment_residual": 3.4928992835469294e-11,
+          "ordinary_relative_residual": 9.468408495369239e-10
+        }
+      }
+    },
+    "holdout_d12_tiny_chart_r4_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d12_tiny_chart_r4_i00",
+          "degree": 12,
+          "group": "tiny_chart_r4",
+          "scale_parameter": 0.0002,
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.7537534000002779,
+          "moment_residual": 2.0054097703360217e-10,
+          "ordinary_relative_residual": 4.727156738119464e-10
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d12_tiny_chart_r4_i00",
+          "degree": 12,
+          "group": "tiny_chart_r4",
+          "scale_parameter": 0.0002,
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.773551199992653,
+          "moment_residual": 2.0054097703360217e-10,
+          "ordinary_relative_residual": 4.727156738119464e-10
+        }
+      }
+    },
+    "holdout_d12_tiny_chart_r4_i01": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d12_tiny_chart_r4_i01",
+          "degree": 12,
+          "group": "tiny_chart_r4",
+          "scale_parameter": 0.0001,
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.07925450001494028,
+          "moment_residual": 4.624517483905296e-10,
+          "ordinary_relative_residual": 3.1479423516865804e-10
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d12_tiny_chart_r4_i01",
+          "degree": 12,
+          "group": "tiny_chart_r4",
+          "scale_parameter": 0.0001,
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.09037249998073094,
+          "moment_residual": 4.624517483905296e-10,
+          "ordinary_relative_residual": 3.1479423516865804e-10
+        }
+      }
+    },
+    "holdout_d12_tiny_chart_r4_i02": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d12_tiny_chart_r4_i02",
+          "degree": 12,
+          "group": "tiny_chart_r4",
+          "scale_parameter": 5e-05,
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.8285893999855034,
+          "moment_residual": 1.7264934524757667e-11,
+          "ordinary_relative_residual": 9.198170556633965e-11
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d12_tiny_chart_r4_i02",
+          "degree": 12,
+          "group": "tiny_chart_r4",
+          "scale_parameter": 5e-05,
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.8111591000051703,
+          "moment_residual": 1.7264934524757667e-11,
+          "ordinary_relative_residual": 9.198170556633965e-11
+        }
+      }
+    },
+    "holdout_d12_tiny_chart_r4_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d12_tiny_chart_r4_i03",
+          "degree": 12,
+          "group": "tiny_chart_r4",
+          "scale_parameter": 1e-05,
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.8435828000074252,
+          "moment_residual": 1.2093800836006248e-11,
+          "ordinary_relative_residual": 3.7473933516765193e-11
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d12_tiny_chart_r4_i03",
+          "degree": 12,
+          "group": "tiny_chart_r4",
+          "scale_parameter": 1e-05,
+          "construction_terms": 4,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.8119741000118665,
+          "moment_residual": 1.2093800836006248e-11,
+          "ordinary_relative_residual": 3.7473933516765193e-11
+        }
+      }
+    },
+    "holdout_d12_tiny_chart_r6_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d12_tiny_chart_r6_i00",
+          "degree": 12,
+          "group": "tiny_chart_r6",
+          "scale_parameter": 0.0002,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.36998010001843795,
+          "moment_residual": 9.160086152875068e-12,
+          "ordinary_relative_residual": 7.575827073869368e-11
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d12_tiny_chart_r6_i00",
+          "degree": 12,
+          "group": "tiny_chart_r6",
+          "scale_parameter": 0.0002,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.3692657999927178,
+          "moment_residual": 9.160086152875068e-12,
+          "ordinary_relative_residual": 7.575827073869368e-11
+        }
+      }
+    },
+    "holdout_d12_tiny_chart_r6_i01": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d12_tiny_chart_r6_i01",
+          "degree": 12,
+          "group": "tiny_chart_r6",
+          "scale_parameter": 0.0001,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.08675170000060461,
+          "moment_residual": 1.5465728810131573e-09,
+          "ordinary_relative_residual": 5.731092548355276e-09
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d12_tiny_chart_r6_i01",
+          "degree": 12,
+          "group": "tiny_chart_r6",
+          "scale_parameter": 0.0001,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.09141370002180338,
+          "moment_residual": 1.5465728810131573e-09,
+          "ordinary_relative_residual": 5.731092548355276e-09
+        }
+      }
+    },
+    "holdout_d12_tiny_chart_r6_i02": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d12_tiny_chart_r6_i02",
+          "degree": 12,
+          "group": "tiny_chart_r6",
+          "scale_parameter": 5e-05,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.33448210000642575,
+          "moment_residual": 1.1800912238911562e-11,
+          "ordinary_relative_residual": 8.19147525390322e-11
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d12_tiny_chart_r6_i02",
+          "degree": 12,
+          "group": "tiny_chart_r6",
+          "scale_parameter": 5e-05,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.3453129999979865,
+          "moment_residual": 1.1800912238911562e-11,
+          "ordinary_relative_residual": 8.19147525390322e-11
+        }
+      }
+    },
+    "holdout_d12_tiny_chart_r6_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d12_tiny_chart_r6_i03",
+          "degree": 12,
+          "group": "tiny_chart_r6",
+          "scale_parameter": 1e-05,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.9168680000002496,
+          "moment_residual": 1.1236947938588093e-10,
+          "ordinary_relative_residual": 6.238302842420584e-10
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d12_tiny_chart_r6_i03",
+          "degree": 12,
+          "group": "tiny_chart_r6",
+          "scale_parameter": 1e-05,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "axial",
+          "refinement": "direct",
+          "runtime_seconds": 0.9264318000059575,
+          "moment_residual": 1.1236947938588093e-10,
+          "ordinary_relative_residual": 6.238302842420584e-10
+        }
+      }
+    },
+    "holdout_d12_tiny_gap_2x3_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d12_tiny_gap_2x3_i00",
+          "degree": 12,
+          "group": "tiny_gap_2x3",
+          "scale_parameter": 0.0002,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.07095689998823218,
+          "moment_residual": 2.149762508423685e-09,
+          "ordinary_relative_residual": 2.756931268238646e-09
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d12_tiny_gap_2x3_i00",
+          "degree": 12,
+          "group": "tiny_gap_2x3",
+          "scale_parameter": 0.0002,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.07840219998615794,
+          "moment_residual": 2.149762508423685e-09,
+          "ordinary_relative_residual": 2.756931268238646e-09
+        }
+      }
+    },
+    "holdout_d12_tiny_gap_2x3_i01": {
+      "baseline": {
+        "status": "no_rank_bound_candidate"
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d12_tiny_gap_2x3_i01",
+          "degree": 12,
+          "group": "tiny_gap_2x3",
+          "scale_parameter": 0.0001,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "shared_cartesian",
+          "runtime_seconds": 0.12626210000598803,
+          "moment_residual": 1.3394544648505892e-16,
+          "ordinary_relative_residual": 7.384433257772104e-16
+        }
+      }
+    },
+    "holdout_d12_tiny_gap_2x3_i02": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d12_tiny_gap_2x3_i02",
+          "degree": 12,
+          "group": "tiny_gap_2x3",
+          "scale_parameter": 5e-05,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.09181819998775609,
+          "moment_residual": 4.183514097082127e-10,
+          "ordinary_relative_residual": 5.999217990306372e-11
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d12_tiny_gap_2x3_i02",
+          "degree": 12,
+          "group": "tiny_gap_2x3",
+          "scale_parameter": 5e-05,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.09700449998490512,
+          "moment_residual": 4.183514097082127e-10,
+          "ordinary_relative_residual": 5.999217990306372e-11
+        }
+      }
+    },
+    "holdout_d12_tiny_gap_2x3_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d12_tiny_gap_2x3_i03",
+          "degree": 12,
+          "group": "tiny_gap_2x3",
+          "scale_parameter": 1e-05,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.23062029998982325,
+          "moment_residual": 1.622806098090258e-10,
+          "ordinary_relative_residual": 1.8625041935289864e-09
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d12_tiny_gap_2x3_i03",
+          "degree": 12,
+          "group": "tiny_gap_2x3",
+          "scale_parameter": 1e-05,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 4,
+          "terms": 4,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.23080520000075921,
+          "moment_residual": 1.622806098090258e-10,
+          "ordinary_relative_residual": 1.8625041935289864e-09
+        }
+      }
+    },
+    "holdout_d12_tiny_gap_3x2_i00": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d12_tiny_gap_3x2_i00",
+          "degree": 12,
+          "group": "tiny_gap_3x2",
+          "scale_parameter": 0.0002,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.07438420000835322,
+          "moment_residual": 3.6267461199116817e-09,
+          "ordinary_relative_residual": 5.678102003125699e-09
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d12_tiny_gap_3x2_i00",
+          "degree": 12,
+          "group": "tiny_gap_3x2",
+          "scale_parameter": 0.0002,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.07241470000008121,
+          "moment_residual": 3.6267461199116817e-09,
+          "ordinary_relative_residual": 5.678102003125699e-09
+        }
+      }
+    },
+    "holdout_d12_tiny_gap_3x2_i01": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d12_tiny_gap_3x2_i01",
+          "degree": 12,
+          "group": "tiny_gap_3x2",
+          "scale_parameter": 0.0001,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "dense_xy_z",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 4.604029600013746,
+          "moment_residual": 6.433188078048804e-12,
+          "ordinary_relative_residual": 2.6465343198121715e-11
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d12_tiny_gap_3x2_i01",
+          "degree": 12,
+          "group": "tiny_gap_3x2",
+          "scale_parameter": 0.0001,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "shared_cartesian",
+          "runtime_seconds": 0.07703169999876991,
+          "moment_residual": 1.4511787295505702e-16,
+          "ordinary_relative_residual": 1.651131554218995e-16
+        }
+      }
+    },
+    "holdout_d12_tiny_gap_3x2_i02": {
+      "baseline": {
+        "status": "no_rank_bound_candidate"
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d12_tiny_gap_3x2_i02",
+          "degree": 12,
+          "group": "tiny_gap_3x2",
+          "scale_parameter": 5e-05,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 6,
+          "terms": 6,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "shared_cartesian",
+          "runtime_seconds": 0.09095630000228994,
+          "moment_residual": 7.308745994768411e-17,
+          "ordinary_relative_residual": 7.698410939079712e-16
+        }
+      }
+    },
+    "holdout_d12_tiny_gap_3x2_i03": {
+      "baseline": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d12_tiny_gap_3x2_i03",
+          "degree": 12,
+          "group": "tiny_gap_3x2",
+          "scale_parameter": 1e-05,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 5,
+          "terms": 5,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "not_applicable",
+          "runtime_seconds": 0.30324239999754354,
+          "moment_residual": 1.852739544539457e-11,
+          "ordinary_relative_residual": 2.67634926238953e-09
+        }
+      },
+      "improved": {
+        "status": "success",
+        "audit": {
+          "case_id": "holdout_d12_tiny_gap_3x2_i03",
+          "degree": 12,
+          "group": "tiny_gap_3x2",
+          "scale_parameter": 1e-05,
+          "construction_terms": 6,
+          "numerical_rank_lower_bound": 5,
+          "terms": 5,
+          "chart": "identity",
+          "branch": "adaptive_joint",
+          "refinement": "direct",
+          "runtime_seconds": 0.2566990000195801,
+          "moment_residual": 1.852739544539457e-11,
+          "ordinary_relative_residual": 2.67634926238953e-09
+        }
+      }
+    }
+  }
+}
